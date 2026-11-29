@@ -42,8 +42,9 @@ def statements(database: str, password: str) -> list[str]:
                 CREATE ROLE {ROLE} LOGIN;
             END IF;
         END $$""",
-        f"ALTER ROLE {ROLE} WITH LOGIN NOSUPERUSER NOCREATEDB NOCREATEROLE NOINHERIT "
-        f"PASSWORD {pwd}",
+        # Sin NOSUPERUSER/NOCREATEDB/NOCREATEROLE: un rol nuevo ya nace sin esos atributos, y
+        # en Neon el dueño de la base no es superusuario, así que no puede escribirlos.
+        f"ALTER ROLE {ROLE} WITH LOGIN NOINHERIT PASSWORD {pwd}",
         f"ALTER ROLE {ROLE} SET default_transaction_read_only = on",
         f"ALTER ROLE {ROLE} SET statement_timeout = '15s'",
         f"GRANT CONNECT ON DATABASE {db} TO {ROLE}",

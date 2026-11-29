@@ -52,3 +52,13 @@ def test_grant_is_idempotent_and_rejects_weak_passwords(engine):
     for bad in (None, "corta1", "solo-letras-sin-numeros"):
         with pytest.raises(ValueError):
             validate_password(bad)
+
+
+def test_statements_avoid_superuser_only_attributes():
+    # En Neon el dueño de la base no es superusuario: escribir SUPERUSER/NOSUPERUSER (y
+    # CREATEDB/CREATEROLE) en ALTER ROLE falla con "permission denied to alter role".
+    from sports_analytics.datastake.access import statements
+
+    sql = " ".join(statements("db", PASSWORD)).upper()
+    for attr in ("SUPERUSER", "CREATEDB", "CREATEROLE", "REPLICATION", "BYPASSRLS"):
+        assert attr not in sql
