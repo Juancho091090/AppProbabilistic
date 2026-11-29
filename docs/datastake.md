@@ -20,7 +20,9 @@ consulta tiene un máximo de 15 s.
 
 | Vista | Una fila por | Columnas |
 |---|---|---|
-| `datastake.informe_diario` | fecha de informe | `fecha_informe`, `generado_en`, `version`, `contenido` (JSON del archivo) |
+| `datastake.informe_diario` | fecha de informe | `fecha_informe`, `generado_en`, `version`, `contenido` (JSON del archivo), `modelo`, `resumen`, `umbral_alta_lineas`, `umbral_favorito`, `n_futbol`, `n_tenis` |
+| `datastake.informe_futbol` | partido de fútbol del archivo | `fecha_informe`, `event_id`, competición, `inicio_utc`, equipos e ids, `confianza`, 1X2 del modelo (`p_*`) y del mercado (`m_*`), favoritos, goles esperados, y para goles 2.5 (`g25_*`), ambos marcan (`am_*`) y córners 8.5 (`c85_*`): `modelo_si`, `mercado_si`, `casa`, `lado`, `prob_lado`, `alta`; marcas `alta_1x2`, `favorito_60_modelo`, `favorito_60_mercado` |
+| `datastake.informe_tenis` | partido de tenis del archivo | `fecha_informe`, `event_id`, `circuito`, `torneo`, `superficie`, `inicio_utc`, `jugador_a`, `jugador_b`, `p_a`, `p_b`, `confianza` |
 | `datastake.partidos` | partido de fútbol | `event_id`, `competicion_clave`, `competicion`, `temporada`, `kickoff_utc`, `local_id`, `local`, `visitante_id`, `visitante`, `estado`, `goles_local`, `goles_visitante` |
 | `datastake.partidos_equipo` | partido terminado y equipo | `event_id`, `kickoff_utc`, `temporada`, `competicion_clave`, `competicion`, `equipo_id`, `equipo`, `rival_id`, `rival`, `condicion` (L/V), `goles_favor`, `goles_contra`, `resultado` (G/E/P), `goles_total`, `ambos_marcan`, `corners_favor`, `corners_contra`, `corners_total`, `tiros_arco_favor`, `tiros_arco_contra`, `xg_favor`, `xg_contra` |
 

@@ -552,6 +552,21 @@ def test_day1_full_pipeline(env, app_config):
             for r in rows
         )
         assert s.execute(text("SELECT count(*) FROM datastake.informe_diario")).scalar() == 1
+        # Vistas tipadas para DataStake: mismas cifras que el archivo, una fila por partido
+        typed = {
+            r.event_id: r for r in s.execute(text("SELECT * FROM datastake.informe_futbol")).all()
+        }
+        assert set(typed) == set(by_id)
+        t1 = typed["up1"]
+        assert float(t1.p_local) == up1["x12"]["modelo"]["home"]
+        assert (
+            float(t1.g25_mercado_si) == up1["goles_2_5"]["mercado_si"] and t1.g25_casa == "Pinnacle"
+        )
+        assert t1.alta_1x2 == up1["marcas"]["alta_1x2"] and t1.local_id == up1["local_id"]
+        head = s.execute(text("SELECT * FROM datastake.informe_diario")).mappings().one()
+        assert (head["n_futbol"], head["n_tenis"]) == (2, 1)
+        assert float(head["umbral_alta_lineas"]) == 0.65
+        assert s.execute(text("SELECT count(*) FROM datastake.informe_tenis")).scalar() == 1
         # Mercados de línea: solo up1 (Pinnacle) los trae; un lado por regla
         lines = s.scalars(select(MarketLine)).all()
         assert {(x.market, x.line) for x in lines} == {

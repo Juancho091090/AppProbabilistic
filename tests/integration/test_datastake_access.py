@@ -17,7 +17,13 @@ PASSWORD = "prueba-solo-ci-1234567890"  # contraseña desechable de la base de p
 def ro_engine(engine):
     with engine.begin() as conn:
         views = grant_access(conn, PASSWORD)
-    assert views == ["informe_diario", "partidos", "partidos_equipo"]
+    assert views == [
+        "informe_diario",
+        "informe_futbol",
+        "informe_tenis",
+        "partidos",
+        "partidos_equipo",
+    ]
     url = make_url(normalize_url(URL)).set(username=ROLE, password=PASSWORD)
     eng = create_engine(url)
     yield eng
