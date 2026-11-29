@@ -1,0 +1,523 @@
+{
+ "version": 1,
+ "fecha_informe": "2026-11-30",
+ "generado_en": "2026-11-29T23:50:48.619870+00:00",
+ "zona_horaria": "America/Bogota",
+ "modelo": "ensemble_v1",
+ "umbrales": {
+  "alta_1x2": "confianza Alta del modelo",
+  "alta_lineas": 0.65,
+  "favorito": 0.6
+ },
+ "resumen": null,
+ "futbol": [
+  {
+   "event_id": "1584481",
+   "competicion": "Süper Lig",
+   "competicion_clave": "tur_super_lig",
+   "inicio_utc": "2026-11-30T16:00:00+00:00",
+   "local": "Göztepe",
+   "visitante": "Trabzonspor",
+   "local_id": 27948,
+   "visitante_id": 1119,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.3556,
+     "draw": 0.2406,
+     "away": 0.4037
+    },
+    "mercado": {
+     "home": 0.2853,
+     "draw": 0.2442,
+     "away": 0.4705
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.72,
+    "away": 1.45,
+    "total": 3.17
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.614,
+    "mercado_si": 0.5833,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.614,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6317,
+    "mercado_si": 0.6156,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6317,
+    "alta": false
+   },
+   "corners_esperados": 10.06,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6734,
+    "mercado_si": 0.6203,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6734,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1550212",
+   "competicion": "Serie A",
+   "competicion_clave": "ita_serie_a",
+   "inicio_utc": "2026-11-30T17:30:00+00:00",
+   "local": "Lecce",
+   "visitante": "Atalanta",
+   "local_id": 336,
+   "visitante_id": 337,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.1858,
+     "draw": 0.2303,
+     "away": 0.584
+    },
+    "mercado": {
+     "home": 0.2299,
+     "draw": 0.2456,
+     "away": 0.5245
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.19,
+    "away": 1.68,
+    "total": 2.87
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.546,
+    "mercado_si": 0.5925,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.546,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5691,
+    "mercado_si": 0.625,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5691,
+    "alta": false
+   },
+   "corners_esperados": 9.74,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6371,
+    "mercado_si": 0.6388,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6371,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1584476",
+   "competicion": "Süper Lig",
+   "competicion_clave": "tur_super_lig",
+   "inicio_utc": "2026-11-30T18:00:00+00:00",
+   "local": "Beşiktaş",
+   "visitante": "Galatasaray",
+   "local_id": 1093,
+   "visitante_id": 899,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.4519,
+     "draw": 0.2338,
+     "away": 0.3143
+    },
+    "mercado": {
+     "home": 0.4364,
+     "draw": 0.2593,
+     "away": 0.3043
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.87,
+    "away": 1.35,
+    "total": 3.22
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.624,
+    "mercado_si": 0.6235,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.624,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6297,
+    "mercado_si": 0.6522,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6297,
+    "alta": false
+   },
+   "corners_esperados": 9.8,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6441,
+    "mercado_si": 0.6177,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6441,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1550208",
+   "competicion": "Serie A",
+   "competicion_clave": "ita_serie_a",
+   "inicio_utc": "2026-11-30T19:45:00+00:00",
+   "local": "Cagliari",
+   "visitante": "AC Milan",
+   "local_id": 332,
+   "visitante_id": 340,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.1767,
+     "draw": 0.2321,
+     "away": 0.5912
+    },
+    "mercado": {
+     "home": 0.2001,
+     "draw": 0.2547,
+     "away": 0.5452
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.18,
+    "away": 1.56,
+    "total": 2.74
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5168,
+    "mercado_si": 0.4936,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5168,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5511,
+    "mercado_si": 0.5147,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5511,
+    "alta": false
+   },
+   "corners_esperados": 8.26,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.4439,
+    "mercado_si": 0.5497,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5561,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1570467",
+   "competicion": "LaLiga",
+   "competicion_clave": "esp_laliga",
+   "inicio_utc": "2026-11-30T20:00:00+00:00",
+   "local": "Espanyol",
+   "visitante": "Getafe",
+   "local_id": 215,
+   "visitante_id": 210,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.4775,
+     "draw": 0.299,
+     "away": 0.2235
+    },
+    "mercado": {
+     "home": 0.4941,
+     "draw": 0.298,
+     "away": 0.2078
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.22,
+    "away": 0.82,
+    "total": 2.04
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.3354,
+    "mercado_si": 0.4015,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.6646,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.3996,
+    "mercado_si": 0.4577,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.6004,
+    "alta": false
+   },
+   "corners_esperados": 9.17,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5669,
+    "mercado_si": 0.5674,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5669,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1575547",
+   "competicion": "Primeira Liga",
+   "competicion_clave": "por_primeira_liga",
+   "inicio_utc": "2026-11-30T20:15:00+00:00",
+   "local": "Benfica",
+   "visitante": "Famalicao",
+   "local_id": 627,
+   "visitante_id": 618,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.7814,
+     "draw": 0.1578,
+     "away": 0.0609
+    },
+    "mercado": {
+     "home": 0.8173,
+     "draw": 0.1159,
+     "away": 0.0668
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.16,
+    "away": 0.81,
+    "total": 2.97
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5707,
+    "mercado_si": 0.6588,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5707,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4937,
+    "mercado_si": 0.4737,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5063,
+    "alta": false
+   },
+   "corners_esperados": 11.22,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7873,
+    "mercado_si": 0.6215,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7873,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1575548",
+   "competicion": "Primeira Liga",
+   "competicion_clave": "por_primeira_liga",
+   "inicio_utc": "2026-11-30T20:15:00+00:00",
+   "local": "Casa Pia",
+   "visitante": "SC Braga",
+   "local_id": 620,
+   "visitante_id": 630,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.1073,
+     "draw": 0.2248,
+     "away": 0.6679
+    },
+    "mercado": {
+     "home": 0.1344,
+     "draw": 0.2209,
+     "away": 0.6448
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 0.79,
+    "away": 1.53,
+    "total": 2.32
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4091,
+    "mercado_si": 0.4806,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5909,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4311,
+    "mercado_si": 0.4372,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5689,
+    "alta": false
+   },
+   "corners_esperados": 9.05,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5504,
+    "mercado_si": 0.5844,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5504,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1639841",
+   "competicion": "LigaPro Serie A",
+   "competicion_clave": "ecu_ligapro",
+   "inicio_utc": "2026-11-30T20:30:00+00:00",
+   "local": "Mushuc Runa SC",
+   "visitante": "Tecnico Universitario",
+   "local_id": 676,
+   "visitante_id": 678,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.558,
+     "draw": 0.2447,
+     "away": 0.1973
+    },
+    "mercado": {
+     "home": 0.3464,
+     "draw": 0.2796,
+     "away": 0.3739
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.69,
+    "away": 0.99,
+    "total": 2.68
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5005,
+    "mercado_si": 0.4364,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5005,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5154,
+    "mercado_si": 0.5483,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5154,
+    "alta": false
+   },
+   "corners_esperados": 10.59,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7292,
+    "mercado_si": 0.6343,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7292,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  }
+ ],
+ "tenis": [],
+ "omitidos": [],
+ "avisos": [],
+ "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-11-30\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 8\n- Partidos ATP: 0\n- Partidos WTA: 0\n\n---\n\n# FÚTBOL\n\n## Süper Lig\n\n### Göztepe vs Trabzonspor\n\nHora: 11:00\n\n**1X2**\n- Local: 35.6%\n- Empate: 24.1%\n- Visitante: 40.4%\n\n**Goles**\n- Esperados: 3.17\n- Más de 0.5: 95.5%\n- Más de 1.5: 82.8%\n- Más de 2.5: 61.4%\n- Más de 3.5: 39.1%\n- Más de 4.5: 21.4%\n- Ambos marcan: Sí 63.2% · No 36.8%\n\n**Córners**\n- Esperados: 10.06\n- Más de 7.5: 78.5%\n- Más de 8.5: 67.3%\n- Más de 9.5: 54.9%\n- Más de 10.5: 42.4%\n- Más de 11.5: 31.0%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Elo: Göztepe 1558 vs Trabzonspor 1656 (diferencia -98, sin contar localía)\n- Goles esperados (Poisson): 1.72 – 1.45\n- Partidos de histórico usados: 82 y 94\n- Diferencia máxima entre modelos: 12.1 pp\n\n### Beşiktaş vs Galatasaray\n\nHora: 13:00\n\n**1X2**\n- Local: 45.2%\n- Empate: 23.4%\n- Visitante: 31.4%\n\n**Goles**\n- Esperados: 3.22\n- Más de 0.5: 95.7%\n- Más de 1.5: 83.4%\n- Más de 2.5: 62.4%\n- Más de 3.5: 40.2%\n- Más de 4.5: 22.3%\n- Ambos marcan: Sí 63.0% · No 37.0%\n\n**Córners**\n- Esperados: 9.80\n- Más de 7.5: 76.1%\n- Más de 8.5: 64.4%\n- Más de 9.5: 51.7%\n- Más de 10.5: 39.2%\n- Más de 11.5: 28.1%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Elo: Beşiktaş 1654 vs Galatasaray 1701 (diferencia -47, sin contar localía)\n- Goles esperados (Poisson): 1.87 – 1.35\n- Partidos de histórico usados: 109 y 111\n- Diferencia máxima entre modelos: 10.4 pp\n\n## Serie A\n\n### Lecce vs Atalanta\n\nHora: 12:30\n\n**1X2**\n- Local: 18.6%\n- Empate: 23.0%\n- Visitante: 58.4%\n\n**Goles**\n- Esperados: 2.87\n- Más de 0.5: 93.9%\n- Más de 1.5: 78.3%\n- Más de 2.5: 54.6%\n- Más de 3.5: 32.3%\n- Más de 4.5: 16.3%\n- Ambos marcan: Sí 56.9% · No 43.1%\n\n**Córners**\n- Esperados: 9.74\n- Más de 7.5: 75.5%\n- Más de 8.5: 63.7%\n- Más de 9.5: 50.9%\n- Más de 10.5: 38.4%\n- Más de 11.5: 27.4%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Elo: Lecce 1416 vs Atalanta 1555 (diferencia -138, sin contar localía)\n- Goles esperados (Poisson): 1.19 – 1.68\n- Partidos de histórico usados: 88 y 116\n- Diferencia máxima entre modelos: 3.3 pp\n\n### Cagliari vs AC Milan\n\nHora: 14:45\n\n**1X2**\n- Local: 17.7%\n- Empate: 23.2%\n- Visitante: 59.1%\n\n**Goles**\n- Esperados: 2.74\n- Más de 0.5: 93.2%\n- Más de 1.5: 76.3%\n- Más de 2.5: 51.7%\n- Más de 3.5: 29.5%\n- Más de 4.5: 14.3%\n- Ambos marcan: Sí 55.1% · No 44.9%\n\n**Córners**\n- Esperados: 8.26\n- Más de 7.5: 58.3%\n- Más de 8.5: 44.4%\n- Más de 9.5: 31.6%\n- Más de 10.5: 21.1%\n- Más de 11.5: 13.2%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Elo: Cagliari 1461 vs AC Milan 1637 (diferencia -176, sin contar localía)\n- Goles esperados (Poisson): 1.18 – 1.56\n- Partidos de histórico usados: 88 y 103\n- Diferencia máxima entre modelos: 8.5 pp\n\n## LaLiga\n\n### Espanyol vs Getafe\n\nHora: 15:00\n\n**1X2**\n- Local: 47.7%\n- Empate: 29.9%\n- Visitante: 22.4%\n\n**Goles**\n- Esperados: 2.04\n- Más de 0.5: 86.6%\n- Más de 1.5: 61.0%\n- Más de 2.5: 33.5%\n- Más de 3.5: 15.1%\n- Más de 4.5: 5.7%\n- Ambos marcan: Sí 40.0% · No 60.0%\n\n**Córners**\n- Esperados: 9.17\n- Más de 7.5: 69.6%\n- Más de 8.5: 56.7%\n- Más de 9.5: 43.5%\n- Más de 10.5: 31.5%\n- Más de 11.5: 21.4%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Elo: Espanyol 1475 vs Getafe 1439 (diferencia +36, sin contar localía)\n- Goles esperados (Poisson): 1.22 – 0.82\n- Partidos de histórico usados: 89 y 95\n- Diferencia máxima entre modelos: 6.6 pp\n\n## Primeira Liga\n\n### Benfica vs Famalicao\n\nHora: 15:15\n\n**1X2**\n- Local: 78.1%\n- Empate: 15.8%\n- Visitante: 6.1%\n\n**Goles**\n- Esperados: 2.97\n- Más de 0.5: 94.6%\n- Más de 1.5: 80.0%\n- Más de 2.5: 57.1%\n- Más de 3.5: 34.7%\n- Más de 4.5: 18.0%\n- Ambos marcan: Sí 49.4% · No 50.6%\n\n**Córners**\n- Esperados: 11.22\n- Más de 7.5: 87.1%\n- Más de 8.5: 78.7%\n- Más de 9.5: 68.3%\n- Más de 10.5: 56.7%\n- Más de 11.5: 44.8%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Elo: Benfica 1750 vs Famalicao 1545 (diferencia +205, sin contar localía)\n- Goles esperados (Poisson): 2.16 – 0.81\n- Partidos de histórico usados: 116 y 79\n- Diferencia máxima entre modelos: 7.3 pp\n\n### Casa Pia vs SC Braga\n\nHora: 15:15\n\n**1X2**\n- Local: 10.7%\n- Empate: 22.5%\n- Visitante: 66.8%\n\n**Goles**\n- Esperados: 2.32\n- Más de 0.5: 89.8%\n- Más de 1.5: 67.7%\n- Más de 2.5: 40.9%\n- Más de 3.5: 20.5%\n- Más de 4.5: 8.6%\n- Ambos marcan: Sí 43.1% · No 56.9%\n\n**Córners**\n- Esperados: 9.05\n- Más de 7.5: 68.1%\n- Más de 8.5: 55.0%\n- Más de 9.5: 41.9%\n- Más de 10.5: 29.9%\n- Más de 11.5: 20.1%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Elo: Casa Pia 1422 vs SC Braga 1618 (diferencia -196, sin contar localía)\n- Goles esperados (Poisson): 0.79 – 1.53\n- Partidos de histórico usados: 81 y 123\n- Diferencia máxima entre modelos: 2.6 pp\n\n## LigaPro Serie A\n\n### Mushuc Runa SC vs Tecnico Universitario\n\nHora: 15:30\n\n**1X2**\n- Local: 55.8%\n- Empate: 24.5%\n- Visitante: 19.7%\n\n**Goles**\n- Esperados: 2.68\n- Más de 0.5: 92.8%\n- Más de 1.5: 75.1%\n- Más de 2.5: 50.0%\n- Más de 3.5: 28.1%\n- Más de 4.5: 13.4%\n- Ambos marcan: Sí 51.5% · No 48.5%\n\n**Córners**\n- Esperados: 10.59\n- Más de 7.5: 82.8%\n- Más de 8.5: 72.9%\n- Más de 9.5: 61.3%\n- Más de 10.5: 49.0%\n- Más de 11.5: 37.1%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Elo: Mushuc Runa SC 1462 vs Tecnico Universitario 1415 (diferencia +47, sin contar localía)\n- Goles esperados (Poisson): 1.69 – 0.99\n- Partidos de histórico usados: 112 y 104\n- Diferencia máxima entre modelos: 2.5 pp\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 758 de 1407 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Alta: 236 de 332 (71%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 332 de 595 (56%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 190 de 480 (40%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 799 de 1407 (57%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 648 de 1201 (54%); el modelo esperaba 57%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 77% de media, ocurrió en 78% de 1407 partidos; lado más probable acertado 1101 de 1407 (78%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 55% de 1407 partidos; lado más probable acertado 799 de 1407 (57%)\n- Más de 3.5 goles: predicho 32% de media, ocurrió en 34% de 1407 partidos; lado más probable acertado 937 de 1407 (67%)\n- Ambos marcan: predicho 55% de media, ocurrió en 53% de 1201 partidos; lado más probable acertado 648 de 1201 (54%)\n- Más de 8.5 córners: predicho 63% de media, ocurrió en 65% de 1365 partidos; lado más probable acertado 863 de 1365 (63%)\n- Más de 9.5 córners: predicho 51% de media, ocurrió en 52% de 1365 partidos; lado más probable acertado 768 de 1365 (56%)\n- Más de 10.5 córners: predicho 39% de media, ocurrió en 41% de 1365 partidos; lado más probable acertado 798 de 1365 (58%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=4227, Brier 0.193, LogLoss 0.570, ECE 0.015\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 9714\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 56\n- Partidos de fútbol del día (todas las ligas): 156\n- Partidos de fútbol en competiciones autorizadas: 8\n- Mercado de referencia (evaluación): partidos consultados: 66\n- Mercado de referencia (evaluación): partidos con datos: 66\n- Partidos de tenis guardados: 8\n- Llamadas a APIs: api_football 169, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
+}
