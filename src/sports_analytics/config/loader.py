@@ -98,6 +98,7 @@ class ModelsConfig(BaseModel):
     confidence: dict[str, Any]
     market: MarketConfig = Field(default_factory=MarketConfig)
     paper_trading: dict[str, Any] = Field(default_factory=lambda: {"enabled": False, "rules": []})
+    datastake: dict[str, Any] = Field(default_factory=dict)
 
     @model_validator(mode="after")
     def _check_weights(self) -> ModelsConfig:

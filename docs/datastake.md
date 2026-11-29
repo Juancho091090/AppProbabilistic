@@ -1,0 +1,71 @@
+# Integración con DataStake
+
+DataStake (repositorio `Juancho091090/DataStake`, Spring Boot) muestra el informe diario y
+los módulos de confianza alta y favoritos con 60 % o más. Las cifras salen solo de aquí:
+DataStake no calcula probabilidades, solo las muestra (y cuenta los últimos 10 partidos).
+
+## Qué recibe DataStake
+
+1. **Archivo diario** (`datastake/feed.py`): un JSON por fecha de informe, guardado en la
+   tabla `datastake_feed` al terminar el informe de cada noche. Copia del más reciente en
+   `datastake/latest.json` de la rama `metrics-data`.
+2. **Datos frescos**: vistas de solo lectura del esquema `datastake` en Neon, que siempre
+   reflejan la base actual (resultados, estadísticas y córners que van llegando).
+
+DataStake se conecta con el rol `datastake_ro`, que **solo** puede hacer `SELECT` sobre el
+esquema `datastake`: no ve las tablas internas, sus sesiones son de solo lectura y cada
+consulta tiene un máximo de 15 s.
+
+## Vistas (contrato: no quitar ni renombrar columnas)
+
+| Vista | Una fila por | Columnas |
+|---|---|---|
+| `datastake.informe_diario` | fecha de informe | `fecha_informe`, `generado_en`, `version`, `contenido` (JSON del archivo) |
+| `datastake.partidos` | partido de fútbol | `event_id`, `competicion_clave`, `competicion`, `temporada`, `kickoff_utc`, `local_id`, `local`, `visitante_id`, `visitante`, `estado`, `goles_local`, `goles_visitante` |
+| `datastake.partidos_equipo` | partido terminado y equipo | `event_id`, `kickoff_utc`, `temporada`, `competicion_clave`, `competicion`, `equipo_id`, `equipo`, `rival_id`, `rival`, `condicion` (L/V), `goles_favor`, `goles_contra`, `resultado` (G/E/P), `goles_total`, `ambos_marcan`, `corners_favor`, `corners_contra`, `corners_total`, `tiros_arco_favor`, `tiros_arco_contra`, `xg_favor`, `xg_contra` |
+
+Los córners son nulos cuando la API todavía no entregó las estadísticas de ese partido.
+Para agregar columnas: nueva migración con `CREATE OR REPLACE VIEW` (solo se pueden
+añadir al final).
+
+## Archivo diario (versión 1)
+
+```json
+{
+  "version": 1, "fecha_informe": "2026-11-29", "generado_en": "...", "zona_horaria": "America/Bogota",
+  "modelo": "ensemble_v1", "resumen": "texto de Claude o null",
+  "umbrales": {"alta_1x2": "confianza Alta del modelo", "alta_lineas": 0.65, "favorito": 0.60},
+  "futbol": [{
+    "event_id": "...", "competicion": "...", "competicion_clave": "...", "inicio_utc": "...",
+    "local": "...", "visitante": "...", "local_id": 10, "visitante_id": 20, "confianza": "high|medium|low",
+    "x12": {"modelo": {"home": 0.62, "draw": 0.22, "away": 0.16}, "mercado": {...} | null,
+            "favorito_modelo": "home", "favorito_mercado": "home" | null},
+    "goles_esperados": {"home": 1.71, "away": 0.94, "total": 2.65},
+    "goles_2_5":    {"linea": "2.5", "modelo_si": 0.70, "mercado_si": 0.62, "casa": "Pinnacle",
+                     "lado_modelo": "si|no", "prob_lado_modelo": 0.70, "alta": true},
+    "ambos_marcan": {...igual, "linea": null},
+    "corners_esperados": 9.4, "corners_8_5": {...igual},
+    "marcas": {"alta_1x2": true, "favorito_60_modelo": true, "favorito_60_mercado": false}
+  }],
+  "tenis": [{"event_id": "...", "circuito": "ATP", "torneo": "...", "superficie": "clay",
+             "inicio_utc": "...", "jugador_a": "...", "jugador_b": "...",
+             "modelo": {"a": 0.64, "b": 0.36}, "confianza": "high"}],
+  "omitidos": [], "avisos": [], "informe_markdown": "..."
+}
+```
+
+- `mercado`: casa de referencia (Pinnacle; si no, la de menor margen), margen quitado de
+  forma proporcional, igual que la regla del canal.
+- `alta` en goles, córners y ambos marcan: el lado al que el modelo da `alta_lineas` o más.
+- Umbrales en `models.yaml → datastake`.
+
+## Activar el acceso
+
+1. Crear el secreto de GitHub **`DATASTAKE_RO_PASSWORD`** en este repositorio
+   (Settings → Secrets and variables → Actions): 16 caracteres o más, con letras y números.
+2. Ejecutar el workflow **datastake-access** (Actions → datastake-access → Run workflow).
+   Aplica las migraciones y crea o actualiza el rol `datastake_ro`.
+3. En DataStake, la misma contraseña va en `APPPROB_DB_PASSWORD` (ver el README de DataStake).
+
+Para cambiar la contraseña: actualizar el secreto, volver a ejecutar el workflow y cambiarla
+en DataStake.

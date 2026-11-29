@@ -1,0 +1,33 @@
+name: datastake-access
+
+# Crea o actualiza el rol de solo lectura "datastake_ro" en Neon para la app DataStake.
+# Solo puede leer el esquema "datastake" (vistas). La contraseña está en el secreto
+# DATASTAKE_RO_PASSWORD (16+ caracteres, letras y números); nunca se imprime.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: datastake-access
+  cancel-in-progress: false
+
+jobs:
+  grant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      DATASTAKE_RO_PASSWORD: ${{ secrets.DATASTAKE_RO_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - name: Migraciones (vistas del esquema datastake)
+        run: alembic upgrade head
+      - name: Rol de solo lectura
+        run: sports-analytics datastake-grant

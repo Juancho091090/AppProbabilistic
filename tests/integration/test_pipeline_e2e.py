@@ -16,13 +16,14 @@ from datetime import UTC, datetime, timedelta
 
 import httpx
 import pytest
-from sqlalchemy import func, select
+from sqlalchemy import func, select, text
 
 from sports_analytics.config.settings import Settings
 from sports_analytics.data.clients.api_football import ApiFootballClient
 from sports_analytics.data.clients.tennis_api import TennisApiClient
 from sports_analytics.db.models import (
     DataSource,
+    DatastakeFeed,
     FootballMatchRow,
     FootballStatistics,
     MarketLine,
@@ -515,6 +516,42 @@ def test_day1_full_pipeline(env, app_config):
         paper = s.scalars(select(PaperSelection)).all()
         assert paper and all(p.status == "open" and p.price_taken > 1 for p in paper)
         assert {p.rule for p in paper} >= {"mercado_favorito"}
+        # Archivo diario para DataStake: mismas probabilidades del informe, con equipos y mercado
+        feed = s.get(DatastakeFeed, out.payload.report_date)
+        assert feed is not None and feed.version == 1
+        doc = feed.payload
+        assert len(doc["futbol"]) == 2 and len(doc["tenis"]) == 1
+        assert doc["umbrales"]["alta_lineas"] == 0.65 and doc["umbrales"]["favorito"] == 0.6
+        by_id = {x["event_id"]: x for x in doc["futbol"]}
+        f0 = out.payload.football[0].forecasts[0]
+        assert by_id[f0.event_id]["x12"]["modelo"]["home"] == round(f0.markets["1x2"]["home"], 4)
+        assert all(x["local_id"] and x["visitante_id"] for x in doc["futbol"])
+        up1 = by_id["up1"]
+        assert up1["x12"]["mercado"] and up1["goles_2_5"]["mercado_si"] is not None
+        assert up1["goles_2_5"]["casa"] == "Pinnacle"
+        assert up1["marcas"]["favorito_60_mercado"] == (max(up1["x12"]["mercado"].values()) >= 0.6)
+        # Vistas de solo lectura: últimos partidos de un equipo con córners del partido
+        rows = s.execute(
+            text(
+                "SELECT equipo, rival, condicion, goles_favor, goles_contra, resultado, "
+                "corners_total FROM datastake.partidos_equipo WHERE equipo_id = :t "
+                "ORDER BY kickoff_utc DESC LIMIT 10"
+            ),
+            {"t": up1["local_id"]},
+        ).all()
+        assert len(rows) == 10 and {r.condicion for r in rows} <= {"L", "V"}
+        assert all(
+            r.resultado
+            == (
+                "G"
+                if r.goles_favor > r.goles_contra
+                else "E"
+                if r.goles_favor == r.goles_contra
+                else "P"
+            )
+            for r in rows
+        )
+        assert s.execute(text("SELECT count(*) FROM datastake.informe_diario")).scalar() == 1
         # Mercados de línea: solo up1 (Pinnacle) los trae; un lado por regla
         lines = s.scalars(select(MarketLine)).all()
         assert {(x.market, x.line) for x in lines} == {

@@ -162,3 +162,9 @@ paper_trading:
   rules: [mercado_favorito_60, modelo_alta, modelo_valor_esperado, mercado_favorito,
           goles_2_5_modelo, corners_8_5_modelo, btts_modelo,
           h1_favorito_70, h2_favorito_60_tur_por]
+
+# Archivo diario para DataStake (datastake/feed.py; vista datastake.informe_diario en Neon)
+datastake:
+  enabled: true
+  alta_lineas: 0.65   # goles 2.5, córners 8.5 y ambos marcan: lado del modelo con 65 % o más
+  favorito: 0.60      # favorito 1X2 con 60 % o más (modelo o mercado sin margen)

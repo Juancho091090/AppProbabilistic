@@ -159,6 +159,8 @@ jobs:
       - run: alembic upgrade head
       - name: Exportar registro
         run: sports-analytics export-paper --output-dir "$RUNNER_TEMP/paper"
+      - name: Exportar archivo diario de DataStake
+        run: sports-analytics export-datastake --output "$RUNNER_TEMP/datastake/latest.json"
       - name: Publicar en la rama metrics-data
         run: |
           git config user.name "github-actions[bot]"
@@ -167,6 +169,9 @@ jobs:
           git switch -C metrics-data origin/metrics-data
           mkdir -p paper
           cp "$RUNNER_TEMP/paper/latest.json" "$RUNNER_TEMP/paper/sheet_update.json" paper/
-          git add paper
+          if [ -f "$RUNNER_TEMP/datastake/latest.json" ]; then
+            mkdir -p datastake && cp "$RUNNER_TEMP/datastake/latest.json" datastake/latest.json
+          fi
+          git add paper datastake 2>/dev/null || git add paper
           git commit -m "registro simulado $(TZ=America/Bogota date +%F-%H%M) (run ${GITHUB_RUN_ID})" || exit 0
           git push origin metrics-data

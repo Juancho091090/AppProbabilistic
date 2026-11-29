@@ -209,6 +209,18 @@ class PaperSelection(Base):
     settled_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
 
 
+class DatastakeFeed(Base):
+    """Archivo diario para DataStake (una fila por fecha de informe; ver datastake/feed.py)."""
+
+    __tablename__ = "datastake_feed"
+
+    report_date: Mapped[date] = mapped_column(Date, primary_key=True)
+    generated_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    run_id: Mapped[int | None] = mapped_column(Integer)
+    version: Mapped[int] = mapped_column(Integer)
+    payload: Mapped[dict[str, Any]] = mapped_column(JSON)
+
+
 class TennisMatchRow(TimestampMixin, Base):
     __tablename__ = "tennis_matches"
     __table_args__ = (

@@ -589,6 +589,48 @@ def _export_paper(args: argparse.Namespace) -> int:
     return 0
 
 
+def _export_datastake(args: argparse.Namespace) -> int:
+    """Copia del archivo diario de DataStake (el más reciente) para la rama metrics-data."""
+    import json
+
+    from sqlalchemy import select
+
+    from sports_analytics.db.models import DatastakeFeed
+    from sports_analytics.db.session import session_scope
+
+    settings = get_settings()
+    with session_scope(settings.database_url) as s:
+        row = s.scalars(select(DatastakeFeed).order_by(DatastakeFeed.report_date.desc())).first()
+        if row is None:
+            print("Sin archivo diario todavía")
+            return 0
+        out = Path(args.output)
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(row.payload, ensure_ascii=False, indent=1), encoding="utf-8")
+        n = len(row.payload.get("futbol", [])), len(row.payload.get("tenis", []))
+        print(f"Archivo del {row.report_date}: {n[0]} partidos de fútbol, {n[1]} de tenis -> {out}")
+    return 0
+
+
+def _datastake_grant(_: argparse.Namespace) -> int:
+    """Crea o actualiza el rol de solo lectura de DataStake (contraseña en DATASTAKE_RO_PASSWORD)."""
+    import os
+
+    from sports_analytics.datastake.access import ROLE, grant_access
+    from sports_analytics.db.session import get_engine
+
+    settings = get_settings()
+    password = os.environ.get("DATASTAKE_RO_PASSWORD")
+    try:
+        with get_engine(settings.database_url).begin() as conn:
+            views = grant_access(conn, password)
+    except ValueError as exc:
+        print(f"No se cambió nada: {exc}")
+        return 2
+    print(f"Rol {ROLE} listo: solo lectura sobre {', '.join(views) or '(ninguna vista)'}")
+    return 0
+
+
 def _historical_odds(args: argparse.Namespace) -> int:
     """Descarga cuotas de cierre de football-data.co.uk y prueba patrones (sin APIs propias)."""
     import json
@@ -853,6 +895,14 @@ def build_parser() -> argparse.ArgumentParser:
     pp.add_argument("--days", type=int, default=3, help="filas creadas o liquidadas en N días")
     pp.add_argument("--tab", default="Registro simulado")
     pp.set_defaults(func=_export_paper)
+
+    ds = sub.add_parser("export-datastake", help="Archivo diario de DataStake (el más reciente)")
+    ds.add_argument("--output", default="reports/datastake/latest.json")
+    ds.set_defaults(func=_export_datastake)
+
+    sub.add_parser(
+        "datastake-grant", help="Rol de solo lectura de DataStake (DATASTAKE_RO_PASSWORD)"
+    ).set_defaults(func=_datastake_grant)
 
     lv = sub.add_parser("export-live", help="Partidos reales del informe (JSON para la hoja)")
     lv.add_argument("--output", default="reports/metrics/live.json")

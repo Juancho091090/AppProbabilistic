@@ -20,6 +20,9 @@ from sports_analytics.core.timeutils import ensure_utc, local_today, now_utc, to
 from sports_analytics.data.clients.api_football import ApiFootballClient
 from sports_analytics.data.clients.tennis_api import TennisApiClient
 from sports_analytics.data.schemas import FootballMatch, TennisMatch
+from sports_analytics.datastake.feed import build_feed as build_datastake_feed
+from sports_analytics.datastake.feed import save_feed as save_datastake_feed
+from sports_analytics.datastake.feed import team_ids_for as datastake_team_ids
 from sports_analytics.db import repository as repo
 from sports_analytics.db.session import session_scope
 from sports_analytics.evaluation.track_record import lines_record, track_record
@@ -462,6 +465,9 @@ def run_daily(
             if narrative is None and svc.narrator and svc.narrator.last_error:
                 issues.append(redact(f"Claude: {svc.narrator.last_error}"))
             run.report_markdown = markdown
+            _datastake_feed(
+                session, config, payload, forecasts, markdown, narrative, run, now, issues
+            )
 
             # 5) Envío
             already = settings.skip_if_already_sent and repo.report_already_sent(
@@ -723,6 +729,32 @@ def _render_short(settings, payload, script, tts, issues):
         script, out, payload.timezone, tts, settings.short_music_file, settings.short_theme
     )
     return out, "clásica"
+
+
+def _datastake_feed(session, config, payload, forecasts, markdown, narrative, run, now, issues):
+    """Archivo diario para DataStake (tabla datastake_feed). Nunca frena el informe."""
+    dcfg = config.models.datastake
+    if not dcfg.get("enabled", True):
+        return
+    try:
+        ids = [f.event_id for f in forecasts if f.sport == "football"]
+        feed = build_datastake_feed(
+            payload,
+            team_ids=datastake_team_ids(session, ids),
+            quotes_1x2=repo.load_market_quotes(session, ids),
+            line_quotes=repo.load_market_lines(session, ids),
+            preferred=config.models.market.preferred_bookmakers,
+            thresholds={k: float(v) for k, v in dcfg.items() if k in ("alta_lineas", "favorito")},
+            summary=narrative.summary if narrative else None,
+            markdown=markdown,
+            model_version=config.models.version,
+        )
+        # Punto de guardado: si falla, solo se deshace el archivo, no el resto de la corrida
+        with session.begin_nested():
+            save_datastake_feed(session, payload.report_date, feed, now, run.id)
+        session.commit()
+    except Exception as exc:  # noqa: BLE001 - DataStake no debe frenar el informe
+        issues.append(redact(f"DataStake: {type(exc).__name__}: {exc}")[:300])
 
 
 def _market_fair(session, config, forecasts, issues) -> dict[str, tuple[float, ...]]:
