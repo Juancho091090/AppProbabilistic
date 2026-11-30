@@ -31078,6 +31078,30 @@
 {
 "kickoff_local": "2026-11-28",
 "report_date": "2026-11-28",
+"competition": "Brasileirão Serie A",
+"match": "Botafogo vs Bahia",
+"p": [
+0.4043,
+0.2584,
+0.3373
+],
+"goals": [
+1,
+2
+],
+"p_over25": 0.5475,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.07,
+3.79,
+3.4
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
 "competition": "Bundesliga",
 "match": "1. FC Köln vs SV Elversberg",
 "p": [
@@ -31720,6 +31744,150 @@
 1.14,
 9.91,
 19.96
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
+"competition": "Liga BetPlay (Primera A)",
+"match": "Santa Fe vs Atletico Nacional",
+"p": [
+0.3152,
+0.2896,
+0.3951
+],
+"goals": [
+1,
+1
+],
+"p_over25": 0.4054,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.06,
+3.07,
+2.55
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
+"competition": "Liga MX",
+"match": "Atlas vs Toluca",
+"p": [
+0.2033,
+0.2223,
+0.5744
+],
+"goals": [
+2,
+2
+],
+"p_over25": 0.5897,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.91,
+4.18,
+2.23
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
+"competition": "Liga MX",
+"match": "Club America vs Monterrey",
+"p": [
+0.59,
+0.2209,
+0.1891
+],
+"goals": [
+0,
+2
+],
+"p_over25": 0.5741,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.12,
+3.44,
+3.73
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
+"competition": "Liga Profesional Argentina",
+"match": "Instituto Cordoba vs River Plate",
+"p": [
+0.319,
+0.2864,
+0.3946
+],
+"goals": [
+0,
+1
+],
+"p_over25": 0.4255,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.58,
+3.16,
+2.01
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
+"competition": "Liga Profesional Argentina",
+"match": "Velez Sarsfield vs Independiente",
+"p": [
+0.4309,
+0.2779,
+0.2912
+],
+"goals": [
+0,
+0
+],
+"p_over25": 0.4464,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.12,
+3.29,
+3.91
+]
+}
+},
+{
+"kickoff_local": "2026-11-28",
+"report_date": "2026-11-28",
+"competition": "LigaPro Serie A",
+"match": "Barcelona SC vs Aucas",
+"p": [
+0.4062,
+0.3082,
+0.2856
+],
+"goals": [
+1,
+3
+],
+"p_over25": 0.3319,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.17,
+3.2,
+3.68
 ]
 }
 },
@@ -32440,6 +32608,1134 @@
 1.88,
 3.74,
 4.32
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "2. Bundesliga",
+"match": "1. FC Magdeburg vs Energie Cottbus",
+"p": [
+0.6436,
+0.1876,
+0.1687
+],
+"goals": [
+2,
+1
+],
+"p_over25": 0.7126,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.39,
+5.63,
+7.23
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "2. Bundesliga",
+"match": "Eintracht Braunschweig vs VfL Wolfsburg",
+"p": [
+0.2807,
+0.2406,
+0.4787
+],
+"goals": [
+1,
+1
+],
+"p_over25": 0.5967,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.3,
+4.39,
+1.75
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "2. Bundesliga",
+"match": "SpVgg Greuther Fürth vs Arminia Bielefeld",
+"p": [
+0.3142,
+0.2529,
+0.433
+],
+"goals": [
+0,
+0
+],
+"p_over25": 0.5608,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.21,
+3.49,
+2.31
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Brasileirão Serie A",
+"match": "Coritiba vs Flamengo",
+"p": [
+0.0731,
+0.1783,
+0.7486
+],
+"goals": [
+2,
+2
+],
+"p_over25": 0.5079,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+5.07,
+4.26,
+1.64
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Brasileirão Serie A",
+"match": "Vitoria vs Santos",
+"p": [
+0.2787,
+0.258,
+0.4634
+],
+"goals": [
+2,
+3
+],
+"p_over25": 0.5238,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.88,
+3.76,
+2.34
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Bundesliga",
+"match": "1899 Hoffenheim vs FC Augsburg",
+"p": [
+0.5664,
+0.2024,
+0.2312
+],
+"goals": [
+0,
+4
+],
+"p_over25": 0.7231,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.86,
+4.6,
+3.66
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Bundesliga",
+"match": "Borussia Dortmund vs Bayer Leverkusen",
+"p": [
+0.5038,
+0.2312,
+0.265
+],
+"goals": [
+1,
+2
+],
+"p_over25": 0.6025,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.12,
+4.02,
+3.28
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Bundesliga",
+"match": "SC Freiburg vs RB Leipzig",
+"p": [
+0.4479,
+0.2251,
+0.327
+],
+"goals": [
+2,
+2
+],
+"p_over25": 0.6632,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.63,
+3.76,
+2.64
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "EFL Championship",
+"match": "Swansea vs Cardiff",
+"p": [
+0.559,
+0.2119,
+0.2291
+],
+"goals": [
+3,
+0
+],
+"p_over25": 0.6793,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.09,
+3.9,
+3.38
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Eredivisie",
+"match": "ADO Den Haag vs Utrecht",
+"p": [
+0.3115,
+0.2491,
+0.4394
+],
+"goals": [
+3,
+4
+],
+"p_over25": 0.5552,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.85,
+3.81,
+2.4
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Eredivisie",
+"match": "Feyenoord vs Ajax",
+"p": [
+0.3621,
+0.223,
+0.4149
+],
+"goals": [
+1,
+1
+],
+"p_over25": 0.6534,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.21,
+4.13,
+2.98
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Eredivisie",
+"match": "Fortuna Sittard vs Heerenveen",
+"p": [
+0.282,
+0.2454,
+0.4726
+],
+"goals": [
+1,
+2
+],
+"p_over25": 0.5664,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.77,
+3.96,
+1.94
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Eredivisie",
+"match": "NEC Nijmegen vs Twente",
+"p": [
+0.2121,
+0.2066,
+0.5813
+],
+"goals": [
+0,
+1
+],
+"p_over25": 0.673,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.85,
+4.25,
+1.86
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Eredivisie",
+"match": "PEC Zwolle vs AZ Alkmaar",
+"p": [
+0.1402,
+0.1974,
+0.6623
+],
+"goals": [
+1,
+1
+],
+"p_over25": 0.5916,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+5.76,
+4.81,
+1.53
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Jupiler Pro League",
+"match": "Antwerp vs Anderlecht",
+"p": [
+0.218,
+0.2313,
+0.5506
+],
+"goals": [
+0,
+1
+],
+"p_over25": 0.5754,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.83,
+4.04,
+1.91
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Jupiler Pro League",
+"match": "St. Truiden vs Genk",
+"p": [
+0.4111,
+0.2463,
+0.3426
+],
+"goals": [
+3,
+3
+],
+"p_over25": 0.585,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.54,
+3.7,
+2.73
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Jupiler Pro League",
+"match": "Standard Liege vs Club Brugge KV",
+"p": [
+0.1565,
+0.1897,
+0.6538
+],
+"goals": [
+3,
+1
+],
+"p_over25": 0.6787,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+5.68,
+4.9,
+1.53
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Jupiler Pro League",
+"match": "Union St. Gilloise vs Gent",
+"p": [
+0.6733,
+0.2163,
+0.1104
+],
+"goals": [
+3,
+1
+],
+"p_over25": 0.4604,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.47,
+4.63,
+7.28
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "LaLiga",
+"match": "Celta Vigo vs Villarreal",
+"p": [
+0.3541,
+0.2661,
+0.3798
+],
+"goals": [
+1,
+2
+],
+"p_over25": 0.509,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.6,
+3.41,
+2.89
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "LaLiga",
+"match": "Deportivo La Coruna vs Barcelona",
+"p": [
+0.0545,
+0.1297,
+0.8158
+],
+"goals": [
+1,
+5
+],
+"p_over25": 0.6838,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+10.75,
+7.27,
+1.24
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "LaLiga",
+"match": "Real Sociedad vs Sevilla",
+"p": [
+0.5338,
+0.2308,
+0.2354
+],
+"goals": [
+2,
+4
+],
+"p_over25": 0.5893,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.16,
+3.67,
+3.44
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "LaLiga",
+"match": "Valencia vs Osasuna",
+"p": [
+0.4712,
+0.2694,
+0.2595
+],
+"goals": [
+1,
+1
+],
+"p_over25": 0.4571,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.11,
+3.23,
+4.13
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Liga 1",
+"match": "Sport Huancayo vs Universitario",
+"p": [
+0.3601,
+0.2521,
+0.3879
+],
+"goals": [
+0,
+0
+],
+"p_over25": 0.5648,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.78,
+3.42,
+3.98
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Liga Profesional Argentina",
+"match": "Rosario Central vs Barracas Central",
+"p": [
+0.5774,
+0.2702,
+0.1524
+],
+"goals": [
+2,
+2
+],
+"p_over25": 0.3547,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.51,
+4.09,
+7.72
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Ligue 1",
+"match": "Auxerre vs Marseille",
+"p": [
+0.2596,
+0.235,
+0.5053
+],
+"goals": [
+0,
+2
+],
+"p_over25": 0.6032,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.04,
+3.83,
+1.93
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Ligue 1",
+"match": "Lyon vs Monaco",
+"p": [
+0.4099,
+0.2568,
+0.3333
+],
+"goals": [
+1,
+3
+],
+"p_over25": 0.5358,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.36,
+3.48,
+3.19
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Ligue 1",
+"match": "Toulouse vs Rennes",
+"p": [
+0.4506,
+0.2356,
+0.3138
+],
+"goals": [
+3,
+2
+],
+"p_over25": 0.6314,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.27,
+3.81,
+3.11
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Premier League",
+"match": "Arsenal vs Manchester City",
+"p": [
+0.5771,
+0.2339,
+0.189
+],
+"goals": [
+2,
+2
+],
+"p_over25": 0.5164,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.09,
+3.86,
+3.49
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Premier League",
+"match": "Brighton vs Newcastle",
+"p": [
+0.6503,
+0.2021,
+0.1476
+],
+"goals": [
+0,
+1
+],
+"p_over25": 0.6013,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.56,
+4.47,
+5.99
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Premier League",
+"match": "Crystal Palace vs Hull City",
+"p": [
+0.5391,
+0.2266,
+0.2344
+],
+"goals": [
+2,
+3
+],
+"p_over25": 0.598,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.03,
+3.75,
+3.75
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Premier League",
+"match": "Everton vs Liverpool",
+"p": [
+0.184,
+0.2268,
+0.5891
+],
+"goals": [
+1,
+1
+],
+"p_over25": 0.5453,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.87,
+4.0,
+1.74
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Premier League",
+"match": "Fulham vs Bournemouth",
+"p": [
+0.2534,
+0.2509,
+0.4956
+],
+"goals": [
+1,
+2
+],
+"p_over25": 0.524,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.91,
+3.48,
+2.54
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Premier League",
+"match": "Sunderland vs Tottenham",
+"p": [
+0.3601,
+0.2808,
+0.359
+],
+"goals": [
+0,
+2
+],
+"p_over25": 0.4539,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.25,
+3.47,
+1.99
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Primeira Liga",
+"match": "FC Porto vs Sporting CP",
+"p": [
+0.4489,
+0.2543,
+0.2968
+],
+"goals": [
+2,
+0
+],
+"p_over25": 0.5168,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.93,
+3.39,
+4.54
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Primeira Liga",
+"match": "GIL Vicente vs Estoril",
+"p": [
+0.6311,
+0.2265,
+0.1424
+],
+"goals": [
+4,
+1
+],
+"p_over25": 0.4985,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.79,
+3.89,
+4.6
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Scottish Premiership",
+"match": "Heart Of Midlothian vs Celtic",
+"p": [
+0.2758,
+0.2273,
+0.4969
+],
+"goals": [
+3,
+1
+],
+"p_over25": 0.6376,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.59,
+4.08,
+1.97
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Serie A",
+"match": "AS Roma vs Monza",
+"p": [
+0.8355,
+0.1194,
+0.0451
+],
+"goals": [
+4,
+0
+],
+"p_over25": 0.6953,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.25,
+7.02,
+10.63
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Serie A",
+"match": "Como vs Juventus",
+"p": [
+0.4965,
+0.2544,
+0.249
+],
+"goals": [
+3,
+0
+],
+"p_over25": 0.4822,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.97,
+3.57,
+4.21
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Serie A",
+"match": "Sassuolo vs Napoli",
+"p": [
+0.1892,
+0.2251,
+0.5857
+],
+"goals": [
+0,
+0
+],
+"p_over25": 0.5619,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.83,
+4.11,
+1.72
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Serie A",
+"match": "Udinese vs Fiorentina",
+"p": [
+0.304,
+0.2492,
+0.4468
+],
+"goals": [
+1,
+0
+],
+"p_over25": 0.577,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+3.48,
+3.46,
+2.2
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Super League Grecia",
+"match": "AEK Athens FC vs PAOK",
+"p": [
+0.5572,
+0.2235,
+0.2192
+],
+"goals": [
+3,
+2
+],
+"p_over25": 0.606,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.67,
+4.09,
+5.14
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Super League Grecia",
+"match": "Aris Thessalonikis vs Olympiakos Piraeus",
+"p": [
+0.1869,
+0.2673,
+0.5458
+],
+"goals": [
+0,
+2
+],
+"p_over25": 0.3899,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+4.21,
+3.71,
+1.88
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Super League Grecia",
+"match": "Atromitos vs Panathinaikos",
+"p": [
+0.1619,
+0.2316,
+0.6065
+],
+"goals": [
+0,
+4
+],
+"p_over25": 0.493,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+7.39,
+4.37,
+1.48
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Super League Grecia",
+"match": "OFI vs Levadiakos",
+"p": [
+0.4374,
+0.2567,
+0.306
+],
+"goals": [
+1,
+0
+],
+"p_over25": 0.5249,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.36,
+3.03,
+3.54
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Süper Lig",
+"match": "Eyüpspor vs Başakşehir",
+"p": [
+0.1227,
+0.1959,
+0.6814
+],
+"goals": [
+1,
+5
+],
+"p_over25": 0.5737,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+7.77,
+5.77,
+1.36
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Süper Lig",
+"match": "Fenerbahçe vs Erzurumspor FK",
+"p": [
+0.7993,
+0.1486,
+0.0521
+],
+"goals": [
+3,
+0
+],
+"p_over25": 0.5801,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+1.23,
+6.84,
+11.96
+]
+}
+},
+{
+"kickoff_local": "2026-11-29",
+"report_date": "2026-11-29",
+"competition": "Süper Lig",
+"match": "Çorum FK vs Kocaelispor",
+"p": [
+0.4469,
+0.2714,
+0.2816
+],
+"goals": [
+0,
+1
+],
+"p_over25": 0.4409,
+"market": {
+"bookmaker": "Pinnacle",
+"prices": [
+2.18,
+3.37,
+3.63
 ]
 }
 }
