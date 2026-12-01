@@ -1,7 +1,7 @@
 {
  "version": 1,
- "fecha_informe": "2026-12-01",
- "generado_en": "2026-11-30T23:50:24.377520+00:00",
+ "fecha_informe": "2026-12-02",
+ "generado_en": "2026-12-01T23:51:30.055635+00:00",
  "zona_horaria": "America/Bogota",
  "modelo": "ensemble_v1",
  "umbrales": {
@@ -9,126 +9,189 @@
   "alta_lineas": 0.65,
   "favorito": 0.6
  },
- "resumen": "La jornada incluye un partido de la Premier League y dos de la Liga BetPlay, y en los tres el modelo asigna la mayor probabilidad individual al equipo local. El acuerdo entre modelos es alto en Coventry vs Ipswich, con una diferencia máxima de 2.8 pp, y menor en América de Cali vs Millonarios, con 8.1 pp. En Bucaramanga vs Deportivo Cali la confianza es baja y los niveles Elo de los equipos están muy próximos.",
+ "resumen": "La jornada reúne 29 partidos de LaLiga, Premier League, Scottish Premiership, Liga BetPlay, Brasileirão y Liga MX. Los modelos coinciden bastante en la mayoría, pero hay desacuerdo notable en Cruzeiro vs Internacional (17.2 pp), Hull City vs Nottingham Forest (14.3 pp) y Santos vs Botafogo (11.6 pp). En varios partidos la probabilidad final queda fuera del rango de los cuatro modelos individuales, así que conviene leerla junto a los porcentajes por modelo.",
  "futbol": [
   {
-   "event_id": "1557491",
+   "event_id": "1570561",
+   "competicion": "LaLiga",
+   "competicion_clave": "esp_laliga",
+   "inicio_utc": "2026-12-02T18:00:00+00:00",
+   "local": "Real Sociedad",
+   "visitante": "Real Madrid",
+   "local_id": 222,
+   "visitante_id": 226,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.1037,
+     "draw": 0.1554,
+     "away": 0.7408
+    },
+    "mercado": {
+     "home": 0.1432,
+     "draw": 0.1711,
+     "away": 0.6857
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.43,
+    "away": 2.44,
+    "total": 3.87
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.7422,
+    "mercado_si": 0.7455,
+    "casa": "Bet365",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7422,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6972,
+    "mercado_si": 0.6496,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6972,
+    "alta": true
+   },
+   "corners_esperados": 10.86,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.755,
+    "mercado_si": 0.6722,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.755,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1557490",
    "competicion": "Premier League",
    "competicion_clave": "eng_premier_league",
-   "inicio_utc": "2026-12-01T20:00:00+00:00",
-   "local": "Coventry",
-   "visitante": "Ipswich",
-   "local_id": 150,
-   "visitante_id": 155,
+   "inicio_utc": "2026-12-02T19:30:00+00:00",
+   "local": "Chelsea",
+   "visitante": "Crystal Palace",
+   "local_id": 168,
+   "visitante_id": 154,
    "confianza": "medium",
    "x12": {
     "modelo": {
-     "home": 0.5092,
-     "draw": 0.2307,
-     "away": 0.2601
+     "home": 0.5446,
+     "draw": 0.2184,
+     "away": 0.237
     },
     "mercado": {
-     "home": 0.4078,
-     "draw": 0.275,
-     "away": 0.3172
+     "home": 0.6053,
+     "draw": 0.2105,
+     "away": 0.1841
     },
     "favorito_modelo": "home",
     "favorito_mercado": "home"
    },
    "goles_esperados": {
-    "home": 1.85,
-    "away": 1.33,
-    "total": 3.18
+    "home": 1.99,
+    "away": 1.38,
+    "total": 3.37
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.616,
-    "mercado_si": 0.5685,
+    "modelo_si": 0.6549,
+    "mercado_si": 0.6451,
     "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.616,
-    "alta": false
+    "prob_lado_modelo": 0.6549,
+    "alta": true
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.6229,
+    "modelo_si": 0.6499,
     "mercado_si": 0.6045,
     "casa": "Betfair",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.6229,
+    "prob_lado_modelo": 0.6499,
     "alta": false
    },
-   "corners_esperados": 8.83,
+   "corners_esperados": 9.87,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.5215,
-    "mercado_si": 0.5648,
-    "casa": "Pinnacle",
+    "modelo_si": 0.6525,
+    "mercado_si": 0.6722,
+    "casa": "Betano",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.5215,
-    "alta": false
+    "prob_lado_modelo": 0.6525,
+    "alta": true
    },
    "marcas": {
     "alta_1x2": false,
     "favorito_60_modelo": false,
-    "favorito_60_mercado": false
+    "favorito_60_mercado": true
    }
   },
   {
-   "event_id": "1651155",
-   "competicion": "Liga BetPlay (Primera A)",
-   "competicion_clave": "col_primera_a",
-   "inicio_utc": "2026-12-01T23:20:00+00:00",
-   "local": "Bucaramanga",
-   "visitante": "Deportivo Cali",
-   "local_id": 97,
-   "visitante_id": 102,
+   "event_id": "1557492",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T19:30:00+00:00",
+   "local": "Hull City",
+   "visitante": "Nottingham Forest",
+   "local_id": 151,
+   "visitante_id": 157,
    "confianza": "low",
    "x12": {
     "modelo": {
-     "home": 0.4408,
-     "draw": 0.2915,
-     "away": 0.2677
+     "home": 0.309,
+     "draw": 0.2635,
+     "away": 0.4275
     },
     "mercado": {
-     "home": 0.4135,
-     "draw": 0.2937,
-     "away": 0.2928
+     "home": 0.2455,
+     "draw": 0.2672,
+     "away": 0.4873
     },
-    "favorito_modelo": "home",
-    "favorito_mercado": "home"
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
    },
    "goles_esperados": {
-    "home": 1.27,
-    "away": 0.93,
-    "total": 2.19
+    "home": 1.17,
+    "away": 1.45,
+    "total": 2.61
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.3757,
-    "mercado_si": 0.4315,
+    "modelo_si": 0.4852,
+    "mercado_si": 0.491,
     "casa": "Pinnacle",
     "lado_modelo": "no",
-    "prob_lado_modelo": 0.6243,
+    "prob_lado_modelo": 0.5148,
     "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.4381,
-    "mercado_si": 0.5,
+    "modelo_si": 0.5307,
+    "mercado_si": 0.5455,
     "casa": "Betfair",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.5619,
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5307,
     "alta": false
    },
-   "corners_esperados": 8.19,
+   "corners_esperados": 9.82,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.4344,
-    "mercado_si": 0.4744,
+    "modelo_si": 0.6468,
+    "mercado_si": 0.6146,
     "casa": "Pinnacle",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.5656,
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6468,
     "alta": false
    },
    "marcas": {
@@ -138,61 +201,1636 @@
    }
   },
   {
-   "event_id": "1651156",
-   "competicion": "Liga BetPlay (Primera A)",
-   "competicion_clave": "col_primera_a",
-   "inicio_utc": "2026-12-02T01:30:00+00:00",
-   "local": "America de Cali",
-   "visitante": "Millonarios",
-   "local_id": 93,
-   "visitante_id": 98,
-   "confianza": "medium",
+   "event_id": "1557493",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T19:30:00+00:00",
+   "local": "Liverpool",
+   "visitante": "Sunderland",
+   "local_id": 166,
+   "visitante_id": 156,
+   "confianza": "high",
    "x12": {
     "modelo": {
-     "home": 0.4631,
-     "draw": 0.2832,
-     "away": 0.2537
+     "home": 0.7462,
+     "draw": 0.1721,
+     "away": 0.0817
     },
     "mercado": {
-     "home": 0.4034,
-     "draw": 0.3277,
-     "away": 0.2689
+     "home": 0.7386,
+     "draw": 0.1677,
+     "away": 0.0938
     },
     "favorito_modelo": "home",
     "favorito_mercado": "home"
    },
    "goles_esperados": {
-    "home": 1.3,
-    "away": 0.96,
-    "total": 2.26
+    "home": 2.13,
+    "away": 0.93,
+    "total": 3.06
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.3936,
-    "mercado_si": 0.4056,
+    "modelo_si": 0.5905,
+    "mercado_si": 0.596,
     "casa": "Pinnacle",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.6064,
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5905,
     "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.4537,
-    "mercado_si": 0.5,
+    "modelo_si": 0.537,
+    "mercado_si": 0.4778,
     "casa": "Betfair",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.5463,
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.537,
     "alta": false
    },
-   "corners_esperados": 8.57,
+   "corners_esperados": 10.53,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.4863,
-    "mercado_si": 0.5108,
+    "modelo_si": 0.7236,
+    "mercado_si": 0.6948,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7236,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1557494",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T19:30:00+00:00",
+   "local": "Manchester City",
+   "visitante": "Leeds",
+   "local_id": 161,
+   "visitante_id": 158,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6011,
+     "draw": 0.2171,
+     "away": 0.1819
+    },
+    "mercado": {
+     "home": 0.5788,
+     "draw": 0.2264,
+     "away": 0.1949
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.9,
+    "away": 1.14,
+    "total": 3.03
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5846,
+    "mercado_si": 0.5844,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5846,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5809,
+    "mercado_si": 0.5769,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5809,
+    "alta": false
+   },
+   "corners_esperados": 10.3,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7002,
+    "mercado_si": 0.6479,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7002,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1556718",
+   "competicion": "Scottish Premiership",
+   "competicion_clave": "sco_premiership",
+   "inicio_utc": "2026-12-02T19:45:00+00:00",
+   "local": "Dundee",
+   "visitante": "Celtic",
+   "local_id": 65092,
+   "visitante_id": 880,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.1197,
+     "draw": 0.1792,
+     "away": 0.701
+    },
+    "mercado": {
+     "home": 0.1056,
+     "draw": 0.1634,
+     "away": 0.731
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.2,
+    "away": 2.13,
+    "total": 3.34
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6479,
+    "mercado_si": 0.6596,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6479,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6201,
+    "mercado_si": 0.5263,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6201,
+    "alta": false
+   },
+   "corners_esperados": 11.02,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7698,
+    "mercado_si": 0.7434,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7698,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1556719",
+   "competicion": "Scottish Premiership",
+   "competicion_clave": "sco_premiership",
+   "inicio_utc": "2026-12-02T19:45:00+00:00",
+   "local": "Falkirk",
+   "visitante": "Motherwell",
+   "local_id": 65083,
+   "visitante_id": 1417,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4343,
+     "draw": 0.2518,
+     "away": 0.3139
+    },
+    "mercado": {
+     "home": 0.3944,
+     "draw": 0.2654,
+     "away": 0.3402
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.5,
+    "away": 1.34,
+    "total": 2.84
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5401,
+    "mercado_si": 0.5513,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5401,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5773,
+    "mercado_si": 0.6156,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5773,
+    "alta": false
+   },
+   "corners_esperados": 9.74,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6371,
+    "mercado_si": 0.7174,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6371,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1556720",
+   "competicion": "Scottish Premiership",
+   "competicion_clave": "sco_premiership",
+   "inicio_utc": "2026-12-02T19:45:00+00:00",
+   "local": "Heart Of Midlothian",
+   "visitante": "Aberdeen",
+   "local_id": 867,
+   "visitante_id": 1202,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6729,
+     "draw": 0.1973,
+     "away": 0.1298
+    },
+    "mercado": {
+     "home": 0.6171,
+     "draw": 0.204,
+     "away": 0.1789
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.0,
+    "away": 1.03,
+    "total": 3.04
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.585,
+    "mercado_si": 0.6114,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.585,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5604,
+    "mercado_si": 0.5714,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5604,
+    "alta": false
+   },
+   "corners_esperados": 10.87,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7561,
+    "mercado_si": 0.7158,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7561,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1556721",
+   "competicion": "Scottish Premiership",
+   "competicion_clave": "sco_premiership",
+   "inicio_utc": "2026-12-02T19:45:00+00:00",
+   "local": "Kilmarnock",
+   "visitante": "Hibernian",
+   "local_id": 1247,
+   "visitante_id": 1169,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.321,
+     "draw": 0.249,
+     "away": 0.43
+    },
+    "mercado": {
+     "home": 0.3017,
+     "draw": 0.2653,
+     "away": 0.433
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.47,
+    "away": 1.54,
+    "total": 3.0
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5777,
+    "mercado_si": 0.5808,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5777,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6075,
+    "mercado_si": 0.6296,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6075,
+    "alta": false
+   },
+   "corners_esperados": 10.69,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7397,
+    "mercado_si": 0.6982,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7397,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1556722",
+   "competicion": "Scottish Premiership",
+   "competicion_clave": "sco_premiership",
+   "inicio_utc": "2026-12-02T19:45:00+00:00",
+   "local": "Rangers",
+   "visitante": "Dundee Utd",
+   "local_id": 949,
+   "visitante_id": 1582,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.7532,
+     "draw": 0.1604,
+     "away": 0.0864
+    },
+    "mercado": {
+     "home": 0.7726,
+     "draw": 0.1354,
+     "away": 0.092
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.42,
+    "away": 1.03,
+    "total": 3.44
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6688,
+    "mercado_si": 0.751,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6688,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5871,
+    "mercado_si": 0.6025,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5871,
+    "alta": false
+   },
+   "corners_esperados": 12.42,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.8707,
+    "mercado_si": 0.799,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.8707,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1556723",
+   "competicion": "Scottish Premiership",
+   "competicion_clave": "sco_premiership",
+   "inicio_utc": "2026-12-02T19:45:00+00:00",
+   "local": "ST Johnstone",
+   "visitante": "ST Mirren",
+   "local_id": 65087,
+   "visitante_id": 1744,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.5518,
+     "draw": 0.2319,
+     "away": 0.2162
+    },
+    "mercado": {
+     "home": 0.4872,
+     "draw": 0.2493,
+     "away": 0.2636
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.74,
+    "away": 1.2,
+    "total": 2.94
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5641,
+    "mercado_si": 0.5772,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5641,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5805,
+    "mercado_si": 0.6025,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5805,
+    "alta": false
+   },
+   "corners_esperados": 10.63,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7332,
+    "mercado_si": 0.7322,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7332,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1557487",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T20:15:00+00:00",
+   "local": "Aston Villa",
+   "visitante": "Everton",
+   "local_id": 164,
+   "visitante_id": 153,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6075,
+     "draw": 0.2265,
+     "away": 0.166
+    },
+    "mercado": {
+     "home": 0.4937,
+     "draw": 0.2588,
+     "away": 0.2475
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.75,
+    "away": 1.02,
+    "total": 2.77
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.523,
+    "mercado_si": 0.5424,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.523,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5318,
+    "mercado_si": 0.5897,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5318,
+    "alta": false
+   },
+   "corners_esperados": 10.09,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6775,
+    "mercado_si": 0.6667,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6775,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1557488",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T20:15:00+00:00",
+   "local": "Bournemouth",
+   "visitante": "Brighton",
+   "local_id": 162,
+   "visitante_id": 163,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4315,
+     "draw": 0.2457,
+     "away": 0.3228
+    },
+    "mercado": {
+     "home": 0.4492,
+     "draw": 0.2629,
+     "away": 0.2879
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.58,
+    "away": 1.4,
+    "total": 2.98
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5733,
+    "mercado_si": 0.5758,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5733,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6027,
+    "mercado_si": 0.6296,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6027,
+    "alta": false
+   },
+   "corners_esperados": 10.15,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6841,
+    "mercado_si": 0.6388,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6841,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1557489",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T20:15:00+00:00",
+   "local": "Brentford",
+   "visitante": "Arsenal",
+   "local_id": 159,
+   "visitante_id": 149,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.2001,
+     "draw": 0.2415,
+     "away": 0.5585
+    },
+    "mercado": {
+     "home": 0.252,
+     "draw": 0.2629,
+     "away": 0.4851
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.17,
+    "away": 1.5,
+    "total": 2.67
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4985,
+    "mercado_si": 0.5245,
     "casa": "Pinnacle",
     "lado_modelo": "no",
-    "prob_lado_modelo": 0.5137,
+    "prob_lado_modelo": 0.5015,
     "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5394,
+    "mercado_si": 0.5714,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5394,
+    "alta": false
+   },
+   "corners_esperados": 9.35,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5893,
+    "mercado_si": 0.6156,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5893,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1557495",
+   "competicion": "Premier League",
+   "competicion_clave": "eng_premier_league",
+   "inicio_utc": "2026-12-02T20:15:00+00:00",
+   "local": "Newcastle",
+   "visitante": "Manchester United",
+   "local_id": 165,
+   "visitante_id": 152,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.5069,
+     "draw": 0.2214,
+     "away": 0.2717
+    },
+    "mercado": {
+     "home": 0.4133,
+     "draw": 0.2471,
+     "away": 0.3396
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.97,
+    "away": 1.49,
+    "total": 3.46
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6722,
+    "mercado_si": 0.6442,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6722,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6696,
+    "mercado_si": 0.6729,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6696,
+    "alta": true
+   },
+   "corners_esperados": 10.08,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6758,
+    "mercado_si": 0.6881,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6758,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1570555",
+   "competicion": "LaLiga",
+   "competicion_clave": "esp_laliga",
+   "inicio_utc": "2026-12-02T20:30:00+00:00",
+   "local": "Barcelona",
+   "visitante": "Atletico Madrid",
+   "local_id": 227,
+   "visitante_id": 219,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.7272,
+     "draw": 0.1601,
+     "away": 0.1127
+    },
+    "mercado": {
+     "home": 0.6891,
+     "draw": 0.1669,
+     "away": 0.144
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.48,
+    "away": 1.26,
+    "total": 3.74
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.7216,
+    "mercado_si": 0.7455,
+    "casa": "Bet365",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7216,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6589,
+    "mercado_si": 0.6881,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6589,
+    "alta": true
+   },
+   "corners_esperados": 9.65,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6261,
+    "mercado_si": 0.6121,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6261,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1651157",
+   "competicion": "Liga BetPlay (Primera A)",
+   "competicion_clave": "col_primera_a",
+   "inicio_utc": "2026-12-02T23:20:00+00:00",
+   "local": "Once Caldas",
+   "visitante": "Independiente Medellin",
+   "local_id": 108,
+   "visitante_id": 100,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4209,
+     "draw": 0.2815,
+     "away": 0.2976
+    },
+    "mercado": {
+     "home": 0.4571,
+     "draw": 0.2897,
+     "away": 0.2531
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.38,
+    "away": 1.02,
+    "total": 2.39
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4284,
+    "mercado_si": 0.4491,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5716,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4809,
+    "mercado_si": 0.504,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5191,
+    "alta": false
+   },
+   "corners_esperados": 9.34,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5882,
+    "mercado_si": 0.6142,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5882,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492480",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Atletico Paranaense",
+   "visitante": "Sao Paulo",
+   "local_id": 386,
+   "visitante_id": 399,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4325,
+     "draw": 0.2712,
+     "away": 0.2963
+    },
+    "mercado": {
+     "home": 0.622,
+     "draw": 0.2235,
+     "away": 0.1545
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.41,
+    "away": 1.11,
+    "total": 2.52
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4616,
+    "mercado_si": 0.5119,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5384,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5108,
+    "mercado_si": 0.5,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5108,
+    "alta": false
+   },
+   "corners_esperados": 10.99,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.767,
+    "mercado_si": 0.7158,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.767,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1492481",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Bahia",
+   "visitante": "Atletico-MG",
+   "local_id": 396,
+   "visitante_id": 391,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.4756,
+     "draw": 0.253,
+     "away": 0.2714
+    },
+    "mercado": {
+     "home": 0.4848,
+     "draw": 0.2541,
+     "away": 0.2611
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.62,
+    "away": 1.2,
+    "total": 2.82
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5363,
+    "mercado_si": 0.5651,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5363,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5652,
+    "mercado_si": 0.6025,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5652,
+    "alta": false
+   },
+   "corners_esperados": 11.3,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7937,
+    "mercado_si": 0.7941,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7937,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492482",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "RB Bragantino",
+   "visitante": "Fluminense",
+   "local_id": 390,
+   "visitante_id": 393,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.3435,
+     "draw": 0.2837,
+     "away": 0.3728
+    },
+    "mercado": {
+     "home": 0.5404,
+     "draw": 0.2456,
+     "away": 0.214
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.29,
+    "away": 1.14,
+    "total": 2.42
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4367,
+    "mercado_si": 0.5524,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5633,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4958,
+    "mercado_si": 0.5483,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5042,
+    "alta": false
+   },
+   "corners_esperados": 10.79,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7487,
+    "mercado_si": 0.7579,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7487,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492483",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Cruzeiro",
+   "visitante": "Internacional",
+   "local_id": 404,
+   "visitante_id": 385,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.6322,
+     "draw": 0.2203,
+     "away": 0.1475
+    },
+    "mercado": {
+     "home": 0.3895,
+     "draw": 0.26,
+     "away": 0.3505
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.7,
+    "away": 1.06,
+    "total": 2.75
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5196,
+    "mercado_si": 0.5825,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5196,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5369,
+    "mercado_si": 0.6296,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5369,
+    "alta": false
+   },
+   "corners_esperados": 10.56,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7262,
+    "mercado_si": 0.7743,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7262,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492484",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Flamengo",
+   "visitante": "Chapecoense-sc",
+   "local_id": 400,
+   "visitante_id": 397,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.8973,
+     "draw": 0.087,
+     "away": 0.0157
+    },
+    "mercado": {
+     "home": 0.8801,
+     "draw": 0.0722,
+     "away": 0.0477
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.69,
+    "away": 0.63,
+    "total": 3.31
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6431,
+    "mercado_si": 0.786,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6431,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4355,
+    "mercado_si": 0.4517,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5645,
+    "alta": false
+   },
+   "corners_esperados": 10.68,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7382,
+    "mercado_si": 0.7832,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7382,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1492485",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Gremio",
+   "visitante": "Mirassol",
+   "local_id": 394,
+   "visitante_id": 401,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.3542,
+     "draw": 0.2746,
+     "away": 0.3712
+    },
+    "mercado": {
+     "home": 0.5311,
+     "draw": 0.2475,
+     "away": 0.2214
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.36,
+    "away": 1.24,
+    "total": 2.6
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4821,
+    "mercado_si": 0.5303,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5179,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5326,
+    "mercado_si": 0.5483,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5326,
+    "alta": false
+   },
+   "corners_esperados": 10.15,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6842,
+    "mercado_si": 0.7278,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6842,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492486",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Palmeiras",
+   "visitante": "Coritiba",
+   "local_id": 392,
+   "visitante_id": 389,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.7537,
+     "draw": 0.1716,
+     "away": 0.0747
+    },
+    "mercado": {
+     "home": 0.3398,
+     "draw": 0.2577,
+     "away": 0.4025
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 2.15,
+    "away": 0.79,
+    "total": 2.94
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5641,
+    "mercado_si": 0.5681,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5641,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.487,
+    "mercado_si": 0.6156,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.513,
+    "alta": false
+   },
+   "corners_esperados": 12.14,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.8539,
+    "mercado_si": 0.7871,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.8539,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492487",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Remo",
+   "visitante": "Corinthians",
+   "local_id": 388,
+   "visitante_id": 395,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.2434,
+     "draw": 0.2701,
+     "away": 0.4865
+    },
+    "mercado": {
+     "home": 0.168,
+     "draw": 0.2295,
+     "away": 0.6026
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.07,
+    "away": 1.35,
+    "total": 2.43
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4374,
+    "mercado_si": 0.504,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5626,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4922,
+    "mercado_si": 0.4737,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5078,
+    "alta": false
+   },
+   "corners_esperados": 10.34,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7046,
+    "mercado_si": 0.708,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7046,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1492488",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Santos",
+   "visitante": "Botafogo",
+   "local_id": 398,
+   "visitante_id": 403,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.5446,
+     "draw": 0.2327,
+     "away": 0.2228
+    },
+    "mercado": {
+     "home": 0.5309,
+     "draw": 0.2369,
+     "away": 0.2322
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.71,
+    "away": 1.25,
+    "total": 2.96
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5677,
+    "mercado_si": 0.6185,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5677,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5883,
+    "mercado_si": 0.6296,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5883,
+    "alta": false
+   },
+   "corners_esperados": 10.2,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6888,
+    "mercado_si": 0.7294,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6888,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1492489",
+   "competicion": "Brasileirão Serie A",
+   "competicion_clave": "bra_serie_a",
+   "inicio_utc": "2026-12-03T00:30:00+00:00",
+   "local": "Vasco DA Gama",
+   "visitante": "Vitoria",
+   "local_id": 402,
+   "visitante_id": 387,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6277,
+     "draw": 0.2231,
+     "away": 0.1492
+    },
+    "mercado": {
+     "home": 0.6427,
+     "draw": 0.2085,
+     "away": 0.1488
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.78,
+    "away": 0.95,
+    "total": 2.73
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.514,
+    "mercado_si": 0.5625,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.514,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.514,
+    "mercado_si": 0.504,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.514,
+    "alta": false
+   },
+   "corners_esperados": 10.28,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6983,
+    "mercado_si": 0.7407,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6983,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1651158",
+   "competicion": "Liga BetPlay (Primera A)",
+   "competicion_clave": "col_primera_a",
+   "inicio_utc": "2026-12-03T01:30:00+00:00",
+   "local": "Atletico Nacional",
+   "visitante": "Santa Fe",
+   "local_id": 95,
+   "visitante_id": 105,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.5395,
+     "draw": 0.2606,
+     "away": 0.1999
+    },
+    "mercado": {
+     "home": 0.6297,
+     "draw": 0.2239,
+     "away": 0.1464
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.45,
+    "away": 0.93,
+    "total": 2.37
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.4232,
+    "mercado_si": 0.5381,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5768,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4657,
+    "mercado_si": 0.504,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5343,
+    "alta": false
+   },
+   "corners_esperados": 9.47,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6048,
+    "mercado_si": 0.5844,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6048,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": true
+   }
+  },
+  {
+   "event_id": "1653454",
+   "competicion": "Liga MX",
+   "competicion_clave": "mex_liga_mx",
+   "inicio_utc": "2026-12-03T02:00:00+00:00",
+   "local": "Toluca",
+   "visitante": "Cruz Azul",
+   "local_id": 791,
+   "visitante_id": 783,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4319,
+     "draw": 0.2409,
+     "away": 0.3272
+    },
+    "mercado": {
+     "home": 0.4587,
+     "draw": 0.2459,
+     "away": 0.2954
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.75,
+    "away": 1.34,
+    "total": 3.08
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5955,
+    "mercado_si": 0.6179,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5955,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6123,
+    "mercado_si": 0.6522,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6123,
+    "alta": false
+   },
+   "corners_esperados": 10.76,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7461,
+    "mercado_si": 0.7434,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7461,
+    "alta": true
    },
    "marcas": {
     "alta_1x2": false,
@@ -204,5 +1842,5 @@
  "tenis": [],
  "omitidos": [],
  "avisos": [],
- "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-01\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 3\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada incluye un partido de la Premier League y dos de la Liga BetPlay, y en los tres el modelo asigna la mayor probabilidad individual al equipo local. El acuerdo entre modelos es alto en Coventry vs Ipswich, con una diferencia máxima de 2.8 pp, y menor en América de Cali vs Millonarios, con 8.1 pp. En Bucaramanga vs Deportivo Cali la confianza es baja y los niveles Elo de los equipos están muy próximos.\n\n---\n\n# FÚTBOL\n\n## Premier League\n\n### Coventry vs Ipswich\n\nHora: 15:00\n\n**1X2**\n- Local: 50.9%\n- Empate: 23.1%\n- Visitante: 26.0%\n\n**Goles**\n- Esperados: 3.18\n- Más de 0.5: 95.5%\n- Más de 1.5: 82.9%\n- Más de 2.5: 61.6%\n- Más de 3.5: 39.3%\n- Más de 4.5: 21.6%\n- Ambos marcan: Sí 62.3% · No 37.7%\n\n**Córners**\n- Esperados: 8.83\n- Más de 7.5: 65.6%\n- Más de 8.5: 52.2%\n- Más de 9.5: 39.0%\n- Más de 10.5: 27.4%\n- Más de 11.5: 18.1%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades conjuntas del modelo: local 50.9%, empate 23.1% y visitante 26.0%, con confianza media.\n- El Elo es 1555 para Coventry y 1529 para Ipswich (diferencia +26, sin contar localía), y los goles esperados (Poisson) son 1.85 – 1.33.\n- Los cuatro modelos coinciden bastante, con una diferencia máxima de 2.8 pp entre ellos.\n\n## Liga BetPlay (Primera A)\n\n### Bucaramanga vs Deportivo Cali\n\nHora: 18:20\n\n**1X2**\n- Local: 44.1%\n- Empate: 29.2%\n- Visitante: 26.8%\n\n**Goles**\n- Esperados: 2.19\n- Más de 0.5: 88.4%\n- Más de 1.5: 64.8%\n- Más de 2.5: 37.6%\n- Más de 3.5: 17.9%\n- Más de 4.5: 7.2%\n- Ambos marcan: Sí 43.8% · No 56.2%\n\n**Córners**\n- Esperados: 8.19\n- Más de 7.5: 57.4%\n- Más de 8.5: 43.4%\n- Más de 9.5: 30.8%\n- Más de 10.5: 20.4%\n- Más de 11.5: 12.6%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades del modelo: local 44.1%, empate 29.2% y visitante 26.8%, con confianza baja.\n- El Elo es casi igual, 1578 para Bucaramanga y 1574 para Deportivo Cali (diferencia +4, sin contar localía), y los goles esperados son 1.27 – 0.93.\n- La diferencia máxima entre modelos es de 3.9 pp; el Elo da 47.0% al local, frente a 43.9% de Dixon-Coles.\n\n### America de Cali vs Millonarios\n\nHora: 20:30\n\n**1X2**\n- Local: 46.3%\n- Empate: 28.3%\n- Visitante: 25.4%\n\n**Goles**\n- Esperados: 2.26\n- Más de 0.5: 89.2%\n- Más de 1.5: 66.4%\n- Más de 2.5: 39.4%\n- Más de 3.5: 19.3%\n- Más de 4.5: 7.9%\n- Ambos marcan: Sí 45.4% · No 54.6%\n\n**Córners**\n- Esperados: 8.57\n- Más de 7.5: 62.3%\n- Más de 8.5: 48.6%\n- Más de 9.5: 35.6%\n- Más de 10.5: 24.4%\n- Más de 11.5: 15.7%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades del modelo: local 46.3%, empate 28.3% y visitante 25.4%, con confianza media.\n- Hay desacuerdo entre modelos, con una diferencia máxima de 8.1 pp: el Elo da 51.8% al local y Dixon-Coles 43.7%.\n- El Elo es 1637 para América de Cali y 1601 para Millonarios (diferencia +37, sin contar localía), y los goles esperados son 1.30 – 0.96.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 766 de 1423 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Alta: 237 de 336 (71%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 336 de 602 (56%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 193 de 485 (40%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 809 de 1423 (57%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 656 de 1217 (54%); el modelo esperaba 57%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 77% de media, ocurrió en 78% de 1423 partidos; lado más probable acertado 1111 de 1423 (78%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 54% de 1423 partidos; lado más probable acertado 809 de 1423 (57%)\n- Más de 3.5 goles: predicho 32% de media, ocurrió en 34% de 1423 partidos; lado más probable acertado 948 de 1423 (67%)\n- Ambos marcan: predicho 55% de media, ocurrió en 53% de 1217 partidos; lado más probable acertado 656 de 1217 (54%)\n- Más de 8.5 córners: predicho 63% de media, ocurrió en 65% de 1381 partidos; lado más probable acertado 873 de 1381 (63%)\n- Más de 9.5 córners: predicho 51% de media, ocurrió en 52% de 1381 partidos; lado más probable acertado 778 de 1381 (56%)\n- Más de 10.5 córners: predicho 39% de media, ocurrió en 41% de 1381 partidos; lado más probable acertado 808 de 1381 (59%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=4275, Brier 0.193, LogLoss 0.570, ECE 0.015\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8744\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 13\n- Partidos de fútbol del día (todas las ligas): 225\n- Partidos de fútbol en competiciones autorizadas: 3\n- Mercado de referencia (evaluación): partidos consultados: 13\n- Mercado de referencia (evaluación): partidos con datos: 13\n- Partidos de tenis guardados: 60\n- Llamadas a APIs: api_football 72, tennis_api 4\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
+ "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-02\nHora: 18:51 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 29\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada reúne 29 partidos de LaLiga, Premier League, Scottish Premiership, Liga BetPlay, Brasileirão y Liga MX. Los modelos coinciden bastante en la mayoría, pero hay desacuerdo notable en Cruzeiro vs Internacional (17.2 pp), Hull City vs Nottingham Forest (14.3 pp) y Santos vs Botafogo (11.6 pp). En varios partidos la probabilidad final queda fuera del rango de los cuatro modelos individuales, así que conviene leerla junto a los porcentajes por modelo.\n\n---\n\n# FÚTBOL\n\n## LaLiga\n\n### Real Sociedad vs Real Madrid\n\nHora: 13:00\n\n**1X2**\n- Local: 10.4%\n- Empate: 15.5%\n- Visitante: 74.1%\n\n**Goles**\n- Esperados: 3.87\n- Más de 0.5: 97.7%\n- Más de 1.5: 90.1%\n- Más de 2.5: 74.2%\n- Más de 3.5: 54.1%\n- Más de 4.5: 34.6%\n- Ambos marcan: Sí 69.7% · No 30.3%\n\n**Córners**\n- Esperados: 10.86\n- Más de 7.5: 84.7%\n- Más de 8.5: 75.5%\n- Más de 9.5: 64.4%\n- Más de 10.5: 52.3%\n- Más de 11.5: 40.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Real Sociedad 10.4%, empate 15.5%, Real Madrid 74.1%, con Elo de 1514 frente a 1771.\n- Goles esperados de 1.43 – 2.44 (total 3.87) y probabilidad de más de 2.5 goles de 74.2%.\n- Los modelos individuales dan entre 59.4% y 64.9% al Real Madrid, con una diferencia máxima de 8.3 pp.\n\n### Barcelona vs Atletico Madrid\n\nHora: 15:30\n\n**1X2**\n- Local: 72.7%\n- Empate: 16.0%\n- Visitante: 11.3%\n\n**Goles**\n- Esperados: 3.74\n- Más de 0.5: 97.4%\n- Más de 1.5: 89.0%\n- Más de 2.5: 72.2%\n- Más de 3.5: 51.5%\n- Más de 4.5: 32.1%\n- Ambos marcan: Sí 65.9% · No 34.1%\n\n**Córners**\n- Esperados: 9.65\n- Más de 7.5: 74.6%\n- Más de 8.5: 62.6%\n- Más de 9.5: 49.7%\n- Más de 10.5: 37.3%\n- Más de 11.5: 26.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Barcelona 72.7%, empate 16.0%, Atletico Madrid 11.3%, con Elo de 1823 frente a 1680.\n- Goles esperados de 2.48 – 1.26 (total 3.74) y más de 2.5 goles con 72.2%.\n- Los modelos difieren hasta 10.4 pp: el local oscila entre 63.8% y 74.2%.\n\n## Premier League\n\n### Chelsea vs Crystal Palace\n\nHora: 14:30\n\n**1X2**\n- Local: 54.5%\n- Empate: 21.8%\n- Visitante: 23.7%\n\n**Goles**\n- Esperados: 3.37\n- Más de 0.5: 96.3%\n- Más de 1.5: 85.3%\n- Más de 2.5: 65.5%\n- Más de 3.5: 43.6%\n- Más de 4.5: 25.1%\n- Ambos marcan: Sí 65.0% · No 35.0%\n\n**Córners**\n- Esperados: 9.87\n- Más de 7.5: 76.8%\n- Más de 8.5: 65.3%\n- Más de 9.5: 52.6%\n- Más de 10.5: 40.1%\n- Más de 11.5: 28.9%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Chelsea 54.5%, empate 21.8%, Crystal Palace 23.7%, con una diferencia Elo de +49.\n- Goles esperados de 1.99 – 1.38 (total 3.37), con 65.5% de más de 2.5 goles.\n- Acuerdo razonable entre modelos, con diferencia máxima de 4.8 pp.\n\n### Hull City vs Nottingham Forest\n\nHora: 14:30\n\n**1X2**\n- Local: 30.9%\n- Empate: 26.3%\n- Visitante: 42.8%\n\n**Goles**\n- Esperados: 2.61\n- Más de 0.5: 92.3%\n- Más de 1.5: 73.9%\n- Más de 2.5: 48.5%\n- Más de 3.5: 26.7%\n- Más de 4.5: 12.5%\n- Ambos marcan: Sí 53.1% · No 46.9%\n\n**Córners**\n- Esperados: 9.82\n- Más de 7.5: 76.3%\n- Más de 8.5: 64.7%\n- Más de 9.5: 52.0%\n- Más de 10.5: 39.5%\n- Más de 11.5: 28.3%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Hull City 30.9%, empate 26.3%, Nottingham Forest 42.8%, con una diferencia Elo de solo -15.\n- Desacuerdo marcado: Dixon-Coles y Poisson dan 30.1% y 30.5% al local, mientras Elo y logística dan 44.2% y 43.3%, con 14.3 pp de diferencia máxima.\n- Goles esperados de 1.17 – 1.45 (total 2.61) y 48.5% de más de 2.5 goles.\n\n### Liverpool vs Sunderland\n\nHora: 14:30\n\n**1X2**\n- Local: 74.6%\n- Empate: 17.2%\n- Visitante: 8.2%\n\n**Goles**\n- Esperados: 3.06\n- Más de 0.5: 95.0%\n- Más de 1.5: 81.3%\n- Más de 2.5: 59.0%\n- Más de 3.5: 36.7%\n- Más de 4.5: 19.5%\n- Ambos marcan: Sí 53.7% · No 46.3%\n\n**Córners**\n- Esperados: 10.53\n- Más de 7.5: 82.4%\n- Más de 8.5: 72.4%\n- Más de 9.5: 60.6%\n- Más de 10.5: 48.3%\n- Más de 11.5: 36.5%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Liverpool 74.6%, empate 17.2%, Sunderland 8.2%, con Elo de 1700 frente a 1503.\n- Goles esperados de 2.13 – 0.93 (total 3.06) y 59.0% de más de 2.5 goles.\n- El local oscila entre 64.6% y 74.6% según el modelo, con diferencia máxima de 9.3 pp.\n\n### Manchester City vs Leeds\n\nHora: 14:30\n\n**1X2**\n- Local: 60.1%\n- Empate: 21.7%\n- Visitante: 18.2%\n\n**Goles**\n- Esperados: 3.03\n- Más de 0.5: 94.9%\n- Más de 1.5: 80.9%\n- Más de 2.5: 58.5%\n- Más de 3.5: 36.1%\n- Más de 4.5: 19.1%\n- Ambos marcan: Sí 58.1% · No 41.9%\n\n**Córners**\n- Esperados: 10.30\n- Más de 7.5: 80.6%\n- Más de 8.5: 70.0%\n- Más de 9.5: 57.9%\n- Más de 10.5: 45.5%\n- Más de 11.5: 33.8%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Manchester City 60.1%, empate 21.7%, Leeds 18.2%, con una diferencia Elo de +84.\n- Goles esperados de 1.90 – 1.14 (total 3.03), con 58.5% de más de 2.5 goles.\n- Los modelos se mantienen próximos, con diferencia máxima de 4.8 pp.\n\n### Aston Villa vs Everton\n\nHora: 15:15\n\n**1X2**\n- Local: 60.8%\n- Empate: 22.6%\n- Visitante: 16.6%\n\n**Goles**\n- Esperados: 2.77\n- Más de 0.5: 93.4%\n- Más de 1.5: 76.7%\n- Más de 2.5: 52.3%\n- Más de 3.5: 30.1%\n- Más de 4.5: 14.7%\n- Ambos marcan: Sí 53.2% · No 46.8%\n\n**Córners**\n- Esperados: 10.09\n- Más de 7.5: 78.8%\n- Más de 8.5: 67.8%\n- Más de 9.5: 55.4%\n- Más de 10.5: 42.9%\n- Más de 11.5: 31.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Aston Villa 60.8%, empate 22.6%, Everton 16.6%, con una diferencia Elo de +103.\n- Goles esperados de 1.75 – 1.02 (total 2.77) y 52.3% de más de 2.5 goles.\n- Diferencia máxima entre modelos de 7.0 pp; el histórico del visitante usa 88 partidos.\n\n### Bournemouth vs Brighton\n\nHora: 15:15\n\n**1X2**\n- Local: 43.2%\n- Empate: 24.6%\n- Visitante: 32.3%\n\n**Goles**\n- Esperados: 2.98\n- Más de 0.5: 94.6%\n- Más de 1.5: 80.2%\n- Más de 2.5: 57.3%\n- Más de 3.5: 34.9%\n- Más de 4.5: 18.2%\n- Ambos marcan: Sí 60.3% · No 39.7%\n\n**Córners**\n- Esperados: 10.15\n- Más de 7.5: 79.3%\n- Más de 8.5: 68.4%\n- Más de 9.5: 56.1%\n- Más de 10.5: 43.6%\n- Más de 11.5: 32.1%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Bournemouth 43.2%, empate 24.6%, Brighton 32.3%, con una diferencia Elo de solo +24.\n- Goles esperados de 1.58 – 1.40 (total 2.98), con 57.3% de más de 2.5 goles.\n- Los modelos discrepan hasta 9.1 pp: el local va de 41.4% a 50.0%, por lo que la confianza es baja.\n\n### Brentford vs Arsenal\n\nHora: 15:15\n\n**1X2**\n- Local: 20.0%\n- Empate: 24.1%\n- Visitante: 55.8%\n\n**Goles**\n- Esperados: 2.67\n- Más de 0.5: 92.7%\n- Más de 1.5: 74.9%\n- Más de 2.5: 49.8%\n- Más de 3.5: 27.9%\n- Más de 4.5: 13.2%\n- Ambos marcan: Sí 53.9% · No 46.1%\n\n**Córners**\n- Esperados: 9.35\n- Más de 7.5: 71.5%\n- Más de 8.5: 58.9%\n- Más de 9.5: 45.8%\n- Más de 10.5: 33.6%\n- Más de 11.5: 23.2%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Brentford 20.0%, empate 24.1%, Arsenal 55.8%, con Elo de 1621 frente a 1796.\n- Goles esperados de 1.17 – 1.50 (total 2.67) y 49.8% de más de 2.5 goles.\n- Los modelos individuales dan entre 44.3% y 52.9% al Arsenal, con 8.5 pp de diferencia máxima.\n\n### Newcastle vs Manchester United\n\nHora: 15:15\n\n**1X2**\n- Local: 50.7%\n- Empate: 22.1%\n- Visitante: 27.2%\n\n**Goles**\n- Esperados: 3.46\n- Más de 0.5: 96.6%\n- Más de 1.5: 86.3%\n- Más de 2.5: 67.2%\n- Más de 3.5: 45.5%\n- Más de 4.5: 26.8%\n- Ambos marcan: Sí 67.0% · No 33.0%\n\n**Córners**\n- Esperados: 10.08\n- Más de 7.5: 78.7%\n- Más de 8.5: 67.6%\n- Más de 9.5: 55.2%\n- Más de 10.5: 42.7%\n- Más de 11.5: 31.2%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Newcastle 50.7%, empate 22.1%, Manchester United 27.2%, con una diferencia Elo de +29.\n- Goles esperados de 1.98 – 1.49 (total 3.46), con 67.2% de más de 2.5 goles.\n- Acuerdo razonable entre modelos, con diferencia máxima de 4.8 pp.\n\n## Scottish Premiership\n\n### Dundee vs Celtic\n\nHora: 14:45\n\n**1X2**\n- Local: 12.0%\n- Empate: 17.9%\n- Visitante: 70.1%\n\n**Goles**\n- Esperados: 3.34\n- Más de 0.5: 96.2%\n- Más de 1.5: 84.9%\n- Más de 2.5: 64.8%\n- Más de 3.5: 42.8%\n- Más de 4.5: 24.4%\n- Ambos marcan: Sí 62.0% · No 38.0%\n\n**Córners**\n- Esperados: 11.02\n- Más de 7.5: 85.8%\n- Más de 8.5: 77.0%\n- Más de 9.5: 66.2%\n- Más de 10.5: 54.2%\n- Más de 11.5: 42.3%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Dundee 12.0%, empate 17.9%, Celtic 70.1%, con Elo de 1423 frente a 1623.\n- Goles esperados de 1.20 – 2.13 (total 3.34) y 64.8% de más de 2.5 goles.\n- Los modelos están próximos entre sí (3.7 pp), con el Celtic entre 56.4% y 59.0%.\n\n### Falkirk vs Motherwell\n\nHora: 14:45\n\n**1X2**\n- Local: 43.4%\n- Empate: 25.2%\n- Visitante: 31.4%\n\n**Goles**\n- Esperados: 2.84\n- Más de 0.5: 93.8%\n- Más de 1.5: 77.9%\n- Más de 2.5: 54.0%\n- Más de 3.5: 31.7%\n- Más de 4.5: 15.9%\n- Ambos marcan: Sí 57.7% · No 42.3%\n\n**Córners**\n- Esperados: 9.74\n- Más de 7.5: 75.5%\n- Más de 8.5: 63.7%\n- Más de 9.5: 50.9%\n- Más de 10.5: 38.4%\n- Más de 11.5: 27.4%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Falkirk 43.4%, empate 25.2%, Motherwell 31.4%, con una diferencia Elo de +31.\n- Los modelos discrepan hasta 10.2 pp: el local va de 40.7% a 51.0%.\n- El histórico del local se basa en solo 53 partidos, y la confianza es baja.\n\n### Heart Of Midlothian vs Aberdeen\n\nHora: 14:45\n\n**1X2**\n- Local: 67.3%\n- Empate: 19.7%\n- Visitante: 13.0%\n\n**Goles**\n- Esperados: 3.04\n- Más de 0.5: 94.9%\n- Más de 1.5: 80.9%\n- Más de 2.5: 58.5%\n- Más de 3.5: 36.1%\n- Más de 4.5: 19.1%\n- Ambos marcan: Sí 56.0% · No 44.0%\n\n**Córners**\n- Esperados: 10.87\n- Más de 7.5: 84.8%\n- Más de 8.5: 75.6%\n- Más de 9.5: 64.5%\n- Más de 10.5: 52.4%\n- Más de 11.5: 40.5%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Heart Of Midlothian 67.3%, empate 19.7%, Aberdeen 13.0%, con una diferencia Elo de +132.\n- Goles esperados de 2.00 – 1.03 (total 3.04), con 58.5% de más de 2.5 goles.\n- Diferencia máxima entre modelos de 6.2 pp.\n\n### Kilmarnock vs Hibernian\n\nHora: 14:45\n\n**1X2**\n- Local: 32.1%\n- Empate: 24.9%\n- Visitante: 43.0%\n\n**Goles**\n- Esperados: 3.00\n- Más de 0.5: 94.7%\n- Más de 1.5: 80.5%\n- Más de 2.5: 57.8%\n- Más de 3.5: 35.4%\n- Más de 4.5: 18.5%\n- Ambos marcan: Sí 60.8% · No 39.2%\n\n**Córners**\n- Esperados: 10.69\n- Más de 7.5: 83.6%\n- Más de 8.5: 74.0%\n- Más de 9.5: 62.5%\n- Más de 10.5: 50.3%\n- Más de 11.5: 38.4%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Kilmarnock 32.1%, empate 24.9%, Hibernian 43.0%, con una diferencia Elo de -55.\n- Goles esperados de 1.47 – 1.54 (total 3.00) y 57.8% de más de 2.5 goles.\n- Los modelos son cercanos (4.2 pp), pero la confianza se indica como baja.\n\n### Rangers vs Dundee Utd\n\nHora: 14:45\n\n**1X2**\n- Local: 75.3%\n- Empate: 16.0%\n- Visitante: 8.6%\n\n**Goles**\n- Esperados: 3.44\n- Más de 0.5: 96.6%\n- Más de 1.5: 86.1%\n- Más de 2.5: 66.9%\n- Más de 3.5: 45.1%\n- Más de 4.5: 26.4%\n- Ambos marcan: Sí 58.7% · No 41.3%\n\n**Córners**\n- Esperados: 12.42\n- Más de 7.5: 92.7%\n- Más de 8.5: 87.1%\n- Más de 9.5: 79.2%\n- Más de 10.5: 69.5%\n- Más de 11.5: 58.6%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Rangers 75.3%, empate 16.0%, Dundee Utd 8.6%, con Elo de 1646 frente a 1482.\n- Goles esperados de 2.42 – 1.03 (total 3.44) y 66.9% de más de 2.5 goles.\n- Diferencia máxima entre modelos de 4.9 pp; los córners esperados son 12.42.\n\n### ST Johnstone vs ST Mirren\n\nHora: 14:45\n\n**1X2**\n- Local: 55.2%\n- Empate: 23.2%\n- Visitante: 21.6%\n\n**Goles**\n- Esperados: 2.94\n- Más de 0.5: 94.4%\n- Más de 1.5: 79.6%\n- Más de 2.5: 56.4%\n- Más de 3.5: 34.0%\n- Más de 4.5: 17.5%\n- Ambos marcan: Sí 58.0% · No 42.0%\n\n**Córners**\n- Esperados: 10.63\n- Más de 7.5: 83.1%\n- Más de 8.5: 73.3%\n- Más de 9.5: 61.8%\n- Más de 10.5: 49.5%\n- Más de 11.5: 37.6%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: ST Johnstone 55.2%, empate 23.2%, ST Mirren 21.6%, con una diferencia Elo de +70.\n- Los modelos discrepan hasta 9.5 pp: el local va de 49.6% a 59.1%.\n- El histórico de ambos equipos usa 53 y 97 partidos; la confianza es media.\n\n## Liga BetPlay (Primera A)\n\n### Once Caldas vs Independiente Medellin\n\nHora: 18:20\n\n**1X2**\n- Local: 42.1%\n- Empate: 28.1%\n- Visitante: 29.8%\n\n**Goles**\n- Esperados: 2.39\n- Más de 0.5: 90.5%\n- Más de 1.5: 69.4%\n- Más de 2.5: 42.8%\n- Más de 3.5: 22.0%\n- Más de 4.5: 9.5%\n- Ambos marcan: Sí 48.1% · No 51.9%\n\n**Córners**\n- Esperados: 9.34\n- Más de 7.5: 71.4%\n- Más de 8.5: 58.8%\n- Más de 9.5: 45.7%\n- Más de 10.5: 33.5%\n- Más de 11.5: 23.1%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Once Caldas 42.1%, empate 28.1%, Independiente Medellin 29.8%, con una diferencia Elo de -28.\n- Goles esperados de 1.38 – 1.02 (total 2.39) y 42.8% de más de 2.5 goles.\n- Los modelos coinciden con 4.3 pp de diferencia máxima, aunque la confianza es baja por lo ajustado del reparto.\n\n### Atletico Nacional vs Santa Fe\n\nHora: 20:30\n\n**1X2**\n- Local: 53.9%\n- Empate: 26.1%\n- Visitante: 20.0%\n\n**Goles**\n- Esperados: 2.37\n- Más de 0.5: 90.3%\n- Más de 1.5: 69.0%\n- Más de 2.5: 42.3%\n- Más de 3.5: 21.6%\n- Más de 4.5: 9.3%\n- Ambos marcan: Sí 46.6% · No 53.4%\n\n**Córners**\n- Esperados: 9.47\n- Más de 7.5: 72.8%\n- Más de 8.5: 60.5%\n- Más de 9.5: 47.5%\n- Más de 10.5: 35.1%\n- Más de 11.5: 24.5%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Atletico Nacional 53.9%, empate 26.1%, Santa Fe 20.0%, con una diferencia Elo de +71.\n- Goles esperados de 1.45 – 0.93 (total 2.37), con 42.3% de más de 2.5 goles.\n- Diferencia máxima entre modelos de 7.9 pp: el local va de 48.8% a 56.7%.\n\n## Brasileirão Serie A\n\n### Atletico Paranaense vs Sao Paulo\n\nHora: 19:30\n\n**1X2**\n- Local: 43.2%\n- Empate: 27.1%\n- Visitante: 29.6%\n\n**Goles**\n- Esperados: 2.52\n- Más de 0.5: 91.6%\n- Más de 1.5: 72.1%\n- Más de 2.5: 46.2%\n- Más de 3.5: 24.7%\n- Más de 4.5: 11.2%\n- Ambos marcan: Sí 51.1% · No 48.9%\n\n**Córners**\n- Esperados: 10.99\n- Más de 7.5: 85.6%\n- Más de 8.5: 76.7%\n- Más de 9.5: 65.8%\n- Más de 10.5: 53.9%\n- Más de 11.5: 41.9%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Atletico Paranaense 43.2%, empate 27.1%, Sao Paulo 29.6%, con una diferencia Elo de solo -4.\n- Goles esperados de 1.41 – 1.11 (total 2.52) y 46.2% de más de 2.5 goles.\n- Alto acuerdo entre modelos (2.3 pp), aunque la confianza es baja por lo equilibrado del reparto.\n\n### Bahia vs Atletico-MG\n\nHora: 19:30\n\n**1X2**\n- Local: 47.6%\n- Empate: 25.3%\n- Visitante: 27.1%\n\n**Goles**\n- Esperados: 2.82\n- Más de 0.5: 93.7%\n- Más de 1.5: 77.7%\n- Más de 2.5: 53.6%\n- Más de 3.5: 31.3%\n- Más de 4.5: 15.6%\n- Ambos marcan: Sí 56.5% · No 43.5%\n\n**Córners**\n- Esperados: 11.30\n- Más de 7.5: 87.5%\n- Más de 8.5: 79.4%\n- Más de 9.5: 69.1%\n- Más de 10.5: 57.6%\n- Más de 11.5: 45.7%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Bahia 47.6%, empate 25.3%, Atletico-MG 27.1%, con una diferencia Elo de +19.\n- Goles esperados de 1.62 – 1.20 (total 2.82), con 53.6% de más de 2.5 goles.\n- Modelos muy alineados, con diferencia máxima de 2.9 pp; los córners esperados son 11.3.\n\n### RB Bragantino vs Fluminense\n\nHora: 19:30\n\n**1X2**\n- Local: 34.3%\n- Empate: 28.4%\n- Visitante: 37.3%\n\n**Goles**\n- Esperados: 2.42\n- Más de 0.5: 90.7%\n- Más de 1.5: 70.1%\n- Más de 2.5: 43.7%\n- Más de 3.5: 22.6%\n- Más de 4.5: 9.9%\n- Ambos marcan: Sí 49.6% · No 50.4%\n\n**Córners**\n- Esperados: 10.79\n- Más de 7.5: 84.3%\n- Más de 8.5: 74.9%\n- Más de 9.5: 63.6%\n- Más de 10.5: 51.5%\n- Más de 11.5: 39.5%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: RB Bragantino 34.3%, empate 28.4%, Fluminense 37.3%, con una diferencia Elo de -71.\n- Goles esperados de 1.29 – 1.14 (total 2.42) y 43.7% de más de 2.5 goles.\n- Diferencia máxima entre modelos de 5.3 pp; la confianza es baja por lo repartido del resultado.\n\n### Cruzeiro vs Internacional\n\nHora: 19:30\n\n**1X2**\n- Local: 63.2%\n- Empate: 22.0%\n- Visitante: 14.7%\n\n**Goles**\n- Esperados: 2.75\n- Más de 0.5: 93.3%\n- Más de 1.5: 76.5%\n- Más de 2.5: 52.0%\n- Más de 3.5: 29.8%\n- Más de 4.5: 14.5%\n- Ambos marcan: Sí 53.7% · No 46.3%\n\n**Córners**\n- Esperados: 10.56\n- Más de 7.5: 82.6%\n- Más de 8.5: 72.6%\n- Más de 9.5: 60.9%\n- Más de 10.5: 48.6%\n- Más de 11.5: 36.8%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Desacuerdo entre modelos: diferencia máxima de 17.2 pp, con el local en 51.9% y 52.3% según Dixon-Coles y Poisson frente a 69.2% y 67.7% en Elo y logística.\n- Probabilidades finales: Cruzeiro 63.2%, empate 22.0%, Internacional 14.7%, con una diferencia Elo de +179; la confianza se rebajó por esta discrepancia.\n- Goles esperados de 1.70 – 1.06 (total 2.75) y 52.0% de más de 2.5 goles.\n- Notas de datos: modelos discrepan (17% de diferencia); confianza rebajada: los modelos discrepan\n\n### Flamengo vs Chapecoense-sc\n\nHora: 19:30\n\n**1X2**\n- Local: 89.7%\n- Empate: 8.7%\n- Visitante: 1.6%\n\n**Goles**\n- Esperados: 3.31\n- Más de 0.5: 96.2%\n- Más de 1.5: 84.5%\n- Más de 2.5: 64.3%\n- Más de 3.5: 42.2%\n- Más de 4.5: 24.0%\n- Ambos marcan: Sí 43.6% · No 56.4%\n\n**Córners**\n- Esperados: 10.68\n- Más de 7.5: 83.5%\n- Más de 8.5: 73.8%\n- Más de 9.5: 62.4%\n- Más de 10.5: 50.1%\n- Más de 11.5: 38.2%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Flamengo 89.7%, empate 8.7%, Chapecoense-sc 1.6%, con una diferencia Elo de +363.\n- El histórico de Chapecoense-sc usa solo 37 partidos, y el modelo Elo le asigna 0.0% de victoria.\n- Goles esperados de 2.69 – 0.63 (total 3.31), con 64.3% de más de 2.5 goles.\n\n### Gremio vs Mirassol\n\nHora: 19:30\n\n**1X2**\n- Local: 35.4%\n- Empate: 27.5%\n- Visitante: 37.1%\n\n**Goles**\n- Esperados: 2.60\n- Más de 0.5: 92.2%\n- Más de 1.5: 73.7%\n- Más de 2.5: 48.2%\n- Más de 3.5: 26.4%\n- Más de 4.5: 12.3%\n- Ambos marcan: Sí 53.3% · No 46.7%\n\n**Córners**\n- Esperados: 10.15\n- Más de 7.5: 79.3%\n- Más de 8.5: 68.4%\n- Más de 9.5: 56.1%\n- Más de 10.5: 43.6%\n- Más de 11.5: 32.1%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Gremio 35.4%, empate 27.5%, Mirassol 37.1%, con una diferencia Elo de -52.\n- Goles esperados de 1.36 – 1.24 (total 2.60) y 48.2% de más de 2.5 goles.\n- Los modelos están muy alineados (2.4 pp), aunque la confianza es baja por lo ajustado del reparto.\n\n### Palmeiras vs Coritiba\n\nHora: 19:30\n\n**1X2**\n- Local: 75.4%\n- Empate: 17.2%\n- Visitante: 7.5%\n\n**Goles**\n- Esperados: 2.94\n- Más de 0.5: 94.4%\n- Más de 1.5: 79.5%\n- Más de 2.5: 56.4%\n- Más de 3.5: 34.0%\n- Más de 4.5: 17.5%\n- Ambos marcan: Sí 48.7% · No 51.3%\n\n**Córners**\n- Esperados: 12.14\n- Más de 7.5: 91.6%\n- Más de 8.5: 85.4%\n- Más de 9.5: 77.0%\n- Más de 10.5: 66.7%\n- Más de 11.5: 55.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Palmeiras 75.4%, empate 17.2%, Coritiba 7.5%, con una diferencia Elo de +162.\n- Goles esperados de 2.15 – 0.79 (total 2.94), con 56.4% de más de 2.5 goles.\n- Diferencia máxima entre modelos de 3.6 pp; el histórico de Coritiba usa 37 partidos.\n\n### Remo vs Corinthians\n\nHora: 19:30\n\n**1X2**\n- Local: 24.3%\n- Empate: 27.0%\n- Visitante: 48.7%\n\n**Goles**\n- Esperados: 2.43\n- Más de 0.5: 90.8%\n- Más de 1.5: 70.2%\n- Más de 2.5: 43.7%\n- Más de 3.5: 22.7%\n- Más de 4.5: 9.9%\n- Ambos marcan: Sí 49.2% · No 50.8%\n\n**Córners**\n- Esperados: 10.34\n- Más de 7.5: 80.9%\n- Más de 8.5: 70.5%\n- Más de 9.5: 58.4%\n- Más de 10.5: 46.0%\n- Más de 11.5: 34.3%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Remo 24.3%, empate 27.0%, Corinthians 48.7%, con una diferencia Elo de -88.\n- Goles esperados de 1.07 – 1.35 (total 2.43) y 43.7% de más de 2.5 goles.\n- El histórico de Remo usa solo 37 partidos; la diferencia máxima entre modelos es de 4.2 pp.\n\n### Santos vs Botafogo\n\nHora: 19:30\n\n**1X2**\n- Local: 54.5%\n- Empate: 23.3%\n- Visitante: 22.3%\n\n**Goles**\n- Esperados: 2.96\n- Más de 0.5: 94.5%\n- Más de 1.5: 79.8%\n- Más de 2.5: 56.8%\n- Más de 3.5: 34.4%\n- Más de 4.5: 17.8%\n- Ambos marcan: Sí 58.8% · No 41.2%\n\n**Córners**\n- Esperados: 10.20\n- Más de 7.5: 79.7%\n- Más de 8.5: 68.9%\n- Más de 9.5: 56.6%\n- Más de 10.5: 44.1%\n- Más de 11.5: 32.6%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Probabilidades finales: Santos 54.5%, empate 23.3%, Botafogo 22.3%, con una diferencia Elo de +92.\n- Los modelos discrepan hasta 11.6 pp: el local va de 47.7% a 59.3%.\n- Goles esperados de 1.71 – 1.25 (total 2.96) y 56.8% de más de 2.5 goles.\n\n### Vasco DA Gama vs Vitoria\n\nHora: 19:30\n\n**1X2**\n- Local: 62.8%\n- Empate: 22.3%\n- Visitante: 14.9%\n\n**Goles**\n- Esperados: 2.73\n- Más de 0.5: 93.1%\n- Más de 1.5: 76.0%\n- Más de 2.5: 51.4%\n- Más de 3.5: 29.3%\n- Más de 4.5: 14.2%\n- Ambos marcan: Sí 51.4% · No 48.6%\n\n**Córners**\n- Esperados: 10.28\n- Más de 7.5: 80.4%\n- Más de 8.5: 69.8%\n- Más de 9.5: 57.7%\n- Más de 10.5: 45.3%\n- Más de 11.5: 33.6%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Probabilidades finales: Vasco DA Gama 62.8%, empate 22.3%, Vitoria 14.9%, con una diferencia Elo de +109.\n- Goles esperados de 1.78 – 0.95 (total 2.73), con 51.4% de más de 2.5 goles.\n- Acuerdo razonable entre modelos, con diferencia máxima de 4.9 pp.\n\n## Liga MX\n\n### Toluca vs Cruz Azul\n\nHora: 21:00\n\n**1X2**\n- Local: 43.2%\n- Empate: 24.1%\n- Visitante: 32.7%\n\n**Goles**\n- Esperados: 3.08\n- Más de 0.5: 95.1%\n- Más de 1.5: 81.7%\n- Más de 2.5: 59.6%\n- Más de 3.5: 37.2%\n- Más de 4.5: 19.9%\n- Ambos marcan: Sí 61.2% · No 38.8%\n\n**Córners**\n- Esperados: 10.76\n- Más de 7.5: 84.1%\n- Más de 8.5: 74.6%\n- Más de 9.5: 63.3%\n- Más de 10.5: 51.1%\n- Más de 11.5: 39.2%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Probabilidades finales: Toluca 43.2%, empate 24.1%, Cruz Azul 32.7%, con una diferencia Elo de -46.\n- Los modelos discrepan hasta 7.7 pp: el local va de 39.5% con Elo a 47.2% con Poisson.\n- Goles esperados de 1.75 – 1.34 (total 3.08) y 59.6% de más de 2.5 goles.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 767 de 1424 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Alta: 237 de 336 (71%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 337 de 603 (56%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 193 de 485 (40%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 809 de 1424 (57%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 656 de 1218 (54%); el modelo esperaba 57%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 77% de media, ocurrió en 78% de 1424 partidos; lado más probable acertado 1112 de 1424 (78%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 54% de 1424 partidos; lado más probable acertado 809 de 1424 (57%)\n- Más de 3.5 goles: predicho 32% de media, ocurrió en 34% de 1424 partidos; lado más probable acertado 949 de 1424 (67%)\n- Ambos marcan: predicho 55% de media, ocurrió en 53% de 1218 partidos; lado más probable acertado 656 de 1218 (54%)\n- Más de 8.5 córners: predicho 63% de media, ocurrió en 65% de 1382 partidos; lado más probable acertado 874 de 1382 (63%)\n- Más de 9.5 córners: predicho 51% de media, ocurrió en 52% de 1382 partidos; lado más probable acertado 778 de 1382 (56%)\n- Más de 10.5 córners: predicho 39% de media, ocurrió en 41% de 1382 partidos; lado más probable acertado 808 de 1382 (58%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=4278, Brier 0.193, LogLoss 0.570, ECE 0.015\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 9055\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 1\n- Partidos de fútbol del día (todas las ligas): 315\n- Partidos de fútbol en competiciones autorizadas: 29\n- Mercado de referencia (evaluación): partidos consultados: 31\n- Mercado de referencia (evaluación): partidos con datos: 31\n- Partidos de tenis guardados: 4\n- Llamadas a APIs: api_football 79, tennis_api 11\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
 }
