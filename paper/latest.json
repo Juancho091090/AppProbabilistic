@@ -101739,10 +101739,10 @@
 "fair_prob_taken": 0.6357,
 "model_prob": 0.6765,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.5,
+"fair_prob_close": 0.6359,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5356,
@@ -101758,10 +101758,10 @@
 "fair_prob_taken": 0.4737,
 "model_prob": 0.5063,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 2.1,
+"fair_prob_close": 0.443,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5357,
@@ -101777,10 +101777,10 @@
 "fair_prob_taken": 0.5483,
 "model_prob": 0.5963,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.73,
+"fair_prob_close": 0.5483,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5358,
@@ -101796,10 +101796,10 @@
 "fair_prob_taken": 0.2828,
 "model_prob": 0.3625,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 3.18,
+"fair_prob_close": 0.3011,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5359,
@@ -101815,10 +101815,10 @@
 "fair_prob_taken": 0.4002,
 "model_prob": 0.3209,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 2.48,
+"fair_prob_close": 0.3861,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5360,
@@ -101834,10 +101834,10 @@
 "fair_prob_taken": 0.5714,
 "model_prob": 0.5534,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.67,
+"fair_prob_close": 0.5718,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5361,
@@ -101853,10 +101853,10 @@
 "fair_prob_taken": 0.4624,
 "model_prob": 0.543,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.93,
+"fair_prob_close": 0.4784,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5362,
@@ -101872,10 +101872,10 @@
 "fair_prob_taken": 0.504,
 "model_prob": 0.5013,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.8,
+"fair_prob_close": 0.5263,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5363,
@@ -101891,10 +101891,10 @@
 "fair_prob_taken": 0.3633,
 "model_prob": 0.4044,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 2.5,
+"fair_prob_close": 0.3823,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5364,
@@ -101910,10 +101910,10 @@
 "fair_prob_taken": 0.3633,
 "model_prob": 0.4044,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 2.5,
+"fair_prob_close": 0.3823,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5365,
@@ -101929,10 +101929,10 @@
 "fair_prob_taken": 0.6324,
 "model_prob": 0.602,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.6,
+"fair_prob_close": 0.603,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5366,
@@ -101948,10 +101948,10 @@
 "fair_prob_taken": 0.7434,
 "model_prob": 0.6972,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.3,
+"fair_prob_close": 0.7174,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5367,
@@ -101967,10 +101967,10 @@
 "fair_prob_taken": 0.5814,
 "model_prob": 0.6191,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.5,
+"fair_prob_close": 0.6154,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5368,
@@ -101986,10 +101986,10 @@
 "fair_prob_taken": 0.6533,
 "model_prob": 0.4805,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.75,
+"fair_prob_close": 0.5539,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5369,
@@ -102005,10 +102005,10 @@
 "fair_prob_taken": 0.1953,
 "model_prob": 0.2343,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 4.15,
+"fair_prob_close": 0.2336,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5370,
@@ -102024,10 +102024,10 @@
 "fair_prob_taken": 0.1513,
 "model_prob": 0.2853,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 4.56,
+"fair_prob_close": 0.2126,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5371,
@@ -102043,10 +102043,10 @@
 "fair_prob_taken": 0.6533,
 "model_prob": 0.4805,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-04T23:50:17.843365+00:00"
+"price_close": 1.75,
+"fair_prob_close": 0.5539,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5372,
@@ -102062,10 +102062,10 @@
 "fair_prob_taken": 0.6079,
 "model_prob": 0.6728,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.56,
+"fair_prob_close": 0.6195,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5373,
@@ -102081,10 +102081,10 @@
 "fair_prob_taken": 0.5053,
 "model_prob": 0.5848,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5374,
@@ -102100,10 +102100,10 @@
 "fair_prob_taken": 0.5263,
 "model_prob": 0.5992,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.73,
+"fair_prob_close": 0.5362,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5375,
@@ -102119,10 +102119,10 @@
 "fair_prob_taken": 0.3511,
 "model_prob": 0.4408,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.8,
+"fair_prob_close": 0.3468,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5376,
@@ -102138,10 +102138,10 @@
 "fair_prob_taken": 0.3511,
 "model_prob": 0.4408,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.8,
+"fair_prob_close": 0.3468,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5377,
@@ -102157,10 +102157,10 @@
 "fair_prob_taken": 0.6933,
 "model_prob": 0.6649,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.38,
+"fair_prob_close": 0.6967,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5378,
@@ -102176,10 +102176,10 @@
 "fair_prob_taken": 0.6722,
 "model_prob": 0.6157,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.39,
+"fair_prob_close": 0.6722,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5379,
@@ -102195,10 +102195,10 @@
 "fair_prob_taken": 0.6729,
 "model_prob": 0.646,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.36,
+"fair_prob_close": 0.6792,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5380,
@@ -102214,10 +102214,10 @@
 "fair_prob_taken": 0.5937,
 "model_prob": 0.6054,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.65,
+"fair_prob_close": 0.5874,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5381,
@@ -102233,10 +102233,10 @@
 "fair_prob_taken": 0.5937,
 "model_prob": 0.6054,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.65,
+"fair_prob_close": 0.5874,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5382,
@@ -102252,10 +102252,10 @@
 "fair_prob_taken": 0.5854,
 "model_prob": 0.5653,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.61,
+"fair_prob_close": 0.6005,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5383,
@@ -102271,10 +102271,10 @@
 "fair_prob_taken": 0.5274,
 "model_prob": 0.5244,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.81,
+"fair_prob_close": 0.5286,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5384,
@@ -102290,10 +102290,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.5117,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5385,
@@ -102309,10 +102309,10 @@
 "fair_prob_taken": 0.4233,
 "model_prob": 0.4486,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.32,
+"fair_prob_close": 0.4184,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5386,
@@ -102328,10 +102328,10 @@
 "fair_prob_taken": 0.4233,
 "model_prob": 0.4486,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.32,
+"fair_prob_close": 0.4184,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5387,
@@ -102347,10 +102347,10 @@
 "fair_prob_taken": 0.5833,
 "model_prob": 0.5833,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.76,
+"fair_prob_close": 0.5499,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5388,
@@ -102366,10 +102366,10 @@
 "fair_prob_taken": 0.6881,
 "model_prob": 0.7595,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.36,
+"fair_prob_close": 0.6881,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5389,
@@ -102385,10 +102385,10 @@
 "fair_prob_taken": 0.5867,
 "model_prob": 0.6017,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.67,
+"fair_prob_close": 0.5685,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5390,
@@ -102404,10 +102404,10 @@
 "fair_prob_taken": 0.2334,
 "model_prob": 0.2428,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.92,
+"fair_prob_close": 0.2469,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5391,
@@ -102423,10 +102423,10 @@
 "fair_prob_taken": 0.2157,
 "model_prob": 0.282,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 4.49,
+"fair_prob_close": 0.2155,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5392,
@@ -102442,10 +102442,10 @@
 "fair_prob_taken": 0.5509,
 "model_prob": 0.4752,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.8,
+"fair_prob_close": 0.5376,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5393,
@@ -102461,10 +102461,10 @@
 "fair_prob_taken": 0.5538,
 "model_prob": 0.547,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.82,
+"fair_prob_close": 0.5285,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5394,
@@ -102480,10 +102480,10 @@
 "fair_prob_taken": 0.7158,
 "model_prob": 0.7533,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.31,
+"fair_prob_close": 0.7158,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5395,
@@ -102499,10 +102499,10 @@
 "fair_prob_taken": 0.6156,
 "model_prob": 0.5759,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.57,
+"fair_prob_close": 0.589,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5396,
@@ -102518,10 +102518,10 @@
 "fair_prob_taken": 0.3821,
 "model_prob": 0.4567,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.44,
+"fair_prob_close": 0.3971,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5397,
@@ -102537,10 +102537,10 @@
 "fair_prob_taken": 0.3821,
 "model_prob": 0.4567,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.44,
+"fair_prob_close": 0.3971,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5398,
@@ -102556,10 +102556,10 @@
 "fair_prob_taken": 0.6253,
 "model_prob": 0.5381,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.56,
+"fair_prob_close": 0.6158,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5399,
@@ -102575,10 +102575,10 @@
 "fair_prob_taken": 0.7158,
 "model_prob": 0.7207,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.3,
+"fair_prob_close": 0.7174,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5400,
@@ -102594,10 +102594,10 @@
 "fair_prob_taken": 0.6415,
 "model_prob": 0.5767,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.45,
+"fair_prob_close": 0.6375,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5401,
@@ -102613,10 +102613,10 @@
 "fair_prob_taken": 0.3004,
 "model_prob": 0.3689,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.57,
+"fair_prob_close": 0.2718,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5402,
@@ -102632,10 +102632,10 @@
 "fair_prob_taken": 0.4485,
 "model_prob": 0.373,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.04,
+"fair_prob_close": 0.4756,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5403,
@@ -102651,10 +102651,10 @@
 "fair_prob_taken": 0.6517,
 "model_prob": 0.6598,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.48,
+"fair_prob_close": 0.6493,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5404,
@@ -102670,10 +102670,10 @@
 "fair_prob_taken": 0.7407,
 "model_prob": 0.7956,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.26,
+"fair_prob_close": 0.7407,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5405,
@@ -102689,10 +102689,10 @@
 "fair_prob_taken": 0.6522,
 "model_prob": 0.6563,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.4,
+"fair_prob_close": 0.6627,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5406,
@@ -102708,10 +102708,10 @@
 "fair_prob_taken": 0.2353,
 "model_prob": 0.2992,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.82,
+"fair_prob_close": 0.2537,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5407,
@@ -102727,10 +102727,10 @@
 "fair_prob_taken": 0.5377,
 "model_prob": 0.4757,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.88,
+"fair_prob_close": 0.5155,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5408,
@@ -102746,10 +102746,10 @@
 "fair_prob_taken": 0.4439,
 "model_prob": 0.5167,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.11,
+"fair_prob_close": 0.4631,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5409,
@@ -102765,10 +102765,10 @@
 "fair_prob_taken": 0.4503,
 "model_prob": 0.5568,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.08,
+"fair_prob_close": 0.4569,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5410,
@@ -102784,10 +102784,10 @@
 "fair_prob_taken": 0.48,
 "model_prob": 0.5467,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5411,
@@ -102803,10 +102803,10 @@
 "fair_prob_taken": 0.2477,
 "model_prob": 0.2864,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 4.72,
+"fair_prob_close": 0.2064,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5412,
@@ -102822,10 +102822,10 @@
 "fair_prob_taken": 0.4818,
 "model_prob": 0.4553,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.86,
+"fair_prob_close": 0.5238,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5413,
@@ -102841,10 +102841,10 @@
 "fair_prob_taken": 0.6826,
 "model_prob": 0.5989,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.36,
+"fair_prob_close": 0.7004,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5414,
@@ -102860,10 +102860,10 @@
 "fair_prob_taken": 0.6402,
 "model_prob": 0.6884,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.46,
+"fair_prob_close": 0.6404,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5415,
@@ -102879,10 +102879,10 @@
 "fair_prob_taken": 0.504,
 "model_prob": 0.5339,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.85,
+"fair_prob_close": 0.5,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5416,
@@ -102898,10 +102898,10 @@
 "fair_prob_taken": 0.7768,
 "model_prob": 0.7514,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.2,
+"fair_prob_close": 0.799,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5417,
@@ -102917,10 +102917,10 @@
 "fair_prob_taken": 0.7768,
 "model_prob": 0.7514,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.2,
+"fair_prob_close": 0.799,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5418,
@@ -102936,10 +102936,10 @@
 "fair_prob_taken": 0.1383,
 "model_prob": 0.1683,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 7.72,
+"fair_prob_close": 0.1242,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5419,
@@ -102955,10 +102955,10 @@
 "fair_prob_taken": 0.7768,
 "model_prob": 0.7514,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.2,
+"fair_prob_close": 0.799,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5420,
@@ -102974,10 +102974,10 @@
 "fair_prob_taken": 0.8005,
 "model_prob": 0.7514,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.2,
+"fair_prob_close": 0.8222,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5421,
@@ -102993,10 +102993,10 @@
 "fair_prob_taken": 0.8005,
 "model_prob": 0.7514,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.2,
+"fair_prob_close": 0.8222,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5422,
@@ -103012,10 +103012,10 @@
 "fair_prob_taken": 0.5206,
 "model_prob": 0.5019,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.95,
+"fair_prob_close": 0.4974,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5423,
@@ -103031,10 +103031,10 @@
 "fair_prob_taken": 0.5933,
 "model_prob": 0.5839,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.57,
+"fair_prob_close": 0.5954,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5424,
@@ -103050,10 +103050,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.527,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.95,
+"fair_prob_close": 0.48,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5425,
@@ -103069,10 +103069,10 @@
 "fair_prob_taken": 0.6586,
 "model_prob": 0.5683,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.47,
+"fair_prob_close": 0.6579,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5426,
@@ -103088,10 +103088,10 @@
 "fair_prob_taken": 0.2127,
 "model_prob": 0.2411,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 4.49,
+"fair_prob_close": 0.2154,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5427,
@@ -103107,10 +103107,10 @@
 "fair_prob_taken": 0.1287,
 "model_prob": 0.1906,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 7.63,
+"fair_prob_close": 0.1267,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5428,
@@ -103126,10 +103126,10 @@
 "fair_prob_taken": 0.6586,
 "model_prob": 0.5683,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.47,
+"fair_prob_close": 0.6579,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5429,
@@ -103145,10 +103145,10 @@
 "fair_prob_taken": 0.6726,
 "model_prob": 0.5683,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.47,
+"fair_prob_close": 0.6697,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5430,
@@ -103164,10 +103164,10 @@
 "fair_prob_taken": 0.426,
 "model_prob": 0.535,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.29,
+"fair_prob_close": 0.4203,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5431,
@@ -103183,10 +103183,10 @@
 "fair_prob_taken": 0.5289,
 "model_prob": 0.5648,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.81,
+"fair_prob_close": 0.5249,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5432,
@@ -103202,10 +103202,10 @@
 "fair_prob_taken": 0.48,
 "model_prob": 0.5726,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.5,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5433,
@@ -103221,10 +103221,10 @@
 "fair_prob_taken": 0.3641,
 "model_prob": 0.4316,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.78,
+"fair_prob_close": 0.3475,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5434,
@@ -103240,10 +103240,10 @@
 "fair_prob_taken": 0.3641,
 "model_prob": 0.4316,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.78,
+"fair_prob_close": 0.3475,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5435,
@@ -103259,10 +103259,10 @@
 "fair_prob_taken": 0.7363,
 "model_prob": 0.6911,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.25,
+"fair_prob_close": 0.7582,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5436,
@@ -103278,10 +103278,10 @@
 "fair_prob_taken": 0.7294,
 "model_prob": 0.6897,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.29,
+"fair_prob_close": 0.7249,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5437,
@@ -103297,10 +103297,10 @@
 "fair_prob_taken": 0.6296,
 "model_prob": 0.633,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.45,
+"fair_prob_close": 0.6375,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5438,
@@ -103316,10 +103316,10 @@
 "fair_prob_taken": 0.7255,
 "model_prob": 0.7462,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.3,
+"fair_prob_close": 0.7389,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5439,
@@ -103335,10 +103335,10 @@
 "fair_prob_taken": 0.7255,
 "model_prob": 0.7462,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.3,
+"fair_prob_close": 0.7389,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5440,
@@ -103354,10 +103354,10 @@
 "fair_prob_taken": 0.1513,
 "model_prob": 0.1587,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 6.56,
+"fair_prob_close": 0.1464,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5441,
@@ -103373,10 +103373,10 @@
 "fair_prob_taken": 0.7255,
 "model_prob": 0.7462,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.3,
+"fair_prob_close": 0.7389,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5442,
@@ -103392,10 +103392,10 @@
 "fair_prob_taken": 0.745,
 "model_prob": 0.7462,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.3,
+"fair_prob_close": 0.7577,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5443,
@@ -103411,10 +103411,10 @@
 "fair_prob_taken": 0.6788,
 "model_prob": 0.6421,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.41,
+"fair_prob_close": 0.6817,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5444,
@@ -103430,10 +103430,10 @@
 "fair_prob_taken": 0.6881,
 "model_prob": 0.7013,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.36,
+"fair_prob_close": 0.6881,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5445,
@@ -103449,10 +103449,10 @@
 "fair_prob_taken": 0.6522,
 "model_prob": 0.6224,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.6436,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5446,
@@ -103468,10 +103468,10 @@
 "fair_prob_taken": 0.5969,
 "model_prob": 0.6929,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.56,
+"fair_prob_close": 0.6196,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5447,
@@ -103487,10 +103487,10 @@
 "fair_prob_taken": 0.5969,
 "model_prob": 0.6929,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.56,
+"fair_prob_close": 0.6196,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5448,
@@ -103506,10 +103506,10 @@
 "fair_prob_taken": 0.5969,
 "model_prob": 0.6929,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.56,
+"fair_prob_close": 0.6196,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5449,
@@ -103525,10 +103525,10 @@
 "fair_prob_taken": 0.6396,
 "model_prob": 0.5576,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.43,
+"fair_prob_close": 0.672,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5450,
@@ -103544,10 +103544,10 @@
 "fair_prob_taken": 0.619,
 "model_prob": 0.6098,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.49,
+"fair_prob_close": 0.6348,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5451,
@@ -103563,10 +103563,10 @@
 "fair_prob_taken": 0.6463,
 "model_prob": 0.5857,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.42,
+"fair_prob_close": 0.6595,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5452,
@@ -103582,10 +103582,10 @@
 "fair_prob_taken": 0.4773,
 "model_prob": 0.5164,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.93,
+"fair_prob_close": 0.5058,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5453,
@@ -103601,10 +103601,10 @@
 "fair_prob_taken": 0.4773,
 "model_prob": 0.5164,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.93,
+"fair_prob_close": 0.5058,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5454,
@@ -103620,10 +103620,10 @@
 "fair_prob_taken": 0.4871,
 "model_prob": 0.5055,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.92,
+"fair_prob_close": 0.509,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5455,
@@ -103639,10 +103639,10 @@
 "fair_prob_taken": 0.5814,
 "model_prob": 0.6695,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.63,
+"fair_prob_close": 0.581,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5456,
@@ -103658,10 +103658,10 @@
 "fair_prob_taken": 0.5423,
 "model_prob": 0.5418,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.73,
+"fair_prob_close": 0.5423,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5457,
@@ -103677,10 +103677,10 @@
 "fair_prob_taken": 0.4849,
 "model_prob": 0.5024,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.08,
+"fair_prob_close": 0.4692,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5458,
@@ -103696,10 +103696,10 @@
 "fair_prob_taken": 0.4849,
 "model_prob": 0.5024,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.08,
+"fair_prob_close": 0.4692,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5459,
@@ -103715,10 +103715,10 @@
 "fair_prob_taken": 0.5129,
 "model_prob": 0.5542,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.8,
+"fair_prob_close": 0.542,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5460,
@@ -103734,10 +103734,10 @@
 "fair_prob_taken": 0.6321,
 "model_prob": 0.6961,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.5,
+"fair_prob_close": 0.6296,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5461,
@@ -103753,10 +103753,10 @@
 "fair_prob_taken": 0.5584,
 "model_prob": 0.5023,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.73,
+"fair_prob_close": 0.5423,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5462,
@@ -103772,10 +103772,10 @@
 "fair_prob_taken": 0.4062,
 "model_prob": 0.4131,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.44,
+"fair_prob_close": 0.4001,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5463,
@@ -103791,10 +103791,10 @@
 "fair_prob_taken": 0.4974,
 "model_prob": 0.5527,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.11,
+"fair_prob_close": 0.4631,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5464,
@@ -103810,10 +103810,10 @@
 "fair_prob_taken": 0.6269,
 "model_prob": 0.6335,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.52,
+"fair_prob_close": 0.6219,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5465,
@@ -103829,10 +103829,10 @@
 "fair_prob_taken": 0.5455,
 "model_prob": 0.5603,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.87,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5466,
@@ -103848,10 +103848,10 @@
 "fair_prob_taken": 0.5287,
 "model_prob": 0.5944,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.81,
+"fair_prob_close": 0.5367,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5467,
@@ -103867,10 +103867,10 @@
 "fair_prob_taken": 0.5287,
 "model_prob": 0.5944,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.81,
+"fair_prob_close": 0.5367,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5468,
@@ -103886,10 +103886,10 @@
 "fair_prob_taken": 0.5965,
 "model_prob": 0.5756,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.6,
+"fair_prob_close": 0.601,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5469,
@@ -103905,10 +103905,10 @@
 "fair_prob_taken": 0.5344,
 "model_prob": 0.6703,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.89,
+"fair_prob_close": 0.5052,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5470,
@@ -103924,10 +103924,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.5121,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5471,
@@ -103943,10 +103943,10 @@
 "fair_prob_taken": 0.2838,
 "model_prob": 0.3894,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.96,
+"fair_prob_close": 0.3259,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5472,
@@ -103962,10 +103962,10 @@
 "fair_prob_taken": 0.3932,
 "model_prob": 0.3245,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.72,
+"fair_prob_close": 0.3547,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5473,
@@ -103981,10 +103981,10 @@
 "fair_prob_taken": 0.596,
 "model_prob": 0.5543,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.7,
+"fair_prob_close": 0.5707,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5474,
@@ -104000,10 +104000,10 @@
 "fair_prob_taken": 0.5928,
 "model_prob": 0.554,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.55,
+"fair_prob_close": 0.6076,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5475,
@@ -104019,10 +104019,10 @@
 "fair_prob_taken": 0.5943,
 "model_prob": 0.5726,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.62,
+"fair_prob_close": 0.5759,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5476,
@@ -104038,10 +104038,10 @@
 "fair_prob_taken": 0.5901,
 "model_prob": 0.6243,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.69,
+"fair_prob_close": 0.5743,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5477,
@@ -104057,10 +104057,10 @@
 "fair_prob_taken": 0.5901,
 "model_prob": 0.6243,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.69,
+"fair_prob_close": 0.5743,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5478,
@@ -104076,10 +104076,10 @@
 "fair_prob_taken": 0.5901,
 "model_prob": 0.6243,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.69,
+"fair_prob_close": 0.5743,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5479,
@@ -104095,10 +104095,10 @@
 "fair_prob_taken": 0.662,
 "model_prob": 0.6055,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.47,
+"fair_prob_close": 0.6573,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5480,
@@ -104114,10 +104114,10 @@
 "fair_prob_taken": 0.6346,
 "model_prob": 0.721,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.47,
+"fair_prob_close": 0.6406,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5481,
@@ -104133,10 +104133,10 @@
 "fair_prob_taken": 0.625,
 "model_prob": 0.6146,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.5,
+"fair_prob_close": 0.625,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5482,
@@ -104152,10 +104152,10 @@
 "fair_prob_taken": 0.6311,
 "model_prob": 0.6763,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6417,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5483,
@@ -104171,10 +104171,10 @@
 "fair_prob_taken": 0.6311,
 "model_prob": 0.6763,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6417,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5484,
@@ -104190,10 +104190,10 @@
 "fair_prob_taken": 0.6311,
 "model_prob": 0.6763,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6417,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5485,
@@ -104209,10 +104209,10 @@
 "fair_prob_taken": 0.5375,
 "model_prob": 0.5386,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.82,
+"fair_prob_close": 0.5345,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5486,
@@ -104228,10 +104228,10 @@
 "fair_prob_taken": 0.5729,
 "model_prob": 0.5323,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.74,
+"fair_prob_close": 0.5409,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5487,
@@ -104247,10 +104247,10 @@
 "fair_prob_taken": 0.5395,
 "model_prob": 0.5169,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.75,
+"fair_prob_close": 0.5333,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5488,
@@ -104266,10 +104266,10 @@
 "fair_prob_taken": 0.3798,
 "model_prob": 0.4744,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.41,
+"fair_prob_close": 0.4027,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5489,
@@ -104285,10 +104285,10 @@
 "fair_prob_taken": 0.3798,
 "model_prob": 0.4744,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.41,
+"fair_prob_close": 0.4027,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5490,
@@ -104304,10 +104304,10 @@
 "fair_prob_taken": 0.5375,
 "model_prob": 0.5727,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.79,
+"fair_prob_close": 0.5398,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5491,
@@ -104323,10 +104323,10 @@
 "fair_prob_taken": 0.6479,
 "model_prob": 0.7581,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.6479,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5492,
@@ -104342,10 +104342,10 @@
 "fair_prob_taken": 0.4737,
 "model_prob": 0.5139,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.0,
+"fair_prob_close": 0.4667,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5493,
@@ -104361,10 +104361,10 @@
 "fair_prob_taken": 0.2936,
 "model_prob": 0.318,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.05,
+"fair_prob_close": 0.3182,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5494,
@@ -104380,10 +104380,10 @@
 "fair_prob_taken": 0.4181,
 "model_prob": 0.397,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.52,
+"fair_prob_close": 0.3851,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5495,
@@ -104399,10 +104399,10 @@
 "fair_prob_taken": 0.5812,
 "model_prob": 0.549,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.81,
+"fair_prob_close": 0.5323,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5496,
@@ -104418,10 +104418,10 @@
 "fair_prob_taken": 0.5066,
 "model_prob": 0.5234,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.87,
+"fair_prob_close": 0.5079,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5497,
@@ -104437,10 +104437,10 @@
 "fair_prob_taken": 0.48,
 "model_prob": 0.516,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.05,
+"fair_prob_close": 0.4533,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5498,
@@ -104456,10 +104456,10 @@
 "fair_prob_taken": 0.7132,
 "model_prob": 0.6962,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.34,
+"fair_prob_close": 0.7154,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5499,
@@ -104475,10 +104475,10 @@
 "fair_prob_taken": 0.7132,
 "model_prob": 0.6962,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.34,
+"fair_prob_close": 0.7154,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5500,
@@ -104494,10 +104494,10 @@
 "fair_prob_taken": 0.1783,
 "model_prob": 0.1955,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 5.26,
+"fair_prob_close": 0.1822,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5501,
@@ -104513,10 +104513,10 @@
 "fair_prob_taken": 0.7132,
 "model_prob": 0.6962,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.34,
+"fair_prob_close": 0.7154,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5502,
@@ -104532,10 +104532,10 @@
 "fair_prob_taken": 0.7328,
 "model_prob": 0.6962,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.34,
+"fair_prob_close": 0.7336,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5503,
@@ -104553,8 +104553,8 @@
 "confidence": null,
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5504,
@@ -104572,8 +104572,8 @@
 "confidence": null,
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5505,
@@ -104591,8 +104591,8 @@
 "confidence": null,
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5506,
@@ -104610,8 +104610,8 @@
 "confidence": "Baja",
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5507,
@@ -104629,8 +104629,8 @@
 "confidence": "Baja",
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5508,
@@ -104646,10 +104646,10 @@
 "fair_prob_taken": 0.6773,
 "model_prob": 0.6456,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.4,
+"fair_prob_close": 0.6875,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5509,
@@ -104665,10 +104665,10 @@
 "fair_prob_taken": 0.6026,
 "model_prob": 0.6396,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.55,
+"fair_prob_close": 0.6026,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5510,
@@ -104684,10 +104684,10 @@
 "fair_prob_taken": 0.5628,
 "model_prob": 0.6192,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.8,
+"fair_prob_close": 0.5263,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5511,
@@ -104703,10 +104703,10 @@
 "fair_prob_taken": 0.7076,
 "model_prob": 0.6817,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.28,
+"fair_prob_close": 0.7536,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5512,
@@ -104722,10 +104722,10 @@
 "fair_prob_taken": 0.7076,
 "model_prob": 0.6817,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.28,
+"fair_prob_close": 0.7536,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5513,
@@ -104741,10 +104741,10 @@
 "fair_prob_taken": 0.1718,
 "model_prob": 0.1868,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 6.38,
+"fair_prob_close": 0.1512,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5514,
@@ -104760,10 +104760,10 @@
 "fair_prob_taken": 0.1206,
 "model_prob": 0.1315,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 10.13,
+"fair_prob_close": 0.0952,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5515,
@@ -104779,10 +104779,10 @@
 "fair_prob_taken": 0.7076,
 "model_prob": 0.6817,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.28,
+"fair_prob_close": 0.7536,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5516,
@@ -104798,10 +104798,10 @@
 "fair_prob_taken": 0.7238,
 "model_prob": 0.6817,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.28,
+"fair_prob_close": 0.771,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5517,
@@ -104817,10 +104817,10 @@
 "fair_prob_taken": 0.7238,
 "model_prob": 0.6817,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.28,
+"fair_prob_close": 0.771,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5518,
@@ -104836,10 +104836,10 @@
 "fair_prob_taken": 0.4703,
 "model_prob": 0.5202,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.12,
+"fair_prob_close": 0.4536,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5519,
@@ -104855,10 +104855,10 @@
 "fair_prob_taken": 0.5289,
 "model_prob": 0.654,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.7,
+"fair_prob_close": 0.5538,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5520,
@@ -104874,10 +104874,10 @@
 "fair_prob_taken": 0.5147,
 "model_prob": 0.5446,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.78,
+"fair_prob_close": 0.5266,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5521,
@@ -104893,10 +104893,10 @@
 "fair_prob_taken": 0.4934,
 "model_prob": 0.5082,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.12,
+"fair_prob_close": 0.4554,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5522,
@@ -104912,10 +104912,10 @@
 "fair_prob_taken": 0.5819,
 "model_prob": 0.6795,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.6,
+"fair_prob_close": 0.6069,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5523,
@@ -104931,10 +104931,10 @@
 "fair_prob_taken": 0.6266,
 "model_prob": 0.7836,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.48,
+"fair_prob_close": 0.6346,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5524,
@@ -104950,10 +104950,10 @@
 "fair_prob_taken": 0.6046,
 "model_prob": 0.6792,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.5,
+"fair_prob_close": 0.6203,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5525,
@@ -104969,10 +104969,10 @@
 "fair_prob_taken": 0.277,
 "model_prob": 0.302,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.52,
+"fair_prob_close": 0.2771,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5526,
@@ -104988,10 +104988,10 @@
 "fair_prob_taken": 0.4706,
 "model_prob": 0.4733,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.05,
+"fair_prob_close": 0.4759,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5527,
@@ -105007,10 +105007,10 @@
 "fair_prob_taken": 0.4948,
 "model_prob": 0.5728,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.1,
+"fair_prob_close": 0.4656,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5528,
@@ -105026,10 +105026,10 @@
 "fair_prob_taken": 0.6667,
 "model_prob": 0.6252,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.45,
+"fair_prob_close": 0.6463,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5529,
@@ -105045,10 +105045,10 @@
 "fair_prob_taken": 0.4545,
 "model_prob": 0.5265,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.05,
+"fair_prob_close": 0.4489,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5530,
@@ -105064,10 +105064,10 @@
 "fair_prob_taken": 0.4874,
 "model_prob": 0.6184,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.94,
+"fair_prob_close": 0.5019,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5531,
@@ -105083,10 +105083,10 @@
 "fair_prob_taken": 0.4874,
 "model_prob": 0.6184,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.94,
+"fair_prob_close": 0.5019,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5532,
@@ -105102,10 +105102,10 @@
 "fair_prob_taken": 0.4874,
 "model_prob": 0.6184,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.94,
+"fair_prob_close": 0.5019,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5533,
@@ -105121,10 +105121,10 @@
 "fair_prob_taken": 0.7031,
 "model_prob": 0.6618,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.4,
+"fair_prob_close": 0.6854,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5534,
@@ -105140,10 +105140,10 @@
 "fair_prob_taken": 0.7434,
 "model_prob": 0.8222,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.26,
+"fair_prob_close": 0.7407,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5535,
@@ -105159,10 +105159,10 @@
 "fair_prob_taken": 0.6881,
 "model_prob": 0.6723,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.36,
+"fair_prob_close": 0.6881,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5536,
@@ -105178,10 +105178,10 @@
 "fair_prob_taken": 0.2714,
 "model_prob": 0.3302,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.31,
+"fair_prob_close": 0.2944,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5537,
@@ -105197,10 +105197,10 @@
 "fair_prob_taken": 0.2158,
 "model_prob": 0.2325,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 4.15,
+"fair_prob_close": 0.2348,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5538,
@@ -105216,10 +105216,10 @@
 "fair_prob_taken": 0.5127,
 "model_prob": 0.4373,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.07,
+"fair_prob_close": 0.4708,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5539,
@@ -105235,10 +105235,10 @@
 "fair_prob_taken": 0.522,
 "model_prob": 0.5871,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.05,
+"fair_prob_close": 0.473,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5540,
@@ -105254,10 +105254,10 @@
 "fair_prob_taken": 0.6722,
 "model_prob": 0.7583,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.42,
+"fair_prob_close": 0.6595,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5541,
@@ -105273,10 +105273,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.5014,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.7,
+"fair_prob_close": 0.5467,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5542,
@@ -105292,10 +105292,10 @@
 "fair_prob_taken": 0.6647,
 "model_prob": 0.7763,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6414,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5543,
@@ -105311,10 +105311,10 @@
 "fair_prob_taken": 0.6647,
 "model_prob": 0.7763,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6414,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5544,
@@ -105330,10 +105330,10 @@
 "fair_prob_taken": 0.6647,
 "model_prob": 0.7763,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6414,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5545,
@@ -105349,10 +105349,10 @@
 "fair_prob_taken": 0.6647,
 "model_prob": 0.7763,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.51,
+"fair_prob_close": 0.6414,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5546,
@@ -105368,10 +105368,10 @@
 "fair_prob_taken": 0.669,
 "model_prob": 0.6671,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.43,
+"fair_prob_close": 0.6705,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5547,
@@ -105387,10 +105387,10 @@
 "fair_prob_taken": 0.5747,
 "model_prob": 0.5782,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.74,
+"fair_prob_close": 0.5481,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5548,
@@ -105406,10 +105406,10 @@
 "fair_prob_taken": 0.5628,
 "model_prob": 0.5878,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.62,
+"fair_prob_close": 0.5759,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5549,
@@ -105425,10 +105425,10 @@
 "fair_prob_taken": 0.3121,
 "model_prob": 0.3651,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.1,
+"fair_prob_close": 0.3148,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5550,
@@ -105444,10 +105444,10 @@
 "fair_prob_taken": 0.3555,
 "model_prob": 0.3216,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.78,
+"fair_prob_close": 0.351,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5551,
@@ -105463,10 +105463,10 @@
 "fair_prob_taken": 0.6744,
 "model_prob": 0.6775,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.41,
+"fair_prob_close": 0.6751,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5552,
@@ -105482,10 +105482,10 @@
 "fair_prob_taken": 0.6171,
 "model_prob": 0.6305,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.52,
+"fair_prob_close": 0.6171,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5553,
@@ -105501,10 +105501,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.5362,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5554,
@@ -105520,10 +105520,10 @@
 "fair_prob_taken": 0.807,
 "model_prob": 0.8366,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.17,
+"fair_prob_close": 0.8163,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5555,
@@ -105539,10 +105539,10 @@
 "fair_prob_taken": 0.807,
 "model_prob": 0.8366,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.17,
+"fair_prob_close": 0.8163,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5556,
@@ -105558,10 +105558,10 @@
 "fair_prob_taken": 0.807,
 "model_prob": 0.8366,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.17,
+"fair_prob_close": 0.8163,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5557,
@@ -105577,10 +105577,10 @@
 "fair_prob_taken": 0.8401,
 "model_prob": 0.8366,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.17,
+"fair_prob_close": 0.8429,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5558,
@@ -105596,10 +105596,10 @@
 "fair_prob_taken": 0.5375,
 "model_prob": 0.5198,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.86,
+"fair_prob_close": 0.5219,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5559,
@@ -105615,10 +105615,10 @@
 "fair_prob_taken": 0.5943,
 "model_prob": 0.5565,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.58,
+"fair_prob_close": 0.5928,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5560,
@@ -105634,10 +105634,10 @@
 "fair_prob_taken": 0.6025,
 "model_prob": 0.562,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.53,
+"fair_prob_close": 0.6087,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5561,
@@ -105653,10 +105653,10 @@
 "fair_prob_taken": 0.4306,
 "model_prob": 0.4475,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.6,
+"fair_prob_close": 0.3733,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5562,
@@ -105672,10 +105672,10 @@
 "fair_prob_taken": 0.4306,
 "model_prob": 0.4475,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.6,
+"fair_prob_close": 0.3733,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5563,
@@ -105691,10 +105691,10 @@
 "fair_prob_taken": 0.5346,
 "model_prob": 0.6504,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.72,
+"fair_prob_close": 0.5474,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5564,
@@ -105710,10 +105710,10 @@
 "fair_prob_taken": 0.6046,
 "model_prob": 0.5747,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.55,
+"fair_prob_close": 0.6046,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5565,
@@ -105729,10 +105729,10 @@
 "fair_prob_taken": 0.496,
 "model_prob": 0.5816,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.91,
+"fair_prob_close": 0.4852,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5566,
@@ -105748,10 +105748,10 @@
 "fair_prob_taken": 0.4226,
 "model_prob": 0.4738,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.23,
+"fair_prob_close": 0.4248,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5567,
@@ -105767,10 +105767,10 @@
 "fair_prob_taken": 0.2658,
 "model_prob": 0.2933,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.36,
+"fair_prob_close": 0.2819,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5568,
@@ -105786,10 +105786,10 @@
 "fair_prob_taken": 0.4226,
 "model_prob": 0.4738,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.23,
+"fair_prob_close": 0.4248,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5569,
@@ -105805,10 +105805,10 @@
 "fair_prob_taken": 0.5844,
 "model_prob": 0.5236,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.46,
+"fair_prob_close": 0.6448,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5570,
@@ -105824,10 +105824,10 @@
 "fair_prob_taken": 0.6026,
 "model_prob": 0.623,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.55,
+"fair_prob_close": 0.6026,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5571,
@@ -105843,10 +105843,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.5286,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.1,
+"fair_prob_close": 0.443,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5572,
@@ -105862,10 +105862,10 @@
 "fair_prob_taken": 0.2322,
 "model_prob": 0.3555,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.62,
+"fair_prob_close": 0.262,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5573,
@@ -105881,10 +105881,10 @@
 "fair_prob_taken": 0.4799,
 "model_prob": 0.371,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.42,
+"fair_prob_close": 0.3919,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5574,
@@ -105900,10 +105900,10 @@
 "fair_prob_taken": 0.6079,
 "model_prob": 0.5685,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.65,
+"fair_prob_close": 0.5854,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5575,
@@ -105919,10 +105919,10 @@
 "fair_prob_taken": 0.5923,
 "model_prob": 0.5107,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.64,
+"fair_prob_close": 0.5795,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5576,
@@ -105938,10 +105938,10 @@
 "fair_prob_taken": 0.5423,
 "model_prob": 0.5131,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.67,
+"fair_prob_close": 0.5628,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5577,
@@ -105957,10 +105957,10 @@
 "fair_prob_taken": 0.7799,
 "model_prob": 0.7827,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.29,
+"fair_prob_close": 0.7474,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5578,
@@ -105976,10 +105976,10 @@
 "fair_prob_taken": 0.7799,
 "model_prob": 0.7827,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.29,
+"fair_prob_close": 0.7474,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5579,
@@ -105995,10 +105995,10 @@
 "fair_prob_taken": 0.1436,
 "model_prob": 0.1595,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 5.92,
+"fair_prob_close": 0.1629,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5580,
@@ -106014,10 +106014,10 @@
 "fair_prob_taken": 0.7799,
 "model_prob": 0.7827,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.29,
+"fair_prob_close": 0.7474,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5581,
@@ -106033,10 +106033,10 @@
 "fair_prob_taken": 0.8015,
 "model_prob": 0.7827,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.29,
+"fair_prob_close": 0.7646,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5582,
@@ -106052,10 +106052,10 @@
 "fair_prob_taken": 0.6271,
 "model_prob": 0.6549,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.69,
+"fair_prob_close": 0.5754,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5583,
@@ -106071,10 +106071,10 @@
 "fair_prob_taken": 0.6071,
 "model_prob": 0.6341,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.56,
+"fair_prob_close": 0.6041,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5584,
@@ -106090,10 +106090,10 @@
 "fair_prob_taken": 0.625,
 "model_prob": 0.6485,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.53,
+"fair_prob_close": 0.6087,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5585,
@@ -106109,10 +106109,10 @@
 "fair_prob_taken": 0.4777,
 "model_prob": 0.5653,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.07,
+"fair_prob_close": 0.4712,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5586,
@@ -106128,10 +106128,10 @@
 "fair_prob_taken": 0.4777,
 "model_prob": 0.5653,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.07,
+"fair_prob_close": 0.4712,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5587,
@@ -106147,10 +106147,10 @@
 "fair_prob_taken": 0.6388,
 "model_prob": 0.5675,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.63,
+"fair_prob_close": 0.5945,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5588,
@@ -106166,10 +106166,10 @@
 "fair_prob_taken": 0.6479,
 "model_prob": 0.6616,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.6496,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5589,
@@ -106185,10 +106185,10 @@
 "fair_prob_taken": 0.5964,
 "model_prob": 0.5708,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.72,
+"fair_prob_close": 0.5438,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5590,
@@ -106204,10 +106204,10 @@
 "fair_prob_taken": 0.6015,
 "model_prob": 0.5616,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.54,
+"fair_prob_close": 0.6292,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5591,
@@ -106223,10 +106223,10 @@
 "fair_prob_taken": 0.2147,
 "model_prob": 0.2291,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 4.49,
+"fair_prob_close": 0.2158,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5592,
@@ -106242,10 +106242,10 @@
 "fair_prob_taken": 0.1838,
 "model_prob": 0.2093,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 6.25,
+"fair_prob_close": 0.155,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5593,
@@ -106261,10 +106261,10 @@
 "fair_prob_taken": 0.6015,
 "model_prob": 0.5616,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.54,
+"fair_prob_close": 0.6292,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5594,
@@ -106280,10 +106280,10 @@
 "fair_prob_taken": 0.5258,
 "model_prob": 0.5085,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.67,
+"fair_prob_close": 0.5783,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5595,
@@ -106299,10 +106299,10 @@
 "fair_prob_taken": 0.6087,
 "model_prob": 0.7264,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.53,
+"fair_prob_close": 0.6087,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5596,
@@ -106318,10 +106318,10 @@
 "fair_prob_taken": 0.5395,
 "model_prob": 0.5272,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.83,
+"fair_prob_close": 0.5107,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5597,
@@ -106337,10 +106337,10 @@
 "fair_prob_taken": 0.2268,
 "model_prob": 0.2584,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 3.86,
+"fair_prob_close": 0.2515,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5598,
@@ -106356,10 +106356,10 @@
 "fair_prob_taken": 0.482,
 "model_prob": 0.4817,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 2.23,
+"fair_prob_close": 0.4353,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5599,
@@ -106375,10 +106375,10 @@
 "fair_prob_taken": 0.5277,
 "model_prob": 0.6081,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.74,
+"fair_prob_close": 0.5409,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5600,
@@ -106394,10 +106394,10 @@
 "fair_prob_taken": 0.6479,
 "model_prob": 0.6193,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.45,
+"fair_prob_close": 0.6463,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5601,
@@ -106413,10 +106413,10 @@
 "fair_prob_taken": 0.496,
 "model_prob": 0.5388,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.85,
+"fair_prob_close": 0.5,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5602,
@@ -106432,10 +106432,10 @@
 "fair_prob_taken": 0.2635,
 "model_prob": 0.4165,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 4.21,
+"fair_prob_close": 0.2245,
+"result": "Falló",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5603,
@@ -106451,10 +106451,10 @@
 "fair_prob_taken": 0.4598,
 "model_prob": 0.2926,
 "confidence": "Baja",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"price_close": 1.89,
+"fair_prob_close": 0.5,
+"result": "Acertó",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5604,
@@ -106700,8 +106700,8 @@
 "confidence": null,
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5617,
@@ -106719,8 +106719,8 @@
 "confidence": null,
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5618,
@@ -106738,8 +106738,8 @@
 "confidence": null,
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5619,
@@ -106757,8 +106757,8 @@
 "confidence": "Baja",
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5620,
@@ -106776,8 +106776,8 @@
 "confidence": "Baja",
 "price_close": null,
 "fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-05T23:50:19.302476+00:00"
+"result": "Anulado",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 },
 {
 "n": 5621,
@@ -106968,5 +106968,822 @@
 "fair_prob_close": null,
 "result": "Pendiente",
 "updated": "2026-12-05T23:50:19.302476+00:00"
+},
+{
+"n": 5631,
+"id": 5631,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Saudi Pro League",
+"match": "Abha vs Al Kholood",
+"kickoff_local": "2026-12-07 08:40",
+"selection": "Menos de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.91,
+"fair_prob_taken": 0.5,
+"model_prob": 0.5072,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5632,
+"id": 5632,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Saudi Pro League",
+"match": "Abha vs Al Kholood",
+"kickoff_local": "2026-12-07 08:40",
+"selection": "Menos de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 2.03,
+"fair_prob_taken": 0.4658,
+"model_prob": 0.5715,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5633,
+"id": 5633,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Saudi Pro League",
+"match": "Abha vs Al Kholood",
+"kickoff_local": "2026-12-07 08:40",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "Betano",
+"price_taken": 1.7,
+"fair_prob_taken": 0.5491,
+"model_prob": 0.542,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5634,
+"id": 5634,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Saudi Pro League",
+"match": "Abha vs Al Kholood",
+"kickoff_local": "2026-12-07 08:40",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 3.16,
+"fair_prob_taken": 0.3005,
+"model_prob": 0.3448,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5635,
+"id": 5635,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Saudi Pro League",
+"match": "Abha vs Al Kholood",
+"kickoff_local": "2026-12-07 08:40",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 2.26,
+"fair_prob_taken": 0.4202,
+"model_prob": 0.3871,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5636,
+"id": 5636,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Süper Lig",
+"match": "Kasımpaşa vs Göztepe",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Más de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.79,
+"fair_prob_taken": 0.5387,
+"model_prob": 0.5101,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5637,
+"id": 5637,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Süper Lig",
+"match": "Kasımpaşa vs Göztepe",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 1.52,
+"fair_prob_taken": 0.6132,
+"model_prob": 0.6284,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5638,
+"id": 5638,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Süper Lig",
+"match": "Kasımpaşa vs Göztepe",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "Betfair",
+"price_taken": 1.57,
+"fair_prob_taken": 0.6025,
+"model_prob": 0.5554,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5639,
+"id": 5639,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Süper Lig",
+"match": "Kasımpaşa vs Göztepe",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 2.74,
+"fair_prob_taken": 0.3525,
+"model_prob": 0.3746,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5640,
+"id": 5640,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Süper Lig",
+"match": "Kasımpaşa vs Göztepe",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 2.64,
+"fair_prob_taken": 0.3659,
+"model_prob": 0.362,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5641,
+"id": 5641,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Super League Grecia",
+"match": "Panetolikos vs Atromitos",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Menos de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.69,
+"fair_prob_taken": 0.5667,
+"model_prob": 0.5956,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5642,
+"id": 5642,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Super League Grecia",
+"match": "Panetolikos vs Atromitos",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Menos de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 1.89,
+"fair_prob_taken": 0.5026,
+"model_prob": 0.5882,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5643,
+"id": 5643,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Super League Grecia",
+"match": "Panetolikos vs Atromitos",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Ambos marcan: No",
+"bookmaker": "Bet365",
+"price_taken": 1.91,
+"fair_prob_taken": 0.5,
+"model_prob": 0.5295,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5644,
+"id": 5644,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Super League Grecia",
+"match": "Panetolikos vs Atromitos",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 3.62,
+"fair_prob_taken": 0.2651,
+"model_prob": 0.2883,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5645,
+"id": 5645,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Super League Grecia",
+"match": "Panetolikos vs Atromitos",
+"kickoff_local": "2026-12-07 12:00",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 2.17,
+"fair_prob_taken": 0.4423,
+"model_prob": 0.4231,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5646,
+"id": 5646,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Serie A",
+"match": "Venezia vs Sassuolo",
+"kickoff_local": "2026-12-07 12:30",
+"selection": "Más de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.87,
+"fair_prob_taken": 0.518,
+"model_prob": 0.5598,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5647,
+"id": 5647,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Serie A",
+"match": "Venezia vs Sassuolo",
+"kickoff_local": "2026-12-07 12:30",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 1.57,
+"fair_prob_taken": 0.5995,
+"model_prob": 0.5713,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5648,
+"id": 5648,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Serie A",
+"match": "Venezia vs Sassuolo",
+"kickoff_local": "2026-12-07 12:30",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "Betano",
+"price_taken": 1.62,
+"fair_prob_taken": 0.5781,
+"model_prob": 0.5886,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5649,
+"id": 5649,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Serie A",
+"match": "Venezia vs Sassuolo",
+"kickoff_local": "2026-12-07 12:30",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 3.37,
+"fair_prob_taken": 0.2877,
+"model_prob": 0.3611,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5650,
+"id": 5650,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Serie A",
+"match": "Venezia vs Sassuolo",
+"kickoff_local": "2026-12-07 12:30",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 2.24,
+"fair_prob_taken": 0.4329,
+"model_prob": 0.3812,
+"confidence": "Baja",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5651,
+"id": 5651,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Serie A",
+"match": "Fiorentina vs Cagliari",
+"kickoff_local": "2026-12-07 14:45",
+"selection": "Más de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.78,
+"fair_prob_taken": 0.5424,
+"model_prob": 0.5139,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5652,
+"id": 5652,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Serie A",
+"match": "Fiorentina vs Cagliari",
+"kickoff_local": "2026-12-07 14:45",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 1.49,
+"fair_prob_taken": 0.6303,
+"model_prob": 0.6151,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5653,
+"id": 5653,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Serie A",
+"match": "Fiorentina vs Cagliari",
+"kickoff_local": "2026-12-07 14:45",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "Betfair",
+"price_taken": 1.67,
+"fair_prob_taken": 0.5628,
+"model_prob": 0.5236,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5654,
+"id": 5654,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Serie A",
+"match": "Fiorentina vs Cagliari",
+"kickoff_local": "2026-12-07 14:45",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 4.89,
+"fair_prob_taken": 0.1977,
+"model_prob": 0.2109,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5655,
+"id": 5655,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Serie A",
+"match": "Fiorentina vs Cagliari",
+"kickoff_local": "2026-12-07 14:45",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.72,
+"fair_prob_taken": 0.5619,
+"model_prob": 0.5457,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5656,
+"id": 5656,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Scottish Premiership",
+"match": "Hibernian vs Rangers",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Más de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.66,
+"fair_prob_taken": 0.5797,
+"model_prob": 0.5393,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5657,
+"id": 5657,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Scottish Premiership",
+"match": "Hibernian vs Rangers",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Betano",
+"price_taken": 1.3,
+"fair_prob_taken": 0.7174,
+"model_prob": 0.7126,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5658,
+"id": 5658,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Scottish Premiership",
+"match": "Hibernian vs Rangers",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "Betfair",
+"price_taken": 1.65,
+"fair_prob_taken": 0.5714,
+"model_prob": 0.5729,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5659,
+"id": 5659,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Scottish Premiership",
+"match": "Hibernian vs Rangers",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 5.27,
+"fair_prob_taken": 0.1821,
+"model_prob": 0.2013,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5660,
+"id": 5660,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Scottish Premiership",
+"match": "Hibernian vs Rangers",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 1.62,
+"fair_prob_taken": 0.5925,
+"model_prob": 0.5662,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5661,
+"id": 5661,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Más de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.83,
+"fair_prob_taken": 0.532,
+"model_prob": 0.523,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5662,
+"id": 5662,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 1.62,
+"fair_prob_taken": 0.5846,
+"model_prob": 0.5086,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5663,
+"id": 5663,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "William Hill",
+"price_taken": 1.91,
+"fair_prob_taken": 0.5,
+"model_prob": 0.5217,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5664,
+"id": 5664,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado con 60 % o más",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.47,
+"fair_prob_taken": 0.6586,
+"model_prob": 0.6157,
+"confidence": "Alta",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5665,
+"id": 5665,
+"report_date": "2026-12-07",
+"rule": "Favorito del modelo con confianza Alta",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.47,
+"fair_prob_taken": 0.6586,
+"model_prob": 0.6157,
+"confidence": "Alta",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5666,
+"id": 5666,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Empate",
+"bookmaker": "Pinnacle",
+"price_taken": 4.63,
+"fair_prob_taken": 0.2091,
+"model_prob": 0.2247,
+"confidence": "Alta",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5667,
+"id": 5667,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 7.32,
+"fair_prob_taken": 0.1323,
+"model_prob": 0.1595,
+"confidence": "Alta",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5668,
+"id": 5668,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "LaLiga",
+"match": "Sevilla vs Malaga",
+"kickoff_local": "2026-12-07 15:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.47,
+"fair_prob_taken": 0.6586,
+"model_prob": 0.6157,
+"confidence": "Alta",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5669,
+"id": 5669,
+"report_date": "2026-12-07",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Primeira Liga",
+"match": "Alverca vs Moreirense",
+"kickoff_local": "2026-12-07 15:15",
+"selection": "Menos de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.77,
+"fair_prob_taken": 0.5438,
+"model_prob": 0.5259,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5670,
+"id": 5670,
+"report_date": "2026-12-07",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Primeira Liga",
+"match": "Alverca vs Moreirense",
+"kickoff_local": "2026-12-07 15:15",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Pinnacle",
+"price_taken": 1.68,
+"fair_prob_taken": 0.5591,
+"model_prob": 0.5205,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5671,
+"id": 5671,
+"report_date": "2026-12-07",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Primeira Liga",
+"match": "Alverca vs Moreirense",
+"kickoff_local": "2026-12-07 15:15",
+"selection": "Ambos marcan: No",
+"bookmaker": "Betfair",
+"price_taken": 1.9,
+"fair_prob_taken": 0.5,
+"model_prob": 0.5055,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5672,
+"id": 5672,
+"report_date": "2026-12-07",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Primeira Liga",
+"match": "Alverca vs Moreirense",
+"kickoff_local": "2026-12-07 15:15",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.87,
+"fair_prob_taken": 0.5147,
+"model_prob": 0.5457,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
+},
+{
+"n": 5673,
+"id": 5673,
+"report_date": "2026-12-07",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Primeira Liga",
+"match": "Alverca vs Moreirense",
+"kickoff_local": "2026-12-07 15:15",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.87,
+"fair_prob_taken": 0.5147,
+"model_prob": 0.5457,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-06T23:50:28.108081+00:00"
 }
 ]
