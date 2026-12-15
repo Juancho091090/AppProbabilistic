@@ -247,19 +247,6 @@ class FakeTennisApi:
     def pid(name):
         return 1000 + int(name[1:])
 
-    def finish_fixture(self):
-        """El partido del día 1 (Clay Masters, id 900) termina: gana el jugador 1."""
-        fx = self.fixtures[0]
-        self.results.append(
-            {
-                **fx,
-                "match_winner": fx["player1Id"],
-                "result": "6-3 6-4",
-                "result_type": "completed",
-                "tournament": {"id": 900, "name": "Clay Masters", "courtId": 2, "rankId": 3},
-            }
-        )
-
     def _tid(self, m, challenger=False):
         return 22 if challenger else 500 + (m.kickoff_utc - self.t0).days // 14
 
@@ -385,16 +372,6 @@ class FakeSMTP:
         FakeSMTP.sent.append(msg)
 
 
-try:
-    import playwright  # noqa: F401
-
-    from sports_analytics.video.html_engine import chrome_path
-
-    E2E_CHROME = chrome_path() is not None
-except ImportError:
-    E2E_CHROME = False
-
-
 @pytest.fixture(scope="module")
 def env(engine, tmp_path_factory):
     tmp = tmp_path_factory.mktemp("e2e")
@@ -417,15 +394,11 @@ def env(engine, tmp_path_factory):
         email_from="bot@x.com",
         email_to="me@x.com",
     )
-    fb, tn, tg_msgs, tg_photos = FakeFootballApi(), FakeTennisApi(), [], []
+    fb, tn, tg_msgs = FakeFootballApi(), FakeTennisApi(), []
 
     def tg_handler(request):
-        mid = 100 + len(tg_msgs) + len(tg_photos)  # id de mensaje como el de Telegram
-        if request.url.path.endswith("/sendPhoto"):  # imagen del canal (multipart)
-            tg_photos.append(request.content)
-        else:
-            tg_msgs.append(json.loads(request.content))
-        return httpx.Response(200, json={"ok": True, "result": {"message_id": mid}})
+        tg_msgs.append(json.loads(request.content))
+        return httpx.Response(200, json={"ok": True, "result": {"message_id": len(tg_msgs)}})
 
     def services():
         return Services(
@@ -437,17 +410,14 @@ def env(engine, tmp_path_factory):
             ),
             narrator=ClaudeNarrator(settings, client=FakeClaudeClient()),
             telegram=TelegramService(settings, transport=httpx.MockTransport(tg_handler)),
-            channel=TelegramService(
-                settings, transport=httpx.MockTransport(tg_handler), chat_id="@canal"
-            ),
             email=EmailService(settings, smtp_factory=FakeSMTP),
         )
 
-    return settings, fb, tn, tg_msgs, tg_photos, services
+    return settings, fb, tn, tg_msgs, services
 
 
 def test_day1_full_pipeline(env, app_config):
-    settings, fb, tn, tg_msgs, tg_photos, services = env
+    settings, fb, tn, tg_msgs, services = env
     out = run_daily(settings, app_config, services(), now=DAY1)
 
     assert out.status in ("success", "partial")
@@ -466,13 +436,6 @@ def test_day1_full_pipeline(env, app_config):
     assert f"{f.markets['1x2']['home'] * 100:.1f}%" in md
     # Envíos
     assert out.telegram_sent and tg_msgs and all(m["parse_mode"] == "HTML" for m in tg_msgs)
-    channel_msgs = [m for m in tg_msgs if m["chat_id"] == "@canal"]
-    assert out.channel_sent and len(channel_msgs) == 1
-    assert not any(
-        i.startswith("Canal") and (E2E_CHROME or "imagen" not in i) for i in out.issues
-    )  # mercado leído sin errores
-    assert "JC Probabilidades" in channel_msgs[0]["text"]
-    assert "Pinnacle" not in channel_msgs[0]["text"]
     assert out.email_sent and FakeSMTP.sent
     mail = FakeSMTP.sent[-1]
     assert [a.get_filename() for a in mail.iter_attachments()] == ["informe_2024-06-01.pdf"]
@@ -589,9 +552,6 @@ def test_day1_full_pipeline(env, app_config):
         run = s.get(PipelineRun, out.run_id)
         assert run.status == out.status and run.predictions_generated == len(preds)
         assert run.telegram_sent and run.email_sent and run.report_markdown
-        # Canal público: mensaje propio y registro de lo publicado (con su regla)
-        published = run.details["channel_event_ids"]
-        assert all(x["rule"] in ("modelo_alta", "mercado_favorito_60") for x in published)
         assert run.details["loaded"].get("football:statistics_priority", 0) > 0
 
 
@@ -765,87 +725,3 @@ def test_tennis_fixtures_have_priority_over_backfill(env, app_config):
     )
     out = run_daily(s2, app_config, svc, now=DAY1 + timedelta(minutes=30), send=False)
     assert out.payload.n_tennis("ATP") == 1  # los partidos del día llegaron pese a la cuota
-
-
-def test_short_recap_of_yesterday(env, app_config, monkeypatch):
-    """Resumen de ayer: lo publicado en el canal (con su regla) y, sin canal, la confianza Alta."""
-    from sports_analytics.video import recap as rc
-
-    day = DAY1.date()
-    with session_scope(URL) as s:
-        published = rc._published(s, day)
-        assert published is not None  # el día 1 se envió al canal
-        r = rc.build_recap(s, "ensemble_v1", day)
-        pub_rows = rc._final_rows(s, "ensemble_v1", day, dict(published))
-        settled = sum(
-            1
-            for items in pub_rows.values()
-            if (res := max(items, key=lambda pr: pr[0].probability)[1]) is not None
-            and res.outcome is not None
-        )
-        # Solo cuentan los publicados ya resueltos (el tenis del día 1 sigue sin resultado)
-        assert (r.n if r else 0) == settled
-        if r:
-            assert r.source == "canal"
-        for item in r.items if r else []:
-            if item.label.startswith("Team01"):  # up1 terminó 2-0
-                assert "2-0" in item.label
-        # Sin canal: partidos de confianza Alta del modelo, todos ya resueltos
-        monkeypatch.setattr(rc, "_published", lambda session, d: None)
-        m = rc.build_recap(s, "ensemble_v1", day)
-        rows = rc._final_rows(s, "ensemble_v1", day)
-        expected = 0
-        for items in rows.values():
-            p, res = max(items, key=lambda pr: pr[0].probability)
-            expected += p.confidence == "high" and res is not None and res.outcome is not None
-        assert (m.n if m else 0) == expected
-        if m:
-            assert m.source == "modelo" and 0 <= m.hits <= m.n
-
-
-def test_channel_results_next_morning(env, app_config):
-    """Mañana siguiente: resultados de lo publicado, como respuesta al mensaje de la noche."""
-    from sports_analytics.pipeline.channel_results import run_channel_results
-
-    settings, _fb, _tn, tg_msgs, tg_photos, services = env
-    day = DAY1.date()
-    with session_scope(URL) as s:
-        runs = s.scalars(
-            select(PipelineRun).where(PipelineRun.run_type == "daily", PipelineRun.run_date == day)
-        ).all()
-        evening = next(
-            (
-                r.details["channel_message_id"]
-                for r in runs
-                if (r.details or {}).get("channel_message_id")
-            ),
-            None,
-        )
-    assert evening  # la noche guardó el id del mensaje del canal
-    n_msgs, n_photos = len(tg_msgs), len(tg_photos)
-    out = run_channel_results(
-        settings, app_config, services=services(), now=DAY2 + timedelta(hours=3), day=day
-    )
-    # A primera hora el tenis aún no terminó: no se publica (el respaldo lo intentará)
-    assert out.status == "skipped" and out.recap is not None and out.recap.pending >= 1
-    assert "Todavía no hay resultados" in out.issues[-1]
-    assert len(tg_photos) == n_photos and len(tg_msgs) == n_msgs
-    _tn.finish_fixture()
-    shutil.rmtree(settings.cache_dir, ignore_errors=True)
-    out = run_channel_results(
-        settings, app_config, services=services(), now=DAY2 + timedelta(hours=5), day=day
-    )
-    assert out.status == "sent", out.issues
-    assert out.recap.n >= 1 and not any("no actualizados" in i for i in out.issues)
-    new_msgs = [m for m in tg_msgs[n_msgs:] if m["chat_id"] == "@canal"]
-    if len(tg_photos) > n_photos:  # con Chrome: imagen con el texto como pie
-        assert b'"message_id": %d' % evening in tg_photos[-1].replace(b"\\", b"")
-        assert "Así nos fue ayer".encode() in tg_photos[-1]
-    else:
-        assert new_msgs and new_msgs[0]["reply_parameters"]["message_id"] == evening
-        assert "Así nos fue ayer" in new_msgs[0]["text"]
-    # Una sola publicación por día
-    again = run_channel_results(
-        settings, app_config, services=services(), now=DAY2 + timedelta(hours=6), day=day
-    )
-    assert again.status == "skipped" and "ya publicados" in again.issues[0]

@@ -41,7 +41,6 @@ def _run_daily(args: argparse.Namespace) -> int:
             Path(args.output).with_suffix(".pdf").write_bytes(outcome.pdf)
     summary = (
         f"Estado: {outcome.status} · Telegram: {outcome.telegram_sent} · "
-        f"Canal: {outcome.channel_sent} · "
         f"Email: {outcome.email_sent} · Narrativa Claude: {outcome.narrative}"
     )
     print(summary)
@@ -53,91 +52,6 @@ def _run_daily(args: argparse.Namespace) -> int:
         text = "\n".join([summary, *[f"- {i}" for i in outcome.issues]])
         print(f"::notice title=resultado-envio::{_escape_annotation(text)}")
     return 0 if outcome.status in ("success", "partial", "skipped") else 1
-
-
-def _channel_results(args: argparse.Namespace) -> int:
-    from datetime import date
-
-    from sports_analytics.pipeline.channel_results import run_channel_results
-
-    day = date.fromisoformat(args.day) if args.day else None
-    out = run_channel_results(
-        get_settings(), get_config(), day=day, send=not args.no_send, preview=args.preview
-    )
-    r = out.recap
-    summary = f"Resultados del {out.day}: {out.status}" + (
-        f" · {r.hits} de {r.n} acertados, {r.pending} sin resultado" if r else ""
-    )
-    if args.output and r is not None:
-        from sports_analytics.reporting.channel import render_results_message
-        from sports_analytics.video.channel_card import render_results_card
-
-        render_results_card(r, Path(args.output), totals=out.totals)
-        Path(args.output).with_suffix(".txt").write_text(
-            render_results_message(r, out.totals), encoding="utf-8"
-        )
-    print(summary)
-    for issue in out.issues:
-        print(f"- {issue}")
-    if os.environ.get("GITHUB_ACTIONS") == "true":
-        from sports_analytics.diagnostics import _escape_annotation
-
-        text = "\n".join([summary, *[f"- {i}" for i in out.issues]])
-        print(f"::notice title=resultados-canal::{_escape_annotation(text)}")
-    return 1 if out.status == "failed" else 0
-
-
-def _nacional_short(args: argparse.Namespace) -> int:
-    from pathlib import Path
-
-    from sports_analytics.config.settings import get_settings
-
-    settings = get_settings()
-    if args.sample:  # datos inventados: prueba de diseño sin API
-        from sports_analytics.video.html_engine import render_short_html
-        from sports_analytics.video.nacional_script import (
-            build_nacional_round_script,
-            build_nacional_script,
-        )
-        from sports_analytics.video.sample import sample_nacional, sample_round
-        from sports_analytics.video.tts import GoogleTTS
-
-        if (settings.nacional_format or "").lower() == "fecha":
-            script = build_nacional_round_script(sample_round())
-        else:
-            script = build_nacional_script(sample_nacional(), settings.nacional_criticism)
-        tts = None
-        if settings.google_tts_api_key and not args.no_voice:
-            tts = GoogleTTS(
-                settings.google_tts_api_key.get_secret_value(), settings.google_tts_voice
-            )
-        path = Path(args.output) / "nacional_ejemplo.mp4"
-        render_short_html(script, path, settings.app_timezone, tts, None, "nacional")
-        print(f"Video de ejemplo: {path}\n{script.title}")
-        if not args.no_send and settings.telegram_bot_token:
-            from sports_analytics.reporting.telegram import TelegramService
-
-            TelegramService(settings).send_video(
-                path, f"💚 Short de Nacional (EJEMPLO, datos inventados)\n\n{script.title}"
-            )
-        return 0
-    from sports_analytics.pipeline.nacional_short import run_nacional_short
-
-    out = run_nacional_short(
-        settings, force=args.force, send=not args.no_send, out_dir=Path(args.output)
-    )
-    summary = f"Short de Nacional ({out.round}): {out.status}" + (
-        f" · {out.title}" if out.title else ""
-    )
-    print(summary)
-    for issue in out.issues:
-        print(f"- {issue}")
-    if os.environ.get("GITHUB_ACTIONS") == "true":
-        from sports_analytics.diagnostics import _escape_annotation
-
-        text = "\n".join([summary, *[f"- {i}" for i in out.issues]])
-        print(f"::notice title=nacional-short::{_escape_annotation(text)}")
-    return 1 if out.status == "failed" else 0
 
 
 def _settle(_: argparse.Namespace) -> int:
@@ -734,74 +648,6 @@ def _publish(md: str, title: str) -> None:
         emit_annotations(md)
 
 
-def _short_sample(args: argparse.Namespace) -> int:
-    """Shorts de ejemplo (sin base de datos): prueba de diseño, voz y envío."""
-    from datetime import date
-    from pathlib import Path
-
-    from sports_analytics.config.settings import get_settings
-    from sports_analytics.video.html_engine import render_short_html, style_for
-    from sports_analytics.video.render import render_short
-    from sports_analytics.video.sample import FAVORITE_FAIR, sample_payload, sample_recap
-    from sports_analytics.video.script import build_short_script, build_tennis_script
-    from sports_analytics.video.tts import GoogleTTS
-
-    settings = get_settings()
-    payload, fair, n_high = sample_payload()
-    if not args.open_match:  # formato actual: favorito claro del mercado
-        fair = {**fair, **FAVORITE_FAIR}
-    recap = None if args.no_recap else sample_recap()
-    intro = args.intro or settings.short_intro
-    scripts = []
-    if args.sport in ("football", "both"):
-        scripts.append(
-            build_short_script(
-                payload, fair, n_high, recap, intro, ["ej2"], n_published=5, host=args.host
-            )
-        )
-    if args.sport in ("tennis", "both"):
-        first = not scripts
-        scripts.append(
-            build_tennis_script(
-                payload, 2, recap if first else None, intro and first, payload.timezone
-            )
-        )
-    tts = None
-    if settings.google_tts_api_key and not args.no_voice:
-        tts = GoogleTTS(settings.google_tts_api_key.get_secret_value(), settings.google_tts_voice)
-    base = Path(args.output)
-    svc = None
-    if args.send:
-        from sports_analytics.reporting.telegram import TelegramService
-
-        svc = TelegramService(settings)
-    for script in scripts:
-        out = base.with_name(f"{base.stem}_{script.sport}{base.suffix or '.mp4'}")
-        engine = args.engine or settings.short_engine
-        if engine == "html":
-            style = args.style or settings.short_style or style_for(date.today(), script.sport)
-            render_short_html(script, out, payload.timezone, tts, settings.short_music_file, style)
-        else:
-            style = "clásica"
-            render_short(
-                script,
-                out,
-                payload.timezone,
-                tts,
-                settings.short_music_file,
-                args.theme or settings.short_theme,
-            )
-        print(f"Video: {out} · plantilla: {style} · voz: {'sí' if tts else 'no'}")
-        if svc:
-            svc.send_video(
-                out,
-                f"🎬 Short de prueba ({script.sport}, plantilla {style})\n\n{script.title}\n\n"
-                f"{script.description}\n\n📌 Comentario para fijar:\n{script.pinned_comment}",
-            )
-            print("Enviado por Telegram")
-    return 0
-
-
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="sports-analytics",
@@ -825,37 +671,6 @@ def build_parser() -> argparse.ArgumentParser:
     )
     daily.set_defaults(func=_run_daily)
 
-    sh = sub.add_parser("short-sample", help="Short de ejemplo (diseño, voz y envío)")
-    sh.add_argument("--output", default="data/short_prueba.mp4")
-    sh.add_argument("--no-voice", action="store_true", help="Sin Google TTS")
-    sh.add_argument("--send", action="store_true", help="Enviar al chat personal")
-    sh.add_argument("--no-recap", action="store_true", help="Sin el resumen de ayer")
-    sh.add_argument(
-        "--open-match", action="store_true", help="Formato anterior: el partido más abierto"
-    )
-    sh.add_argument("--host", action="store_true", help="Con Leo, el presentador dibujado")
-    sh.add_argument("--intro", action="store_true", help="Con la presentación del canal")
-    sh.add_argument("--theme", default=None, help="Paleta del diseño anterior (motor pillow)")
-    sh.add_argument("--sport", choices=["football", "tennis", "both"], default="both")
-    sh.add_argument("--style", default=None, help="Plantilla: cuaderno, pizarra, marcador o cancha")
-    sh.add_argument("--engine", choices=["html", "pillow"], default=None)
-    sh.set_defaults(func=_short_sample)
-
-    na = sub.add_parser("nacional-short", help="Short semanal de Atlético Nacional")
-    na.add_argument("--force", action="store_true", help="Genera aunque hoy no toque")
-    na.add_argument("--no-send", action="store_true", help="No lo envía a Telegram")
-    na.add_argument("--sample", action="store_true", help="Datos de ejemplo (sin API)")
-    na.add_argument("--no-voice", action="store_true", help="Sin voz (solo con --sample)")
-    na.add_argument("--output", default="data", help="Carpeta del MP4")
-    na.set_defaults(func=_nacional_short)
-    cr = sub.add_parser("channel-results", help="Resultados de ayer en el canal (mañana)")
-    cr.add_argument("--day", help="Día de los partidos (AAAA-MM-DD); por defecto, ayer")
-    cr.add_argument("--no-send", action="store_true", help="No publica en el canal")
-    cr.add_argument(
-        "--preview", action="store_true", help="Lo envía a tu chat personal, no al canal"
-    )
-    cr.add_argument("--output", help="Guarda la imagen (PNG) y el texto (.txt) para revisarlos")
-    cr.set_defaults(func=_channel_results)
     sub.add_parser("settle", help="Registra resultados y recalcula métricas").set_defaults(
         func=_settle
     )

@@ -51,18 +51,6 @@ jobs:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      # Canal público @JCProbabilidades (variable, no secreto). Vacío = no se publica
-      # 27-nov: el usuario cierra YouTube y el canal de Telegram. Sin publicaciones en el canal
-      # ni Shorts; el informe personal sigue igual. Para reactivar, volver a
-      # vars.TELEGRAM_CHANNEL_ID y vars.SHORT_ENABLED.
-      TELEGRAM_CHANNEL_ID: ""
-      SHORT_ENABLED: "false"
-      SHORT_THEME: ${{ vars.SHORT_THEME || 'claro_cesped' }}
-      SHORT_INTRO: ${{ vars.SHORT_INTRO || 'false' }}
-      SHORT_ENGINE: ${{ vars.SHORT_ENGINE || 'html' }}
-      SHORT_STYLE: ${{ vars.SHORT_STYLE || '' }}
-      CHANNEL_IMAGE: ${{ vars.CHANNEL_IMAGE || 'true' }}
-      GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
       SMTP_HOST: ${{ secrets.SMTP_HOST }}
       SMTP_PORT: ${{ secrets.SMTP_PORT }}
       SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
@@ -85,15 +73,6 @@ jobs:
 
       - name: Instalar dependencias
         run: pip install -e .
-
-      - name: ffmpeg y Chrome para los Shorts y la imagen del canal
-        if: false  # sin Shorts ni imagen del canal desde el 27-nov
-        run: |
-          pip install -e ".[video]"
-          if [ "${{ vars.SHORT_ENABLED }}" = "true" ]; then
-            command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-          fi
-          command -v google-chrome || python -m playwright install --with-deps chromium
 
       - name: Verificar base de datos configurada
         run: |
