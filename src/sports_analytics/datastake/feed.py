@@ -9,8 +9,7 @@ Marcas (umbrales en ``models.yaml → datastake``):
 * ``alta`` por mercado de línea (goles, córners, ambos marcan): el lado al que el modelo
   da ``alta_lineas`` o más.
 * ``favorito_60``: el favorito del 1X2 tiene ``favorito`` o más según el modelo o según el
-  mercado sin margen (casa de referencia, margen quitado de forma proporcional, igual que la
-  regla del canal de Telegram).
+  mercado sin margen (casa de referencia, margen quitado de forma proporcional).
 
 Cuando un partido tiene dos o más mercados de confianza alta, ``combinaciones`` trae la
 probabilidad de que se cumplan juntos (``datastake/combinations.py``).

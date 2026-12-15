@@ -61,7 +61,7 @@ añadir al final).
 ```
 
 - `mercado`: casa de referencia (Pinnacle; si no, la de menor margen), margen quitado de
-  forma proporcional, igual que la regla del canal.
+  forma proporcional.
 - `alta` en goles, córners y ambos marcan: el lado al que el modelo da `alta_lineas` o más.
 - Umbrales en `models.yaml → datastake`.
 - `combinaciones`: solo si el partido tiene dos o más mercados de confianza alta. Probabilidad de

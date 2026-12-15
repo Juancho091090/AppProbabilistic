@@ -56,24 +56,6 @@ class Settings(BaseSettings):
     # Telegram
     telegram_bot_token: SecretStr | None = None
     telegram_chat_id: str | None = None
-    # Canal público (@JCProbabilidades): mensaje propio, más corto que el informe personal
-    telegram_channel_id: str | None = None
-    # Short diario (video vertical): se genera tras el informe y llega al chat personal
-    short_enabled: bool = False
-    google_tts_api_key: SecretStr | None = None
-    google_tts_voice: str = "es-US-Chirp3-HD-Puck"
-    short_music_file: str | None = None  # pista propia; sin ella, música generada por código
-    short_theme: str = "claro_cesped"  # paleta del video (video.render.THEMES)
-    short_intro: bool = False  # presentación corta del canal al inicio (primeros videos)
-    # Crítica del momento a Nacional que el Short semanal contrasta con los datos (cambia con
-    # la semana: variable NACIONAL_CRITICA del repo). Vacío = texto por defecto.
-    nacional_criticism: str | None = Field(default=None, validation_alias="NACIONAL_CRITICA")
-    # Formato del Short de Nacional: "semestre" (Nacional frente a sus rivales con los datos
-    # del semestre) o "fecha" (los partidos de la jornada, partido a partido, y las defensas).
-    nacional_format: str = Field(default="semestre", validation_alias="NACIONAL_FORMATO")
-    channel_image: bool = True  # imagen con los partidos antes del mensaje del canal
-    short_engine: str = "html"  # html (plantillas que rotan por día) | pillow (diseño anterior)
-    short_style: str | None = None  # fija una plantilla: cuaderno, pizarra, marcador, cancha
     telegram_api_base_url: str = "https://api.telegram.org"
 
     # Email
@@ -128,10 +110,6 @@ class Settings(BaseSettings):
     @property
     def telegram_enabled(self) -> bool:
         return bool(self.telegram_bot_token and self.telegram_chat_id)
-
-    @property
-    def telegram_channel_enabled(self) -> bool:
-        return bool(self.telegram_bot_token and self.telegram_channel_id)
 
     @property
     def email_enabled(self) -> bool:

@@ -26,7 +26,6 @@ from sports_analytics.datastake.feed import team_ids_for as datastake_team_ids
 from sports_analytics.db import repository as repo
 from sports_analytics.db.session import session_scope
 from sports_analytics.evaluation.track_record import lines_record, track_record
-from sports_analytics.market.odds import devig
 from sports_analytics.models.football.predictor import FootballPredictor
 from sports_analytics.models.outputs import MatchForecast
 from sports_analytics.models.tennis.predictor import TennisPredictor
@@ -44,7 +43,6 @@ from sports_analytics.reporting.builder import (
     render_email_summary,
     render_markdown,
 )
-from sports_analytics.reporting.channel import render_channel_message, select_channel_forecasts
 from sports_analytics.reporting.claude_narrator import ClaudeNarrator
 from sports_analytics.reporting.payload import CompetitionSection, DailyReportPayload
 from sports_analytics.reporting.pdf import render_pdf
@@ -63,7 +61,6 @@ class Services:
     tennis: TennisApiClient | None = None
     narrator: ClaudeNarrator | None = None
     telegram: Any | None = None
-    channel: Any | None = None  # canal público de Telegram
     email: Any | None = None
 
 
@@ -74,8 +71,6 @@ class DailyOutcome:
     payload: DailyReportPayload | None
     markdown: str = ""
     telegram_sent: bool = False
-    channel_sent: bool = False
-    short_sent: bool = False
     email_sent: bool = False
     narrative: bool = False
     pdf: bytes | None = None
@@ -93,10 +88,6 @@ def build_services(settings: Settings) -> Services:
         from sports_analytics.reporting.telegram import TelegramService
 
         svc.telegram = TelegramService(settings)
-    if settings.telegram_channel_enabled:
-        from sports_analytics.reporting.telegram import TelegramService
-
-        svc.channel = TelegramService(settings, chat_id=settings.telegram_channel_id)
     if settings.email_enabled:
         from sports_analytics.reporting.email import EmailService
 
@@ -476,8 +467,6 @@ def run_daily(
             if already:
                 log.info("report_already_sent_today", extra={"date": today.isoformat()})
                 run.details = {**(run.details or {}), "skipped_send": "already_sent_today"}
-            channel_ids: list[dict] | None = None
-            channel_msg_id: int | None = None
             if send and not settings.dry_run and not already:
                 if svc.telegram:
                     try:
@@ -485,45 +474,6 @@ def run_daily(
                         outcome.telegram_sent = True
                     except Exception as exc:
                         issues.append(f"Telegram: {exc}")
-                fair = (
-                    _market_fair(session, config, forecasts, issues)
-                    if svc.channel or settings.short_enabled
-                    else {}
-                )
-                recap = (
-                    _short_recap(session, config, local_day, issues)
-                    if (svc.channel and settings.channel_image) or settings.short_enabled
-                    else None
-                )
-                if svc.channel:
-                    try:
-                        selected = select_channel_forecasts(payload, fair)
-                        photo_id = (
-                            _channel_card(svc.channel, payload, selected, recap, issues)
-                            if settings.channel_image
-                            else None
-                        )
-                        svc.channel.send_message(
-                            render_channel_message(payload, selected), parse_mode="HTML"
-                        )
-                        outcome.channel_sent = True
-                        # La publicación de resultados de la mañana responde a este mensaje
-                        text_id = getattr(svc.channel, "last_message_id", None)
-                        channel_msg_id = photo_id or text_id
-                        # Registro de lo publicado: base del informe mensual de transparencia
-                        channel_ids = [
-                            {"event_id": p.forecast.event_id, "rule": p.rule} for p in selected
-                        ]
-                    except Exception as exc:
-                        issues.append(f"Canal de Telegram: {exc}")
-                if settings.short_enabled and svc.telegram:
-                    try:
-                        picks = select_channel_forecasts(payload, fair)
-                        outcome.short_sent = (
-                            _daily_shorts(settings, payload, fair, picks, svc, recap, issues) > 0
-                        )
-                    except Exception as exc:  # noqa: BLE001 - el video no frena el informe
-                        issues.append(redact(f"Short: {type(exc).__name__}: {exc}")[:300])
                 if svc.email:
                     try:
                         svc.email.send_daily_report(
@@ -549,8 +499,6 @@ def run_daily(
                 "forecasts": len(forecasts),
                 "narrative": narrative is not None,
                 "local_time": to_local(now, tz).isoformat(),
-                **({"channel_event_ids": channel_ids} if channel_ids is not None else {}),
-                **({"channel_message_id": channel_msg_id} if channel_msg_id else {}),
             }
             outcome.status = "success" if not issues else "partial"
             repo.finish_run(session, run, outcome.status)
@@ -616,121 +564,6 @@ def _paper_trading(session, config, forecasts, today, now, report, issues) -> No
         issues.append(f"Registro simulado: {type(exc).__name__}: {str(exc)[:160]}")
 
 
-def _channel_card(channel, payload, selected, recap, issues) -> int | None:
-    """Imagen de los partidos de confianza Alta antes del mensaje del canal. Devuelve el id
-    del mensaje publicado (o ``None``). Si falla, se anota y el texto sale igual."""
-    import tempfile
-    from pathlib import Path
-
-    try:
-        from sports_analytics.video.channel_card import render_card
-
-        with tempfile.TemporaryDirectory() as tmp:
-            card = render_card(
-                selected,
-                payload.report_date,
-                Path(tmp) / "canal.png",
-                payload.timezone,
-                recap=recap,
-            )
-            if card is None:
-                return None
-            only_market = all(p.rule != "modelo_alta" for p in selected)
-            head = "Favoritos claros de mañana" if only_market else "Confianza Alta de mañana"
-            return channel.send_photo(card, f"📊 <b>{head}</b>. El detalle, abajo 👇")
-    except Exception as exc:  # noqa: BLE001 - la imagen no frena el mensaje
-        issues.append(redact(f"Canal (imagen): {type(exc).__name__}: {exc}")[:300])
-        return None
-
-
-def _short_recap(session, config, local_day, issues):
-    """Resumen de ayer (día local anterior a la ejecución) para abrir el Short."""
-    from sports_analytics.video.recap import build_recap
-
-    try:
-        return build_recap(session, config.models.version, local_day - timedelta(days=1))
-    except Exception as exc:  # noqa: BLE001 - sin resumen, el Short sale igual
-        session.rollback()
-        issues.append(f"Short: resumen de ayer no disponible ({type(exc).__name__})")
-        return None
-
-
-def _daily_shorts(settings, payload, fair, picks, svc, recap=None, issues=None) -> int:
-    """Genera los Shorts del día (fútbol y tenis, el que tenga partidos) y los envía al chat
-    personal para revisarlos y subirlos. Devuelve cuántos se enviaron."""
-    from sports_analytics.video.script import build_short_script, build_tennis_script
-    from sports_analytics.video.tts import GoogleTTS
-
-    issues = issues if issues is not None else []
-    n_all = sum(1 for p in picks if p.rule == "modelo_alta")
-    n_tennis = sum(1 for p in picks if p.rule == "modelo_alta" and p.forecast.sport == "tennis")
-    football = build_short_script(
-        payload,
-        fair,
-        n_all,
-        recap,
-        settings.short_intro,
-        published=[p.forecast.event_id for p in picks],
-        n_published=len(picks),
-    )
-    tennis = build_tennis_script(
-        payload,
-        n_tennis,
-        None if football else recap,  # el resumen va en el primer video del día
-        settings.short_intro and football is None,
-        payload.timezone,
-    )
-    tts = None
-    if settings.google_tts_api_key:
-        tts = GoogleTTS(settings.google_tts_api_key.get_secret_value(), settings.google_tts_voice)
-    sent = 0
-    try:
-        for script in (s for s in (football, tennis) if s is not None):
-            try:
-                path, used = _render_short(settings, payload, script, tts, issues)
-                label = "⚽ Short de fútbol" if script.sport == "football" else "🎾 Short de tenis"
-                caption = (
-                    f"{label} (plantilla: {used})\n\nTítulo:\n{script.title}\n\nDescripción:\n"
-                    f"{script.description}\n\n📌 Comentario para fijar:\n{script.pinned_comment}"
-                )
-                svc.telegram.send_video(path, caption)
-                sent += 1
-            except Exception as exc:  # noqa: BLE001 - un video no frena al otro
-                issues.append(redact(f"Short {script.sport}: {type(exc).__name__}: {exc}")[:300])
-    finally:
-        if tts:
-            tts.close()
-    return sent
-
-
-def _render_short(settings, payload, script, tts, issues):
-    """Plantillas HTML (rotan por día). Si Chrome falla, el fútbol sale con el diseño anterior."""
-    import tempfile
-    from pathlib import Path
-
-    from sports_analytics.video.html_engine import render_short_html, style_for
-    from sports_analytics.video.render import render_short
-
-    out = Path(tempfile.mkdtemp()) / f"short_{script.sport}.mp4"
-    style = settings.short_style or style_for(payload.report_date, script.sport)
-    if settings.short_engine == "html":
-        try:
-            render_short_html(script, out, payload.timezone, tts, settings.short_music_file, style)
-            return out, style
-        except Exception as exc:  # noqa: BLE001
-            if script.sport != "football":
-                raise
-            issues.append(
-                redact(f"Short: plantilla {style} falló ({type(exc).__name__}); diseño anterior")[
-                    :300
-                ]
-            )
-    render_short(
-        script, out, payload.timezone, tts, settings.short_music_file, settings.short_theme
-    )
-    return out, "clásica"
-
-
 def _datastake_feed(session, config, payload, forecasts, markdown, narrative, run, now, issues):
     """Archivo diario para DataStake (tabla datastake_feed). Nunca frena el informe."""
     dcfg = config.models.datastake
@@ -755,22 +588,6 @@ def _datastake_feed(session, config, payload, forecasts, markdown, narrative, ru
         session.commit()
     except Exception as exc:  # noqa: BLE001 - DataStake no debe frenar el informe
         issues.append(redact(f"DataStake: {type(exc).__name__}: {exc}")[:300])
-
-
-def _market_fair(session, config, forecasts, issues) -> dict[str, tuple[float, ...]]:
-    """1X2 sin margen de la casa de referencia (misma lógica que el registro simulado).
-    Si falla, el canal publica solo los partidos de confianza Alta."""
-    try:
-        ids = [f.event_id for f in forecasts if f.sport == "football"]
-        out = {}
-        for event_id, quotes in repo.load_market_quotes(session, ids).items():
-            q = paper.reference_quote(quotes, config.models.market.preferred_bookmakers)
-            if q is not None:
-                out[event_id] = tuple(devig(q.prices))
-        return out
-    except Exception as exc:  # noqa: BLE001 - el canal no debe frenar el informe
-        issues.append(f"Canal: mercado no disponible ({type(exc).__name__})")
-        return {}
 
 
 def _notify_failure(svc: Services, settings: Settings, message: str, send: bool) -> None:
