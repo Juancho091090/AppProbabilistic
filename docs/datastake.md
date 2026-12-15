@@ -47,7 +47,11 @@ añadir al final).
                      "lado_modelo": "si|no", "prob_lado_modelo": 0.70, "alta": true},
     "ambos_marcan": {...igual, "linea": null},
     "corners_esperados": 9.4, "corners_8_5": {...igual},
-    "marcas": {"alta_1x2": true, "favorito_60_modelo": true, "favorito_60_mercado": false}
+    "marcas": {"alta_1x2": true, "favorito_60_modelo": true, "favorito_60_mercado": false},
+    "combinaciones": [{"mercados": ["1x2", "goles"], "prob": 0.52, "prob_modelo": 0.54,
+                       "prob_mercado": 0.50, "producto": 0.45, "cuota_justa": 1.92,
+                       "por_separado": [0.60, 0.66], "si_se_cumple_el_otro": [0.79, 0.87],
+                       "aviso": null}]
   }],
   "tenis": [{"event_id": "...", "circuito": "ATP", "torneo": "...", "superficie": "clay",
              "inicio_utc": "...", "jugador_a": "...", "jugador_b": "...",
@@ -60,6 +64,26 @@ añadir al final).
   forma proporcional, igual que la regla del canal.
 - `alta` en goles, córners y ambos marcan: el lado al que el modelo da `alta_lineas` o más.
 - Umbrales en `models.yaml → datastake`.
+- `combinaciones`: solo si el partido tiene dos o más mercados de confianza alta. Probabilidad de
+  que se cumplan **a la vez** (parejas, tríos y los cuatro). Resultado, goles y ambos marcan
+  salen de una sola matriz de marcadores ajustada a las probabilidades del informe; córners se
+  toma como independiente. `prob` es el promedio de modelo y mercado (solo el modelo si falta un
+  precio); `producto` es lo que daría multiplicar; `si_se_cumple_el_otro` (parejas) es la
+  probabilidad de cada mercado si se cumple el otro. DataStake lo lee de `contenido`: no hay
+  vistas ni migraciones nuevas.
+
+### Validación de las combinaciones (registro simulado, 27-oct a 14-dic-2026)
+
+| Grupo | Casos | Ocurrió | Estimación | Multiplicando |
+|---|---|---|---|---|
+| Parejas | 651 | 52,2 % | 52,0 % | 49,4 % |
+| Tríos | 222 | 43,2 % | 40,5 % | 35,1 % |
+| Más de 2.5 + ambos marcan | 105 | 62,9 % | 57,7 % | 46,5 % |
+| Favorito + más de 8.5 córners | 183 | 45,4 % | 50,5 % | 50,5 % |
+
+Un partido aporta varias combinaciones, así que los casos no son independientes. El registro no
+guarda las λ y el script las recupera de las probabilidades. Los lados «menos de» y «no» casi no
+tienen casos (llevan aviso). Repetir: `python scripts/validate_combinations.py paper/latest.json`.
 
 ## Activar el acceso
 

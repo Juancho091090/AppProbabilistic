@@ -84,3 +84,15 @@ def test_build_feed_uses_reference_bookmaker_and_sorts():
     assert e1["x12"]["favorito_mercado"] == "home" and e1["marcas"]["favorito_60_mercado"]
     assert doc["futbol"][0]["x12"]["mercado"] is None and doc["resumen"] == "Hola"
     assert doc["version"] == 1 and doc["fecha_informe"] == "2026-11-29"
+
+
+def test_combinations_travel_in_the_daily_file():
+    f = _forecast().model_copy(
+        update={"context": {"lambda": {"home": 1.71, "away": 0.94}, "dixon_coles_rho": -0.1}}
+    )
+    th = {"alta_lineas": 0.65, "favorito": 0.60}
+    x = football_entry(f, {}, {"e1": (0.58, 0.25, 0.17)}, {}, [4], th)
+    (c,) = x["combinaciones"]
+    assert c["mercados"] == ["1x2", "goles"] and c["prob_mercado"] is None
+    # Sin las λ del pronóstico no se inventa nada
+    assert football_entry(_forecast(), {}, {}, {}, [4], th)["combinaciones"] == []
