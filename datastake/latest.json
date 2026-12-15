@@ -1,7 +1,7 @@
 {
  "version": 1,
- "fecha_informe": "2026-12-15",
- "generado_en": "2026-12-14T23:50:23.474536+00:00",
+ "fecha_informe": "2026-12-16",
+ "generado_en": "2026-12-15T17:04:10.949372+00:00",
  "zona_horaria": "America/Bogota",
  "modelo": "ensemble_v1",
  "umbrales": {
@@ -9,63 +9,189 @@
   "alta_lineas": 0.65,
   "favorito": 0.6
  },
- "resumen": "La jornada del 2026-12-15 reúne dos partidos de la Saudi Pro League, ambos con confianza alta y sin datos no disponibles. En los dos, los modelos coinciden en señalar a un favorito claro según el Elo: Al-Qadisiyah FC como visitante y Al-Ahli Jeddah como local. También proyectan encuentros con bastantes goles, con 3.46 y 3.58 goles esperados.",
+ "resumen": "La jornada del 2026-12-16 reúne cinco partidos: tres de la Saudi Pro League, uno de la Super League de Grecia y uno de la Liga BetPlay. Al-Fayha vs Al-Nassr y Atromitos vs AEK Athens FC tienen la confianza más alta, con probabilidades visitantes de 73.9% y 65.5%. Al-Fateh vs Al Kholood y Bucaramanga vs Santa Fe tienen confianza baja, con diferencias entre modelos que conviene tener presentes.",
  "futbol": [
   {
-   "event_id": "1603110",
+   "event_id": "1603108",
    "competicion": "Saudi Pro League",
    "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-15T14:50:00+00:00",
-   "local": "Al-Hazm",
-   "visitante": "Al-Qadisiyah FC",
-   "local_id": 27987,
-   "visitante_id": 27989,
-   "confianza": "high",
+   "inicio_utc": "2026-12-16T14:30:00+00:00",
+   "local": "Al-Fateh",
+   "visitante": "Al Kholood",
+   "local_id": 28003,
+   "visitante_id": 28001,
+   "confianza": "low",
    "x12": {
     "modelo": {
-     "home": 0.0884,
-     "draw": 0.1604,
-     "away": 0.7512
+     "home": 0.3561,
+     "draw": 0.249,
+     "away": 0.3949
     },
     "mercado": {
-     "home": 0.1343,
-     "draw": 0.1577,
-     "away": 0.708
+     "home": 0.3481,
+     "draw": 0.252,
+     "away": 0.3999
     },
     "favorito_modelo": "away",
     "favorito_mercado": "away"
    },
    "goles_esperados": {
-    "home": 1.16,
-    "away": 2.3,
-    "total": 3.46
+    "home": 1.67,
+    "away": 1.57,
+    "total": 3.23
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.6708,
-    "mercado_si": 0.6611,
+    "modelo_si": 0.6272,
+    "mercado_si": 0.6131,
     "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.6708,
-    "alta": true
+    "prob_lado_modelo": 0.6272,
+    "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.6196,
-    "mercado_si": 0.5628,
+    "modelo_si": 0.6453,
+    "mercado_si": 0.6522,
     "casa": "Betfair",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.6196,
+    "prob_lado_modelo": 0.6453,
     "alta": false
    },
-   "corners_esperados": 10.38,
+   "corners_esperados": 10.94,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.7081,
-    "mercado_si": 0.7031,
+    "modelo_si": 0.7629,
+    "mercado_si": 0.6845,
     "casa": "Betano",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.7081,
+    "prob_lado_modelo": 0.7629,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1603114",
+   "competicion": "Saudi Pro League",
+   "competicion_clave": "ksa_pro_league",
+   "inicio_utc": "2026-12-16T14:45:00+00:00",
+   "local": "Al Shabab",
+   "visitante": "NEOM",
+   "local_id": 27988,
+   "visitante_id": 27992,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.4778,
+     "draw": 0.2565,
+     "away": 0.2656
+    },
+    "mercado": {
+     "home": 0.4559,
+     "draw": 0.2525,
+     "away": 0.2917
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.62,
+    "away": 1.18,
+    "total": 2.79
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5291,
+    "mercado_si": 0.5625,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5291,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5581,
+    "mercado_si": 0.5897,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5581,
+    "alta": false
+   },
+   "corners_esperados": 9.51,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.61,
+    "mercado_si": 0.6171,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.61,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
+  },
+  {
+   "event_id": "1603109",
+   "competicion": "Saudi Pro League",
+   "competicion_clave": "ksa_pro_league",
+   "inicio_utc": "2026-12-16T16:00:00+00:00",
+   "local": "Al-Fayha",
+   "visitante": "Al-Nassr",
+   "local_id": 27993,
+   "visitante_id": 28002,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.0817,
+     "draw": 0.1794,
+     "away": 0.7389
+    },
+    "mercado": {
+     "home": 0.1187,
+     "draw": 0.1479,
+     "away": 0.7335
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 0.9,
+    "away": 1.96,
+    "total": 2.86
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5457,
+    "mercado_si": 0.6619,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5457,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5137,
+    "mercado_si": 0.504,
+    "casa": "Betfair",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5137,
+    "alta": false
+   },
+   "corners_esperados": 10.49,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7191,
+    "mercado_si": 0.6463,
+    "casa": "Betano",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7191,
     "alta": true
    },
    "marcas": {
@@ -75,60 +201,60 @@
    }
   },
   {
-   "event_id": "1603107",
-   "competicion": "Saudi Pro League",
-   "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-15T17:30:00+00:00",
-   "local": "Al-Ahli Jeddah",
-   "visitante": "Al-Ettifaq",
-   "local_id": 27991,
-   "visitante_id": 27996,
+   "event_id": "1593331",
+   "competicion": "Super League Grecia",
+   "competicion_clave": "gre_super_league",
+   "inicio_utc": "2026-12-16T17:00:00+00:00",
+   "local": "Atromitos",
+   "visitante": "AEK Athens FC",
+   "local_id": 64989,
+   "visitante_id": 879,
    "confianza": "high",
    "x12": {
     "modelo": {
-     "home": 0.7688,
-     "draw": 0.1521,
-     "away": 0.0791
+     "home": 0.1311,
+     "draw": 0.2143,
+     "away": 0.6545
     },
     "mercado": {
-     "home": 0.7334,
-     "draw": 0.1565,
-     "away": 0.1102
+     "home": 0.145,
+     "draw": 0.2077,
+     "away": 0.6473
     },
-    "favorito_modelo": "home",
-    "favorito_mercado": "home"
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
    },
    "goles_esperados": {
-    "home": 2.55,
-    "away": 1.02,
-    "total": 3.58
+    "home": 1.0,
+    "away": 1.78,
+    "total": 2.78
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.693,
-    "mercado_si": 0.6798,
+    "modelo_si": 0.5256,
+    "mercado_si": 0.5607,
     "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.693,
-    "alta": true
+    "prob_lado_modelo": 0.5256,
+    "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.5929,
-    "mercado_si": 0.5628,
-    "casa": "Betfair",
+    "modelo_si": 0.5289,
+    "mercado_si": 0.5,
+    "casa": "Bet365",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.5929,
+    "prob_lado_modelo": 0.5289,
     "alta": false
    },
-   "corners_esperados": 8.87,
+   "corners_esperados": 8.53,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.5272,
-    "mercado_si": 0.6216,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5272,
+    "modelo_si": 0.481,
+    "mercado_si": 0.5358,
+    "casa": "Betano",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.519,
     "alta": false
    },
    "marcas": {
@@ -136,10 +262,73 @@
     "favorito_60_modelo": true,
     "favorito_60_mercado": true
    }
+  },
+  {
+   "event_id": "1655702",
+   "competicion": "Liga BetPlay (Primera A)",
+   "competicion_clave": "col_primera_a",
+   "inicio_utc": "2026-12-17T00:30:00+00:00",
+   "local": "Bucaramanga",
+   "visitante": "Santa Fe",
+   "local_id": 97,
+   "visitante_id": 105,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4469,
+     "draw": 0.288,
+     "away": 0.2651
+    },
+    "mercado": {
+     "home": 0.4284,
+     "draw": 0.3162,
+     "away": 0.2554
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.29,
+    "away": 0.98,
+    "total": 2.28
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.3978,
+    "mercado_si": 0.4579,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.6022,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4587,
+    "mercado_si": 0.5395,
+    "casa": "Betfair",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5413,
+    "alta": false
+   },
+   "corners_esperados": 8.4,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.463,
+    "mercado_si": 0.5658,
+    "casa": "Betano",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.537,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   }
   }
  ],
  "tenis": [],
  "omitidos": [],
  "avisos": [],
- "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-15\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 2\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada del 2026-12-15 reúne dos partidos de la Saudi Pro League, ambos con confianza alta y sin datos no disponibles. En los dos, los modelos coinciden en señalar a un favorito claro según el Elo: Al-Qadisiyah FC como visitante y Al-Ahli Jeddah como local. También proyectan encuentros con bastantes goles, con 3.46 y 3.58 goles esperados.\n\n---\n\n# FÚTBOL\n\n## Saudi Pro League\n\n### Al-Hazm vs Al-Qadisiyah FC\n\nHora: 09:50\n\n**1X2**\n- Local: 8.8%\n- Empate: 16.0%\n- Visitante: 75.1%\n\n**Goles**\n- Esperados: 3.46\n- Más de 0.5: 96.6%\n- Más de 1.5: 86.2%\n- Más de 2.5: 67.1%\n- Más de 3.5: 45.4%\n- Más de 4.5: 26.6%\n- Ambos marcan: Sí 62.0% · No 38.0%\n\n**Córners**\n- Esperados: 10.38\n- Más de 7.5: 81.2%\n- Más de 8.5: 70.8%\n- Más de 9.5: 58.8%\n- Más de 10.5: 46.4%\n- Más de 11.5: 34.7%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- El Elo sitúa a Al-Qadisiyah FC (1713) por encima de Al-Hazm (1458), y las probabilidades son 8.8 % local, 16.0 % empate y 75.1 % visitante.\n- Los goles esperados (Poisson) son 1.16 – 2.30, con 3.46 en total y un 67.1 % de probabilidad de más de 2.5 goles.\n- Los modelos individuales dan entre 62.6 % y 66.3 % al triunfo visitante, por debajo del 75.1 % final, con una diferencia máxima entre modelos de 4.6 pp.\n\n### Al-Ahli Jeddah vs Al-Ettifaq\n\nHora: 12:30\n\n**1X2**\n- Local: 76.9%\n- Empate: 15.2%\n- Visitante: 7.9%\n\n**Goles**\n- Esperados: 3.58\n- Más de 0.5: 97.0%\n- Más de 1.5: 87.4%\n- Más de 2.5: 69.3%\n- Más de 3.5: 48.0%\n- Más de 4.5: 28.9%\n- Ambos marcan: Sí 59.3% · No 40.7%\n\n**Córners**\n- Esperados: 8.87\n- Más de 7.5: 66.1%\n- Más de 8.5: 52.7%\n- Más de 9.5: 39.6%\n- Más de 10.5: 27.9%\n- Más de 11.5: 18.5%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- El Elo sitúa a Al-Ahli Jeddah (1680) por encima de Al-Ettifaq (1518), y las probabilidades son 76.9 % local, 15.2 % empate y 7.9 % visitante.\n- Los goles esperados (Poisson) son 2.55 – 1.02, con 3.58 en total y un 69.3 % de probabilidad de más de 2.5 goles.\n- Los modelos individuales dan entre 67.4 % y 71.8 % al triunfo local, por debajo del 76.9 % final, con una diferencia máxima entre modelos de 6.0 pp.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 946 de 1796 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 303 de 435 (70%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 406 de 758 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 237 de 603 (39%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1039 de 1796 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 868 de 1590 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1796 partidos; lado más probable acertado 1413 de 1796 (79%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 55% de 1796 partidos; lado más probable acertado 1039 de 1796 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 34% de 1796 partidos; lado más probable acertado 1185 de 1796 (66%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1590 partidos; lado más probable acertado 868 de 1590 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1754 partidos; lado más probable acertado 1129 de 1754 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1754 partidos; lado más probable acertado 977 de 1754 (56%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1754 partidos; lado más probable acertado 1004 de 1754 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5394, Brier 0.196, LogLoss 0.577, ECE 0.009\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8861\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 10\n- Partidos de fútbol del día (todas las ligas): 149\n- Partidos de fútbol en competiciones autorizadas: 2\n- Mercado de referencia (evaluación): partidos consultados: 10\n- Mercado de referencia (evaluación): partidos con datos: 10\n- Partidos de tenis guardados: 21\n- Llamadas a APIs: api_football 67, tennis_api 9\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
+ "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-16\nHora: 12:04 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 5\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada del 2026-12-16 reúne cinco partidos: tres de la Saudi Pro League, uno de la Super League de Grecia y uno de la Liga BetPlay. Al-Fayha vs Al-Nassr y Atromitos vs AEK Athens FC tienen la confianza más alta, con probabilidades visitantes de 73.9% y 65.5%. Al-Fateh vs Al Kholood y Bucaramanga vs Santa Fe tienen confianza baja, con diferencias entre modelos que conviene tener presentes.\n\n---\n\n# FÚTBOL\n\n## Saudi Pro League\n\n### Al-Fateh vs Al Kholood\n\nHora: 09:30\n\n**1X2**\n- Local: 35.6%\n- Empate: 24.9%\n- Visitante: 39.5%\n\n**Goles**\n- Esperados: 3.23\n- Más de 0.5: 95.7%\n- Más de 1.5: 83.7%\n- Más de 2.5: 62.7%\n- Más de 3.5: 40.5%\n- Más de 4.5: 22.5%\n- Ambos marcan: Sí 64.5% · No 35.5%\n\n**Córners**\n- Esperados: 10.94\n- Más de 7.5: 85.3%\n- Más de 8.5: 76.3%\n- Más de 9.5: 65.3%\n- Más de 10.5: 53.3%\n- Más de 11.5: 41.4%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 35.6% local, 24.9% empate y 39.5% visitante, con confianza baja y una diferencia máxima entre modelos de 3.9 pp.\n- Los modelos individuales no coinciden con el conjunto: dan al local entre 36.6% y 40.5% y al visitante entre 35.9% y 36.6%.\n- Los goles esperados (Poisson) son 1.67 – 1.57, y la probabilidad de más de 2.5 goles es 62.7%.\n\n### Al Shabab vs NEOM\n\nHora: 09:45\n\n**1X2**\n- Local: 47.8%\n- Empate: 25.7%\n- Visitante: 26.6%\n\n**Goles**\n- Esperados: 2.79\n- Más de 0.5: 93.5%\n- Más de 1.5: 77.2%\n- Más de 2.5: 52.9%\n- Más de 3.5: 30.7%\n- Más de 4.5: 15.1%\n- Ambos marcan: Sí 55.8% · No 44.2%\n\n**Córners**\n- Esperados: 9.51\n- Más de 7.5: 73.3%\n- Más de 8.5: 61.0%\n- Más de 9.5: 48.0%\n- Más de 10.5: 35.6%\n- Más de 11.5: 25.0%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 47.8% local, 25.7% empate y 26.6% visitante, con confianza media.\n- Los cuatro modelos están próximos entre sí, con una diferencia máxima de 2.4 pp, y el Elo apenas separa a los equipos (+10).\n- Los goles esperados son 1.62 – 1.18 y el histórico de NEOM es más corto (49 partidos frente a 82), lo que aporta menos información sobre este equipo.\n\n### Al-Fayha vs Al-Nassr\n\nHora: 11:00\n\n**1X2**\n- Local: 8.2%\n- Empate: 17.9%\n- Visitante: 73.9%\n\n**Goles**\n- Esperados: 2.86\n- Más de 0.5: 94.0%\n- Más de 1.5: 78.3%\n- Más de 2.5: 54.6%\n- Más de 3.5: 32.2%\n- Más de 4.5: 16.2%\n- Ambos marcan: Sí 51.4% · No 48.6%\n\n**Córners**\n- Esperados: 10.49\n- Más de 7.5: 82.0%\n- Más de 8.5: 71.9%\n- Más de 9.5: 60.1%\n- Más de 10.5: 47.7%\n- Más de 11.5: 36.0%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 8.2% local, 17.9% empate y 73.9% visitante, con una diferencia de Elo de -271 para Al-Fayha.\n- Los modelos individuales dan al visitante entre 61.9% y 66.7%, por debajo del 73.9% conjunto, y al local entre 11.9% y 16.6%.\n- Los goles esperados (Poisson) son 0.90 – 1.96, y la probabilidad de más de 2.5 goles es 54.6%.\n\n## Super League Grecia\n\n### Atromitos vs AEK Athens FC\n\nHora: 12:00\n\n**1X2**\n- Local: 13.1%\n- Empate: 21.4%\n- Visitante: 65.5%\n\n**Goles**\n- Esperados: 2.78\n- Más de 0.5: 93.4%\n- Más de 1.5: 76.9%\n- Más de 2.5: 52.6%\n- Más de 3.5: 30.3%\n- Más de 4.5: 14.9%\n- Ambos marcan: Sí 52.9% · No 47.1%\n\n**Córners**\n- Esperados: 8.53\n- Más de 7.5: 61.8%\n- Más de 8.5: 48.1%\n- Más de 9.5: 35.1%\n- Más de 10.5: 24.0%\n- Más de 11.5: 15.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 13.1% local, 21.4% empate y 65.5% visitante, con confianza alta y una diferencia de Elo de -206 para Atromitos.\n- Los modelos individuales dan al visitante entre 55.3% y 57.2%, por debajo del 65.5% conjunto, aunque coinciden entre sí con una diferencia máxima de 2.4 pp.\n- Los goles esperados son 1.00 – 1.78 y la probabilidad de más de 2.5 goles es 52.6%.\n\n## Liga BetPlay (Primera A)\n\n### Bucaramanga vs Santa Fe\n\nHora: 19:30\n\n**1X2**\n- Local: 44.7%\n- Empate: 28.8%\n- Visitante: 26.5%\n\n**Goles**\n- Esperados: 2.28\n- Más de 0.5: 89.3%\n- Más de 1.5: 66.8%\n- Más de 2.5: 39.8%\n- Más de 3.5: 19.6%\n- Más de 4.5: 8.1%\n- Ambos marcan: Sí 45.9% · No 54.1%\n\n**Córners**\n- Esperados: 8.40\n- Más de 7.5: 60.1%\n- Más de 8.5: 46.3%\n- Más de 9.5: 33.4%\n- Más de 10.5: 22.6%\n- Más de 11.5: 14.3%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 44.7% local, 28.8% empate y 26.5% visitante, con confianza baja y una diferencia máxima entre modelos de 6.1 pp.\n- El Elo (49.2%) y el modelo logístico (48.3%) dan más peso al local que Dixon-Coles (43.1%) y Poisson (43.6%).\n- Los goles esperados son 1.29 – 0.98, y la probabilidad de más de 2.5 goles es 39.8%.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 946 de 1796 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 303 de 435 (70%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 406 de 758 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 237 de 603 (39%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1039 de 1796 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 868 de 1590 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1796 partidos; lado más probable acertado 1413 de 1796 (79%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 55% de 1796 partidos; lado más probable acertado 1039 de 1796 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 34% de 1796 partidos; lado más probable acertado 1185 de 1796 (66%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1590 partidos; lado más probable acertado 868 de 1590 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1754 partidos; lado más probable acertado 1129 de 1754 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1754 partidos; lado más probable acertado 977 de 1754 (56%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1754 partidos; lado más probable acertado 1004 de 1754 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5394, Brier 0.196, LogLoss 0.577, ECE 0.009\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8792\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 1\n- Partidos de fútbol del día (todas las ligas): 142\n- Partidos de fútbol en competiciones autorizadas: 5\n- Mercado de referencia (evaluación): partidos consultados: 7\n- Mercado de referencia (evaluación): partidos con datos: 7\n- Partidos de tenis guardados: 3\n- Llamadas a APIs: api_football 55, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
 }
