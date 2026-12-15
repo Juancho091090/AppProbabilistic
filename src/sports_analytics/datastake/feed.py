@@ -12,6 +12,9 @@ Marcas (umbrales en ``models.yaml → datastake``):
   mercado sin margen (casa de referencia, margen quitado de forma proporcional, igual que la
   regla del canal de Telegram).
 
+Cuando un partido tiene dos o más mercados de confianza alta, ``combinaciones`` trae la
+probabilidad de que se cumplan juntos (``datastake/combinations.py``).
+
 Se guarda en la tabla ``datastake_feed`` (una fila por fecha) y se lee desde la vista
 ``datastake.informe_diario``. Solo analítica: no contiene recomendaciones.
 """
@@ -25,6 +28,7 @@ from typing import Any
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from sports_analytics.datastake.combinations import match_combinations
 from sports_analytics.db.models import DatastakeFeed, FootballMatchRow
 from sports_analytics.market.odds import LineQuote, devig
 from sports_analytics.models.outputs import MatchForecast
@@ -87,7 +91,7 @@ def football_entry(
     cl = (corners.get("lines") or {}).get(CORNER_LINE)
     lq = line_quotes.get(f.event_id, [])
     ids = team_ids.get(f.event_id)
-    return {
+    entry = {
         "event_id": f.event_id,
         "competicion": f.competition,
         "competicion_clave": f.competition_key,
@@ -135,6 +139,11 @@ def football_entry(
             "favorito_60_mercado": bool(fair) and max(fair) >= fav_t,
         },
     }
+    lam = f.context.get("lambda") or {}
+    entry["combinaciones"] = match_combinations(
+        entry, lam.get("home"), lam.get("away"), f.context.get("dixon_coles_rho")
+    )
+    return entry
 
 
 def tennis_entry(f: MatchForecast) -> dict[str, Any]:
