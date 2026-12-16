@@ -1,7 +1,7 @@
 {
  "version": 1,
- "fecha_informe": "2026-12-16",
- "generado_en": "2026-12-15T17:04:10.949372+00:00",
+ "fecha_informe": "2026-12-17",
+ "generado_en": "2026-12-16T23:50:39.974456+00:00",
  "zona_horaria": "America/Bogota",
  "modelo": "ensemble_v1",
  "umbrales": {
@@ -9,104 +9,403 @@
   "alta_lineas": 0.65,
   "favorito": 0.6
  },
- "resumen": "La jornada del 2026-12-16 reúne cinco partidos: tres de la Saudi Pro League, uno de la Super League de Grecia y uno de la Liga BetPlay. Al-Fayha vs Al-Nassr y Atromitos vs AEK Athens FC tienen la confianza más alta, con probabilidades visitantes de 73.9% y 65.5%. Al-Fateh vs Al Kholood y Bucaramanga vs Santa Fe tienen confianza baja, con diferencias entre modelos que conviene tener presentes.",
+ "resumen": "La jornada del 17 de diciembre de 2026 reúne 2 partidos de la Saudi Pro League y 18 de la UEFA Conference League. Hay probabilidades muy marcadas en Al-Hilal Saudi FC vs Abha (88.3% local) y Monaco vs Lincoln Red Imps FC (82.3% local), y repartos más parejos en varios cruces europeos. En FK Crvena Zvezda vs Trabzonspor y en Ajax vs Getafe los modelos discrepan de forma notable.",
  "futbol": [
   {
-   "event_id": "1603108",
+   "event_id": "1603113",
    "competicion": "Saudi Pro League",
    "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-16T14:30:00+00:00",
-   "local": "Al-Fateh",
-   "visitante": "Al Kholood",
-   "local_id": 28003,
-   "visitante_id": 28001,
-   "confianza": "low",
+   "inicio_utc": "2026-12-17T14:45:00+00:00",
+   "local": "Al Riyadh",
+   "visitante": "Al-Ittihad FC",
+   "local_id": 27997,
+   "visitante_id": 28000,
+   "confianza": "high",
    "x12": {
     "modelo": {
-     "home": 0.3561,
-     "draw": 0.249,
-     "away": 0.3949
+     "home": 0.1295,
+     "draw": 0.1971,
+     "away": 0.6734
     },
     "mercado": {
-     "home": 0.3481,
-     "draw": 0.252,
-     "away": 0.3999
+     "home": 0.1687,
+     "draw": 0.1886,
+     "away": 0.6427
     },
     "favorito_modelo": "away",
     "favorito_mercado": "away"
    },
    "goles_esperados": {
-    "home": 1.67,
-    "away": 1.57,
-    "total": 3.23
+    "home": 1.21,
+    "away": 1.98,
+    "total": 3.19
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.6272,
-    "mercado_si": 0.6131,
+    "modelo_si": 0.6189,
+    "mercado_si": 0.6256,
     "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.6272,
+    "prob_lado_modelo": 0.6189,
     "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.6453,
-    "mercado_si": 0.6522,
-    "casa": "Betfair",
+    "modelo_si": 0.6089,
+    "mercado_si": 0.5943,
+    "casa": "William Hill",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.6453,
+    "prob_lado_modelo": 0.6089,
     "alta": false
    },
-   "corners_esperados": 10.94,
+   "corners_esperados": 11.69,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.7629,
-    "mercado_si": 0.6845,
-    "casa": "Betano",
+    "modelo_si": 0.8239,
+    "mercado_si": 0.7045,
+    "casa": "1xBet",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.7629,
+    "prob_lado_modelo": 0.8239,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": [
+    {
+     "mercados": [
+      "1x2",
+      "corners"
+     ],
+     "prob": 0.5038,
+     "prob_modelo": 0.5548,
+     "prob_mercado": 0.4528,
+     "producto": 0.5029,
+     "cuota_justa": 1.98,
+     "por_separado": [
+      0.6581,
+      0.7642
+     ],
+     "si_se_cumple_el_otro": [
+      0.6592,
+      0.7656
+     ],
+     "aviso": null
+    }
+   ]
+  },
+  {
+   "event_id": "1603111",
+   "competicion": "Saudi Pro League",
+   "competicion_clave": "ksa_pro_league",
+   "inicio_utc": "2026-12-17T16:00:00+00:00",
+   "local": "Al-Hilal Saudi FC",
+   "visitante": "Abha",
+   "local_id": 27994,
+   "visitante_id": 27986,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.8833,
+     "draw": 0.0997,
+     "away": 0.017
+    },
+    "mercado": {
+     "home": 0.9067,
+     "draw": 0.0552,
+     "away": 0.0381
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.62,
+    "away": 0.59,
+    "total": 3.21
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6214,
+    "mercado_si": 0.754,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6214,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4128,
+    "mercado_si": 0.4057,
+    "casa": "William Hill",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5872,
+    "alta": false
+   },
+   "corners_esperados": 10.25,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6943,
+    "mercado_si": 0.684,
+    "casa": "1xBet",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6943,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": [
+    {
+     "mercados": [
+      "1x2",
+      "corners"
+     ],
+     "prob": 0.6167,
+     "prob_modelo": 0.6133,
+     "prob_mercado": 0.6202,
+     "producto": 0.6168,
+     "cuota_justa": 1.62,
+     "por_separado": [
+      0.895,
+      0.6892
+     ],
+     "si_se_cumple_el_otro": [
+      0.8949,
+      0.6891
+     ],
+     "aviso": null
+    }
+   ]
+  },
+  {
+   "event_id": "1636380",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Ajax",
+   "visitante": "Getafe",
+   "local_id": 570,
+   "visitante_id": 210,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.7581,
+     "draw": 0.1734,
+     "away": 0.0685
+    },
+    "mercado": {
+     "home": 0.663,
+     "draw": 0.1972,
+     "away": 0.1398
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.02,
+    "away": 0.86,
+    "total": 2.88
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5498,
+    "mercado_si": 0.625,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5498,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5031,
+    "mercado_si": 0.544,
+    "casa": "1xBet",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5031,
+    "alta": false
+   },
+   "corners_esperados": 9.72,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6344,
+    "mercado_si": 0.625,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6344,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636384",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Atalanta",
+   "visitante": "Mjallby AIF",
+   "local_id": 337,
+   "visitante_id": 858,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6837,
+     "draw": 0.1999,
+     "away": 0.1164
+    },
+    "mercado": {
+     "home": 0.7943,
+     "draw": 0.1307,
+     "away": 0.075
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.1,
+    "away": 0.94,
+    "total": 3.03
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5843,
+    "mercado_si": 0.7077,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5843,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5362,
+    "mercado_si": 0.5362,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5362,
+    "alta": false
+   },
+   "corners_esperados": 9.72,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6346,
+    "mercado_si": 0.6117,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6346,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636387",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Borac Banja Luka",
+   "visitante": "Riga",
+   "local_id": 844,
+   "visitante_id": 833,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.5156,
+     "draw": 0.2323,
+     "away": 0.2521
+    },
+    "mercado": {
+     "home": 0.5062,
+     "draw": 0.2453,
+     "away": 0.2485
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.97,
+    "away": 1.37,
+    "total": 3.34
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6484,
+    "mercado_si": 0.5924,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6484,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6449,
+    "mercado_si": 0.6087,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6449,
+    "alta": false
+   },
+   "corners_esperados": 9.94,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6603,
+    "mercado_si": 0.6127,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6603,
     "alta": true
    },
    "marcas": {
     "alta_1x2": false,
     "favorito_60_modelo": false,
     "favorito_60_mercado": false
-   }
+   },
+   "combinaciones": []
   },
   {
-   "event_id": "1603114",
-   "competicion": "Saudi Pro League",
-   "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-16T14:45:00+00:00",
-   "local": "Al Shabab",
-   "visitante": "NEOM",
-   "local_id": 27988,
-   "visitante_id": 27992,
-   "confianza": "medium",
+   "event_id": "1636390",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "SC Braga",
+   "visitante": "Egnatia Rrogozhinë",
+   "local_id": 630,
+   "visitante_id": 855,
+   "confianza": "high",
    "x12": {
     "modelo": {
-     "home": 0.4778,
-     "draw": 0.2565,
-     "away": 0.2656
+     "home": 0.6008,
+     "draw": 0.2303,
+     "away": 0.1689
     },
     "mercado": {
-     "home": 0.4559,
-     "draw": 0.2525,
-     "away": 0.2917
+     "home": 0.7663,
+     "draw": 0.1543,
+     "away": 0.0794
     },
     "favorito_modelo": "home",
     "favorito_mercado": "home"
    },
    "goles_esperados": {
-    "home": 1.62,
-    "away": 1.18,
+    "home": 1.82,
+    "away": 0.98,
     "total": 2.79
    },
    "goles_2_5": {
     "linea": "2.5",
     "modelo_si": 0.5291,
-    "mercado_si": 0.5625,
+    "mercado_si": 0.6305,
     "casa": "Pinnacle",
     "lado_modelo": "si",
     "prob_lado_modelo": 0.5291,
@@ -114,221 +413,1072 @@
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.5581,
-    "mercado_si": 0.5897,
-    "casa": "Betfair",
+    "modelo_si": 0.5257,
+    "mercado_si": 0.48,
+    "casa": "William Hill",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.5581,
+    "prob_lado_modelo": 0.5257,
     "alta": false
    },
-   "corners_esperados": 9.51,
+   "corners_esperados": 9.43,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.61,
-    "mercado_si": 0.6171,
-    "casa": "Betano",
+    "modelo_si": 0.599,
+    "mercado_si": 0.5703,
+    "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.61,
+    "prob_lado_modelo": 0.599,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636398",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "FK Crvena Zvezda",
+   "visitante": "Trabzonspor",
+   "local_id": 869,
+   "visitante_id": 1119,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.3594,
+     "draw": 0.2496,
+     "away": 0.391
+    },
+    "mercado": {
+     "home": 0.4321,
+     "draw": 0.2585,
+     "away": 0.3094
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.68,
+    "away": 1.32,
+    "total": 3.0
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5779,
+    "mercado_si": 0.5878,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5779,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6008,
+    "mercado_si": 0.625,
+    "casa": "Bet365",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6008,
+    "alta": false
+   },
+   "corners_esperados": 10.1,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6779,
+    "mercado_si": 0.6127,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6779,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636400",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "CSKA Sofia",
+   "visitante": "FC Thun",
+   "local_id": 1084,
+   "visitante_id": 864,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.5093,
+     "draw": 0.2353,
+     "away": 0.2553
+    },
+    "mercado": {
+     "home": 0.5704,
+     "draw": 0.2287,
+     "away": 0.2009
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.93,
+    "away": 1.3,
+    "total": 3.23
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6257,
+    "mercado_si": 0.6119,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6257,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6245,
+    "mercado_si": 0.625,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6245,
+    "alta": false
+   },
+   "corners_esperados": 9.78,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6421,
+    "mercado_si": 0.6388,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6421,
     "alta": false
    },
    "marcas": {
     "alta_1x2": false,
     "favorito_60_modelo": false,
     "favorito_60_mercado": false
-   }
+   },
+   "combinaciones": []
   },
   {
-   "event_id": "1603109",
-   "competicion": "Saudi Pro League",
-   "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-16T16:00:00+00:00",
-   "local": "Al-Fayha",
-   "visitante": "Al-Nassr",
-   "local_id": 27993,
-   "visitante_id": 28002,
-   "confianza": "high",
+   "event_id": "1636413",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Gent",
+   "visitante": "Brann",
+   "local_id": 1416,
+   "visitante_id": 952,
+   "confianza": "low",
    "x12": {
     "modelo": {
-     "home": 0.0817,
-     "draw": 0.1794,
-     "away": 0.7389
+     "home": 0.4497,
+     "draw": 0.2671,
+     "away": 0.2831
     },
     "mercado": {
-     "home": 0.1187,
-     "draw": 0.1479,
-     "away": 0.7335
+     "home": 0.5753,
+     "draw": 0.2216,
+     "away": 0.2032
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.45,
+    "away": 1.19,
+    "total": 2.63
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.49,
+    "mercado_si": 0.6284,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.51,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5353,
+    "mercado_si": 0.6087,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5353,
+    "alta": false
+   },
+   "corners_esperados": 10.79,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7491,
+    "mercado_si": 0.6928,
+    "casa": "1xBet",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7491,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636427",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Inter Club d'Escaldes",
+   "visitante": "Aarhus",
+   "local_id": 831,
+   "visitante_id": 860,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.3404,
+     "draw": 0.251,
+     "away": 0.4086
+    },
+    "mercado": {
+     "home": 0.1731,
+     "draw": 0.2024,
+     "away": 0.6245
     },
     "favorito_modelo": "away",
     "favorito_mercado": "away"
    },
    "goles_esperados": {
-    "home": 0.9,
-    "away": 1.96,
-    "total": 2.86
+    "home": 1.56,
+    "away": 1.6,
+    "total": 3.16
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.5457,
-    "mercado_si": 0.6619,
+    "modelo_si": 0.6121,
+    "mercado_si": 0.605,
     "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.5457,
+    "prob_lado_modelo": 0.6121,
     "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.5137,
-    "mercado_si": 0.504,
-    "casa": "Betfair",
+    "modelo_si": 0.6342,
+    "mercado_si": 0.5759,
+    "casa": "William Hill",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.5137,
+    "prob_lado_modelo": 0.6342,
     "alta": false
    },
-   "corners_esperados": 10.49,
+   "corners_esperados": 9.39,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.7191,
-    "mercado_si": 0.6463,
-    "casa": "Betano",
+    "modelo_si": 0.594,
+    "mercado_si": 0.5938,
+    "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.7191,
+    "prob_lado_modelo": 0.594,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636432",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "FK Jablonec",
+   "visitante": "FC Iberia 1999",
+   "local_id": 1401,
+   "visitante_id": 853,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6878,
+     "draw": 0.2067,
+     "away": 0.1055
+    },
+    "mercado": {
+     "home": 0.658,
+     "draw": 0.2056,
+     "away": 0.1363
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.99,
+    "away": 0.72,
+    "total": 2.71
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.509,
+    "mercado_si": 0.5718,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.509,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.447,
+    "mercado_si": 0.52,
+    "casa": "William Hill",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.553,
+    "alta": false
+   },
+   "corners_esperados": 8.75,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5115,
+    "mercado_si": 0.5602,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5115,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636436",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Kauno Žalgiris",
+   "visitante": "SC Freiburg",
+   "local_id": 834,
+   "visitante_id": 459,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.1361,
+     "draw": 0.2103,
+     "away": 0.6536
+    },
+    "mercado": {
+     "home": 0.0793,
+     "draw": 0.1438,
+     "away": 0.7769
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.08,
+    "away": 1.82,
+    "total": 2.9
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5545,
+    "mercado_si": 0.616,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5545,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5579,
+    "mercado_si": 0.48,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5579,
+    "alta": false
+   },
+   "corners_esperados": 8.19,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.434,
+    "mercado_si": 0.5474,
+    "casa": "Pinnacle",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.566,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636446",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "FC Lugano",
+   "visitante": "St. Truiden",
+   "local_id": 1031,
+   "visitante_id": 1123,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.4559,
+     "draw": 0.234,
+     "away": 0.3101
+    },
+    "mercado": {
+     "home": 0.4482,
+     "draw": 0.2492,
+     "away": 0.3026
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.86,
+    "away": 1.52,
+    "total": 3.38
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6568,
+    "mercado_si": 0.6299,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6568,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6631,
+    "mercado_si": 0.6453,
+    "casa": "Bet365",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6631,
+    "alta": true
+   },
+   "corners_esperados": 9.34,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5883,
+    "mercado_si": 0.6171,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5883,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   },
+   "combinaciones": [
+    {
+     "mercados": [
+      "goles",
+      "btts"
+     ],
+     "prob": 0.5498,
+     "prob_modelo": 0.563,
+     "prob_mercado": 0.5367,
+     "producto": 0.4209,
+     "cuota_justa": 1.82,
+     "por_separado": [
+      0.6434,
+      0.6542
+     ],
+     "si_se_cumple_el_otro": [
+      0.8405,
+      0.8546
+     ],
+     "aviso": null
+    }
+   ]
+  },
+  {
+   "event_id": "1636450",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "FC Midtjylland",
+   "visitante": "HNK Hajduk Split",
+   "local_id": 1030,
+   "visitante_id": 1080,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.6067,
+     "draw": 0.2171,
+     "away": 0.1761
+    },
+    "mercado": {
+     "home": 0.6093,
+     "draw": 0.2214,
+     "away": 0.1693
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.97,
+    "away": 1.18,
+    "total": 3.15
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6092,
+    "mercado_si": 0.5455,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6092,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5988,
+    "mercado_si": 0.5467,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5988,
+    "alta": false
+   },
+   "corners_esperados": 9.49,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.607,
+    "mercado_si": 0.5614,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.607,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636455",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Monaco",
+   "visitante": "Lincoln Red Imps FC",
+   "local_id": 284,
+   "visitante_id": 830,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.8229,
+     "draw": 0.1333,
+     "away": 0.0437
+    },
+    "mercado": {
+     "home": 0.953,
+     "draw": 0.0357,
+     "away": 0.0113
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.62,
+    "away": 0.73,
+    "total": 3.35
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6514,
+    "mercado_si": 0.8004,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6514,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4828,
+    "mercado_si": 0.3913,
+    "casa": "William Hill",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5172,
+    "alta": false
+   },
+   "corners_esperados": 10.52,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7223,
+    "mercado_si": 0.6284,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7223,
     "alta": true
    },
    "marcas": {
     "alta_1x2": true,
     "favorito_60_modelo": true,
     "favorito_60_mercado": true
-   }
+   },
+   "combinaciones": [
+    {
+     "mercados": [
+      "1x2",
+      "goles"
+     ],
+     "prob": 0.6853,
+     "prob_modelo": 0.5918,
+     "prob_mercado": 0.7789,
+     "producto": 0.6446,
+     "cuota_justa": 1.46,
+     "por_separado": [
+      0.888,
+      0.7259
+     ],
+     "si_se_cumple_el_otro": [
+      0.9441,
+      0.7718
+     ],
+     "aviso": null
+    },
+    {
+     "mercados": [
+      "1x2",
+      "corners"
+     ],
+     "prob": 0.5967,
+     "prob_modelo": 0.5944,
+     "prob_mercado": 0.5989,
+     "producto": 0.5997,
+     "cuota_justa": 1.68,
+     "por_separado": [
+      0.888,
+      0.6754
+     ],
+     "si_se_cumple_el_otro": [
+      0.8835,
+      0.6719
+     ],
+     "aviso": null
+    },
+    {
+     "mercados": [
+      "goles",
+      "corners"
+     ],
+     "prob": 0.4867,
+     "prob_modelo": 0.4705,
+     "prob_mercado": 0.503,
+     "producto": 0.4902,
+     "cuota_justa": 2.05,
+     "por_separado": [
+      0.7259,
+      0.6754
+     ],
+     "si_se_cumple_el_otro": [
+      0.7207,
+      0.6705
+     ],
+     "aviso": null
+    },
+    {
+     "mercados": [
+      "1x2",
+      "goles",
+      "corners"
+     ],
+     "prob": 0.4585,
+     "prob_modelo": 0.4275,
+     "prob_mercado": 0.4894,
+     "producto": 0.4353,
+     "cuota_justa": 2.18,
+     "por_separado": [
+      0.888,
+      0.7259,
+      0.6754
+     ],
+     "si_se_cumple_el_otro": null,
+     "aviso": null
+    }
+   ]
   },
   {
-   "event_id": "1593331",
-   "competicion": "Super League Grecia",
-   "competicion_clave": "gre_super_league",
-   "inicio_utc": "2026-12-16T17:00:00+00:00",
-   "local": "Atromitos",
-   "visitante": "AEK Athens FC",
-   "local_id": 64989,
-   "visitante_id": 879,
+   "event_id": "1636458",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "FC Nordsjaelland",
+   "visitante": "KuPS",
+   "local_id": 1388,
+   "visitante_id": 839,
    "confianza": "high",
    "x12": {
     "modelo": {
-     "home": 0.1311,
-     "draw": 0.2143,
-     "away": 0.6545
+     "home": 0.7707,
+     "draw": 0.165,
+     "away": 0.0642
     },
     "mercado": {
-     "home": 0.145,
-     "draw": 0.2077,
-     "away": 0.6473
-    },
-    "favorito_modelo": "away",
-    "favorito_mercado": "away"
-   },
-   "goles_esperados": {
-    "home": 1.0,
-    "away": 1.78,
-    "total": 2.78
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.5256,
-    "mercado_si": 0.5607,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5256,
-    "alta": false
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.5289,
-    "mercado_si": 0.5,
-    "casa": "Bet365",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5289,
-    "alta": false
-   },
-   "corners_esperados": 8.53,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.481,
-    "mercado_si": 0.5358,
-    "casa": "Betano",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.519,
-    "alta": false
-   },
-   "marcas": {
-    "alta_1x2": true,
-    "favorito_60_modelo": true,
-    "favorito_60_mercado": true
-   }
-  },
-  {
-   "event_id": "1655702",
-   "competicion": "Liga BetPlay (Primera A)",
-   "competicion_clave": "col_primera_a",
-   "inicio_utc": "2026-12-17T00:30:00+00:00",
-   "local": "Bucaramanga",
-   "visitante": "Santa Fe",
-   "local_id": 97,
-   "visitante_id": 105,
-   "confianza": "low",
-   "x12": {
-    "modelo": {
-     "home": 0.4469,
-     "draw": 0.288,
-     "away": 0.2651
-    },
-    "mercado": {
-     "home": 0.4284,
-     "draw": 0.3162,
-     "away": 0.2554
+     "home": 0.852,
+     "draw": 0.0953,
+     "away": 0.0527
     },
     "favorito_modelo": "home",
     "favorito_mercado": "home"
    },
    "goles_esperados": {
-    "home": 1.29,
-    "away": 0.98,
-    "total": 2.28
+    "home": 2.2,
+    "away": 0.66,
+    "total": 2.86
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.3978,
-    "mercado_si": 0.4579,
+    "modelo_si": 0.5439,
+    "mercado_si": 0.7149,
     "casa": "Pinnacle",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.6022,
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5439,
     "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.4587,
-    "mercado_si": 0.5395,
-    "casa": "Betfair",
+    "modelo_si": 0.4311,
+    "mercado_si": 0.48,
+    "casa": "William Hill",
     "lado_modelo": "no",
-    "prob_lado_modelo": 0.5413,
+    "prob_lado_modelo": 0.5689,
     "alta": false
    },
-   "corners_esperados": 8.4,
+   "corners_esperados": 9.87,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.463,
-    "mercado_si": 0.5658,
-    "casa": "Betano",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.537,
+    "modelo_si": 0.6527,
+    "mercado_si": 0.6731,
+    "casa": "1xBet",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6527,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": [
+    {
+     "mercados": [
+      "1x2",
+      "corners"
+     ],
+     "prob": 0.5383,
+     "prob_modelo": 0.5031,
+     "prob_mercado": 0.5735,
+     "producto": 0.5378,
+     "cuota_justa": 1.86,
+     "por_separado": [
+      0.8114,
+      0.6629
+     ],
+     "si_se_cumple_el_otro": [
+      0.812,
+      0.6634
+     ],
+     "aviso": null
+    }
+   ]
+  },
+  {
+   "event_id": "1636461",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Pafos",
+   "visitante": "Heart Of Midlothian",
+   "local_id": 944,
+   "visitante_id": 867,
+   "confianza": "medium",
+   "x12": {
+    "modelo": {
+     "home": 0.3026,
+     "draw": 0.2456,
+     "away": 0.4518
+    },
+    "mercado": {
+     "home": 0.4155,
+     "draw": 0.243,
+     "away": 0.3415
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.55,
+    "away": 1.58,
+    "total": 3.12
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6041,
+    "mercado_si": 0.6015,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6041,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.6281,
+    "mercado_si": 0.625,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6281,
+    "alta": false
+   },
+   "corners_esperados": 10.7,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.7405,
+    "mercado_si": 0.6136,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.7405,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636463",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Panathinaikos",
+   "visitante": "Brighton",
+   "local_id": 950,
+   "visitante_id": 163,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.4087,
+     "draw": 0.2634,
+     "away": 0.3278
+    },
+    "mercado": {
+     "home": 0.2328,
+     "draw": 0.2571,
+     "away": 0.5101
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "away"
+   },
+   "goles_esperados": {
+    "home": 1.38,
+    "away": 1.34,
+    "total": 2.72
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5109,
+    "mercado_si": 0.5339,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5109,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5561,
+    "mercado_si": 0.5505,
+    "casa": "1xBet",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5561,
+    "alta": false
+   },
+   "corners_esperados": 9.4,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5961,
+    "mercado_si": 0.584,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5961,
     "alta": false
    },
    "marcas": {
     "alta_1x2": false,
     "favorito_60_modelo": false,
     "favorito_60_mercado": false
-   }
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1636479",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Twente",
+   "visitante": "Kairat Almaty",
+   "local_id": 574,
+   "visitante_id": 850,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.8161,
+     "draw": 0.1379,
+     "away": 0.046
+    },
+    "mercado": {
+     "home": 0.8263,
+     "draw": 0.1129,
+     "away": 0.0608
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.53,
+    "away": 0.69,
+    "total": 3.22
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6239,
+    "mercado_si": 0.7179,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6239,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.4611,
+    "mercado_si": 0.5362,
+    "casa": "William Hill",
+    "lado_modelo": "no",
+    "prob_lado_modelo": 0.5389,
+    "alta": false
+   },
+   "corners_esperados": 10.06,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6738,
+    "mercado_si": 0.6091,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6738,
+    "alta": true
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": [
+    {
+     "mercados": [
+      "1x2",
+      "corners"
+     ],
+     "prob": 0.5266,
+     "prob_modelo": 0.5499,
+     "prob_mercado": 0.5033,
+     "producto": 0.5268,
+     "cuota_justa": 1.9,
+     "por_separado": [
+      0.8212,
+      0.6414
+     ],
+     "si_se_cumple_el_otro": [
+      0.8209,
+      0.6412
+     ],
+     "aviso": null
+    }
+   ]
+  },
+  {
+   "event_id": "1636481",
+   "competicion": "UEFA Conference League",
+   "competicion_clave": "uefa_conference_league",
+   "inicio_utc": "2026-12-17T20:00:00+00:00",
+   "local": "Universitatea Craiova",
+   "visitante": "FC Copenhagen",
+   "local_id": 857,
+   "visitante_id": 941,
+   "confianza": "low",
+   "x12": {
+    "modelo": {
+     "home": 0.3465,
+     "draw": 0.2606,
+     "away": 0.3929
+    },
+    "mercado": {
+     "home": 0.3965,
+     "draw": 0.2782,
+     "away": 0.3253
+    },
+    "favorito_modelo": "away",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 1.32,
+    "away": 1.45,
+    "total": 2.78
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.5247,
+    "mercado_si": 0.4909,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5247,
+    "alta": false
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.566,
+    "mercado_si": 0.5467,
+    "casa": "William Hill",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.566,
+    "alta": false
+   },
+   "corners_esperados": 8.67,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.5007,
+    "mercado_si": 0.5224,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5007,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": false,
+    "favorito_60_modelo": false,
+    "favorito_60_mercado": false
+   },
+   "combinaciones": []
   }
  ],
  "tenis": [],
  "omitidos": [],
  "avisos": [],
- "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-16\nHora: 12:04 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 5\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada del 2026-12-16 reúne cinco partidos: tres de la Saudi Pro League, uno de la Super League de Grecia y uno de la Liga BetPlay. Al-Fayha vs Al-Nassr y Atromitos vs AEK Athens FC tienen la confianza más alta, con probabilidades visitantes de 73.9% y 65.5%. Al-Fateh vs Al Kholood y Bucaramanga vs Santa Fe tienen confianza baja, con diferencias entre modelos que conviene tener presentes.\n\n---\n\n# FÚTBOL\n\n## Saudi Pro League\n\n### Al-Fateh vs Al Kholood\n\nHora: 09:30\n\n**1X2**\n- Local: 35.6%\n- Empate: 24.9%\n- Visitante: 39.5%\n\n**Goles**\n- Esperados: 3.23\n- Más de 0.5: 95.7%\n- Más de 1.5: 83.7%\n- Más de 2.5: 62.7%\n- Más de 3.5: 40.5%\n- Más de 4.5: 22.5%\n- Ambos marcan: Sí 64.5% · No 35.5%\n\n**Córners**\n- Esperados: 10.94\n- Más de 7.5: 85.3%\n- Más de 8.5: 76.3%\n- Más de 9.5: 65.3%\n- Más de 10.5: 53.3%\n- Más de 11.5: 41.4%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 35.6% local, 24.9% empate y 39.5% visitante, con confianza baja y una diferencia máxima entre modelos de 3.9 pp.\n- Los modelos individuales no coinciden con el conjunto: dan al local entre 36.6% y 40.5% y al visitante entre 35.9% y 36.6%.\n- Los goles esperados (Poisson) son 1.67 – 1.57, y la probabilidad de más de 2.5 goles es 62.7%.\n\n### Al Shabab vs NEOM\n\nHora: 09:45\n\n**1X2**\n- Local: 47.8%\n- Empate: 25.7%\n- Visitante: 26.6%\n\n**Goles**\n- Esperados: 2.79\n- Más de 0.5: 93.5%\n- Más de 1.5: 77.2%\n- Más de 2.5: 52.9%\n- Más de 3.5: 30.7%\n- Más de 4.5: 15.1%\n- Ambos marcan: Sí 55.8% · No 44.2%\n\n**Córners**\n- Esperados: 9.51\n- Más de 7.5: 73.3%\n- Más de 8.5: 61.0%\n- Más de 9.5: 48.0%\n- Más de 10.5: 35.6%\n- Más de 11.5: 25.0%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 47.8% local, 25.7% empate y 26.6% visitante, con confianza media.\n- Los cuatro modelos están próximos entre sí, con una diferencia máxima de 2.4 pp, y el Elo apenas separa a los equipos (+10).\n- Los goles esperados son 1.62 – 1.18 y el histórico de NEOM es más corto (49 partidos frente a 82), lo que aporta menos información sobre este equipo.\n\n### Al-Fayha vs Al-Nassr\n\nHora: 11:00\n\n**1X2**\n- Local: 8.2%\n- Empate: 17.9%\n- Visitante: 73.9%\n\n**Goles**\n- Esperados: 2.86\n- Más de 0.5: 94.0%\n- Más de 1.5: 78.3%\n- Más de 2.5: 54.6%\n- Más de 3.5: 32.2%\n- Más de 4.5: 16.2%\n- Ambos marcan: Sí 51.4% · No 48.6%\n\n**Córners**\n- Esperados: 10.49\n- Más de 7.5: 82.0%\n- Más de 8.5: 71.9%\n- Más de 9.5: 60.1%\n- Más de 10.5: 47.7%\n- Más de 11.5: 36.0%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 8.2% local, 17.9% empate y 73.9% visitante, con una diferencia de Elo de -271 para Al-Fayha.\n- Los modelos individuales dan al visitante entre 61.9% y 66.7%, por debajo del 73.9% conjunto, y al local entre 11.9% y 16.6%.\n- Los goles esperados (Poisson) son 0.90 – 1.96, y la probabilidad de más de 2.5 goles es 54.6%.\n\n## Super League Grecia\n\n### Atromitos vs AEK Athens FC\n\nHora: 12:00\n\n**1X2**\n- Local: 13.1%\n- Empate: 21.4%\n- Visitante: 65.5%\n\n**Goles**\n- Esperados: 2.78\n- Más de 0.5: 93.4%\n- Más de 1.5: 76.9%\n- Más de 2.5: 52.6%\n- Más de 3.5: 30.3%\n- Más de 4.5: 14.9%\n- Ambos marcan: Sí 52.9% · No 47.1%\n\n**Córners**\n- Esperados: 8.53\n- Más de 7.5: 61.8%\n- Más de 8.5: 48.1%\n- Más de 9.5: 35.1%\n- Más de 10.5: 24.0%\n- Más de 11.5: 15.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 13.1% local, 21.4% empate y 65.5% visitante, con confianza alta y una diferencia de Elo de -206 para Atromitos.\n- Los modelos individuales dan al visitante entre 55.3% y 57.2%, por debajo del 65.5% conjunto, aunque coinciden entre sí con una diferencia máxima de 2.4 pp.\n- Los goles esperados son 1.00 – 1.78 y la probabilidad de más de 2.5 goles es 52.6%.\n\n## Liga BetPlay (Primera A)\n\n### Bucaramanga vs Santa Fe\n\nHora: 19:30\n\n**1X2**\n- Local: 44.7%\n- Empate: 28.8%\n- Visitante: 26.5%\n\n**Goles**\n- Esperados: 2.28\n- Más de 0.5: 89.3%\n- Más de 1.5: 66.8%\n- Más de 2.5: 39.8%\n- Más de 3.5: 19.6%\n- Más de 4.5: 8.1%\n- Ambos marcan: Sí 45.9% · No 54.1%\n\n**Córners**\n- Esperados: 8.40\n- Más de 7.5: 60.1%\n- Más de 8.5: 46.3%\n- Más de 9.5: 33.4%\n- Más de 10.5: 22.6%\n- Más de 11.5: 14.3%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades conjuntas son 44.7% local, 28.8% empate y 26.5% visitante, con confianza baja y una diferencia máxima entre modelos de 6.1 pp.\n- El Elo (49.2%) y el modelo logístico (48.3%) dan más peso al local que Dixon-Coles (43.1%) y Poisson (43.6%).\n- Los goles esperados son 1.29 – 0.98, y la probabilidad de más de 2.5 goles es 39.8%.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 946 de 1796 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 303 de 435 (70%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 406 de 758 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 237 de 603 (39%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1039 de 1796 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 868 de 1590 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1796 partidos; lado más probable acertado 1413 de 1796 (79%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 55% de 1796 partidos; lado más probable acertado 1039 de 1796 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 34% de 1796 partidos; lado más probable acertado 1185 de 1796 (66%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1590 partidos; lado más probable acertado 868 de 1590 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1754 partidos; lado más probable acertado 1129 de 1754 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1754 partidos; lado más probable acertado 977 de 1754 (56%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1754 partidos; lado más probable acertado 1004 de 1754 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5394, Brier 0.196, LogLoss 0.577, ECE 0.009\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8792\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 1\n- Partidos de fútbol del día (todas las ligas): 142\n- Partidos de fútbol en competiciones autorizadas: 5\n- Mercado de referencia (evaluación): partidos consultados: 7\n- Mercado de referencia (evaluación): partidos con datos: 7\n- Partidos de tenis guardados: 3\n- Llamadas a APIs: api_football 55, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
+ "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-17\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 20\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada del 17 de diciembre de 2026 reúne 2 partidos de la Saudi Pro League y 18 de la UEFA Conference League. Hay probabilidades muy marcadas en Al-Hilal Saudi FC vs Abha (88.3% local) y Monaco vs Lincoln Red Imps FC (82.3% local), y repartos más parejos en varios cruces europeos. En FK Crvena Zvezda vs Trabzonspor y en Ajax vs Getafe los modelos discrepan de forma notable.\n\n---\n\n# FÚTBOL\n\n## Saudi Pro League\n\n### Al Riyadh vs Al-Ittihad FC\n\nHora: 09:45\n\n**1X2**\n- Local: 13.0%\n- Empate: 19.7%\n- Visitante: 67.3%\n\n**Goles**\n- Esperados: 3.19\n- Más de 0.5: 95.6%\n- Más de 1.5: 83.1%\n- Más de 2.5: 61.9%\n- Más de 3.5: 39.6%\n- Más de 4.5: 21.8%\n- Ambos marcan: Sí 60.9% · No 39.1%\n\n**Córners**\n- Esperados: 11.69\n- Más de 7.5: 89.6%\n- Más de 8.5: 82.4%\n- Más de 9.5: 73.0%\n- Más de 10.5: 62.0%\n- Más de 11.5: 50.3%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 13.0% local, 19.7% empate y 67.3% visitante, con una diferencia Elo de -230 sin contar localía.\n- Los goles esperados (Poisson) son 1.21 – 1.98, con 3.19 goles esperados en total.\n- La diferencia máxima entre modelos es de 8.3 pp, con confianza alta.\n\n### Al-Hilal Saudi FC vs Abha\n\nHora: 11:00\n\n**1X2**\n- Local: 88.3%\n- Empate: 10.0%\n- Visitante: 1.7%\n\n**Goles**\n- Esperados: 3.21\n- Más de 0.5: 95.7%\n- Más de 1.5: 83.2%\n- Más de 2.5: 62.1%\n- Más de 3.5: 39.9%\n- Más de 4.5: 22.0%\n- Ambos marcan: Sí 41.3% · No 58.7%\n\n**Córners**\n- Esperados: 10.25\n- Más de 7.5: 80.1%\n- Más de 8.5: 69.4%\n- Más de 9.5: 57.3%\n- Más de 10.5: 44.8%\n- Más de 11.5: 33.2%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 88.3% local, 10.0% empate y 1.7% visitante, con una diferencia Elo de +344 sin contar localía.\n- Los goles esperados (Poisson) son 2.62 – 0.59, y el histórico usado es de 82 y 15 partidos.\n- La diferencia máxima entre modelos es de 6.6 pp, con confianza alta.\n\n## UEFA Conference League\n\n### Ajax vs Getafe\n\nHora: 15:00\n\n**1X2**\n- Local: 75.8%\n- Empate: 17.3%\n- Visitante: 6.8%\n\n**Goles**\n- Esperados: 2.88\n- Más de 0.5: 94.1%\n- Más de 1.5: 78.6%\n- Más de 2.5: 55.0%\n- Más de 3.5: 32.6%\n- Más de 4.5: 16.5%\n- Ambos marcan: Sí 50.3% · No 49.7%\n\n**Córners**\n- Esperados: 9.72\n- Más de 7.5: 75.3%\n- Más de 8.5: 63.4%\n- Más de 9.5: 50.6%\n- Más de 10.5: 38.2%\n- Más de 11.5: 27.2%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 75.8% local, 17.3% empate y 6.8% visitante, con una diferencia Elo de +257 sin contar localía.\n- Los modelos discrepan: la diferencia máxima es de 16.7 pp, y Dixon-Coles da 64.2% local frente al 80.8% de la logística.\n- La confianza se rebajó a media por ese desacuerdo entre modelos.\n- Notas de datos: modelos discrepan (17% de diferencia); confianza rebajada: los modelos discrepan\n\n### Atalanta vs Mjallby AIF\n\nHora: 15:00\n\n**1X2**\n- Local: 68.4%\n- Empate: 20.0%\n- Visitante: 11.6%\n\n**Goles**\n- Esperados: 3.03\n- Más de 0.5: 94.9%\n- Más de 1.5: 80.9%\n- Más de 2.5: 58.4%\n- Más de 3.5: 36.0%\n- Más de 4.5: 19.0%\n- Ambos marcan: Sí 53.6% · No 46.4%\n\n**Córners**\n- Esperados: 9.72\n- Más de 7.5: 75.3%\n- Más de 8.5: 63.5%\n- Más de 9.5: 50.6%\n- Más de 10.5: 38.2%\n- Más de 11.5: 27.2%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 68.4% local, 20.0% empate y 11.6% visitante, con una diferencia Elo de +120 sin contar localía.\n- Los modelos coinciden bastante: la diferencia máxima es de 3.2 pp.\n- El histórico de Mjallby AIF es limitado (11 partidos).\n- Notas de datos: histórico limitado (11 partidos)\n\n### Borac Banja Luka vs Riga\n\nHora: 15:00\n\n**1X2**\n- Local: 51.6%\n- Empate: 23.2%\n- Visitante: 25.2%\n\n**Goles**\n- Esperados: 3.34\n- Más de 0.5: 96.1%\n- Más de 1.5: 84.9%\n- Más de 2.5: 64.8%\n- Más de 3.5: 42.8%\n- Más de 4.5: 24.5%\n- Ambos marcan: Sí 64.5% · No 35.5%\n\n**Córners**\n- Esperados: 9.94\n- Más de 7.5: 77.4%\n- Más de 8.5: 66.0%\n- Más de 9.5: 53.4%\n- Más de 10.5: 40.9%\n- Más de 11.5: 29.6%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 51.6% local, 23.2% empate y 25.2% visitante, con una diferencia Elo de +14 sin contar localía.\n- Los goles esperados (Poisson) son 1.97 – 1.37, con 3.34 goles esperados en total.\n- La diferencia máxima entre modelos es de 3.9 pp, con confianza media.\n\n### SC Braga vs Egnatia Rrogozhinë\n\nHora: 15:00\n\n**1X2**\n- Local: 60.1%\n- Empate: 23.0%\n- Visitante: 16.9%\n\n**Goles**\n- Esperados: 2.79\n- Más de 0.5: 93.5%\n- Más de 1.5: 77.2%\n- Más de 2.5: 52.9%\n- Más de 3.5: 30.7%\n- Más de 4.5: 15.1%\n- Ambos marcan: Sí 52.6% · No 47.4%\n\n**Córners**\n- Esperados: 9.43\n- Más de 7.5: 72.4%\n- Más de 8.5: 59.9%\n- Más de 9.5: 46.8%\n- Más de 10.5: 34.6%\n- Más de 11.5: 24.0%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 60.1% local, 23.0% empate y 16.9% visitante, con una diferencia Elo de +80 sin contar localía.\n- Los goles esperados (Poisson) son 1.82 – 0.98.\n- Los modelos están muy alineados, con una diferencia máxima de 2.5 pp.\n\n### FK Crvena Zvezda vs Trabzonspor\n\nHora: 15:00\n\n**1X2**\n- Local: 35.9%\n- Empate: 25.0%\n- Visitante: 39.1%\n\n**Goles**\n- Esperados: 3.00\n- Más de 0.5: 94.7%\n- Más de 1.5: 80.5%\n- Más de 2.5: 57.8%\n- Más de 3.5: 35.4%\n- Más de 4.5: 18.6%\n- Ambos marcan: Sí 60.1% · No 39.9%\n\n**Córners**\n- Esperados: 10.10\n- Más de 7.5: 78.8%\n- Más de 8.5: 67.8%\n- Más de 9.5: 55.4%\n- Más de 10.5: 42.9%\n- Más de 11.5: 31.4%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 35.9% local, 25.0% empate y 39.1% visitante, con una diferencia Elo de -127 sin contar localía.\n- Los modelos discrepan: la diferencia máxima es de 17.6 pp, y Dixon-Coles da 45.6% local mientras que Elo da 28.4%.\n- La confianza es baja por ese desacuerdo.\n- Notas de datos: modelos discrepan (18% de diferencia)\n\n### CSKA Sofia vs FC Thun\n\nHora: 15:00\n\n**1X2**\n- Local: 50.9%\n- Empate: 23.5%\n- Visitante: 25.5%\n\n**Goles**\n- Esperados: 3.23\n- Más de 0.5: 95.7%\n- Más de 1.5: 83.6%\n- Más de 2.5: 62.6%\n- Más de 3.5: 40.3%\n- Más de 4.5: 22.4%\n- Ambos marcan: Sí 62.4% · No 37.6%\n\n**Córners**\n- Esperados: 9.78\n- Más de 7.5: 75.9%\n- Más de 8.5: 64.2%\n- Más de 9.5: 51.4%\n- Más de 10.5: 39.0%\n- Más de 11.5: 27.9%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 50.9% local, 23.5% empate y 25.5% visitante, con una diferencia Elo de +3 sin contar localía.\n- El histórico es limitado (13 y 11 partidos).\n- La diferencia máxima entre modelos es de 5.3 pp, con confianza media.\n- Notas de datos: histórico limitado (11 partidos)\n\n### Gent vs Brann\n\nHora: 15:00\n\n**1X2**\n- Local: 45.0%\n- Empate: 26.7%\n- Visitante: 28.3%\n\n**Goles**\n- Esperados: 2.63\n- Más de 0.5: 92.4%\n- Más de 1.5: 74.3%\n- Más de 2.5: 49.0%\n- Más de 3.5: 27.1%\n- Más de 4.5: 12.7%\n- Ambos marcan: Sí 53.5% · No 46.5%\n\n**Córners**\n- Esperados: 10.79\n- Más de 7.5: 84.3%\n- Más de 8.5: 74.9%\n- Más de 9.5: 63.7%\n- Más de 10.5: 51.5%\n- Más de 11.5: 39.6%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 45.0% local, 26.7% empate y 28.3% visitante, con una diferencia Elo de +30 sin contar localía.\n- Los goles esperados (Poisson) son 1.45 – 1.19, con 2.63 goles esperados en total.\n- La diferencia máxima entre modelos es de 8.1 pp, y la confianza es baja.\n\n### Inter Club d'Escaldes vs Aarhus\n\nHora: 15:00\n\n**1X2**\n- Local: 34.0%\n- Empate: 25.1%\n- Visitante: 40.9%\n\n**Goles**\n- Esperados: 3.16\n- Más de 0.5: 95.4%\n- Más de 1.5: 82.7%\n- Más de 2.5: 61.2%\n- Más de 3.5: 38.9%\n- Más de 4.5: 21.3%\n- Ambos marcan: Sí 63.4% · No 36.6%\n\n**Córners**\n- Esperados: 9.39\n- Más de 7.5: 71.9%\n- Más de 8.5: 59.4%\n- Más de 9.5: 46.3%\n- Más de 10.5: 34.1%\n- Más de 11.5: 23.6%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 34.0% local, 25.1% empate y 40.9% visitante, con una diferencia Elo de -58 sin contar localía.\n- El histórico de Aarhus es limitado (11 partidos).\n- Los goles esperados (Poisson) son 1.56 – 1.60, y la confianza es baja.\n- Notas de datos: histórico limitado (11 partidos)\n\n### FK Jablonec vs FC Iberia 1999\n\nHora: 15:00\n\n**1X2**\n- Local: 68.8%\n- Empate: 20.7%\n- Visitante: 10.5%\n\n**Goles**\n- Esperados: 2.71\n- Más de 0.5: 93.0%\n- Más de 1.5: 75.6%\n- Más de 2.5: 50.9%\n- Más de 3.5: 28.8%\n- Más de 4.5: 13.9%\n- Ambos marcan: Sí 44.7% · No 55.3%\n\n**Córners**\n- Esperados: 8.75\n- Más de 7.5: 64.6%\n- Más de 8.5: 51.1%\n- Más de 9.5: 38.0%\n- Más de 10.5: 26.5%\n- Más de 11.5: 17.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 68.8% local, 20.7% empate y 10.5% visitante, con una diferencia Elo de +93 sin contar localía.\n- El histórico de FK Jablonec es limitado (11 partidos).\n- La diferencia máxima entre modelos es de 8.8 pp, y Dixon-Coles da 66.9% local frente al 58.3% de la logística.\n- Notas de datos: histórico limitado (11 partidos)\n\n### Kauno Žalgiris vs SC Freiburg\n\nHora: 15:00\n\n**1X2**\n- Local: 13.6%\n- Empate: 21.0%\n- Visitante: 65.4%\n\n**Goles**\n- Esperados: 2.90\n- Más de 0.5: 94.2%\n- Más de 1.5: 78.9%\n- Más de 2.5: 55.5%\n- Más de 3.5: 33.1%\n- Más de 4.5: 16.9%\n- Ambos marcan: Sí 55.8% · No 44.2%\n\n**Córners**\n- Esperados: 8.19\n- Más de 7.5: 57.3%\n- Más de 8.5: 43.4%\n- Más de 9.5: 30.7%\n- Más de 10.5: 20.3%\n- Más de 11.5: 12.6%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 13.6% local, 21.0% empate y 65.4% visitante, con una diferencia Elo de -200 sin contar localía.\n- Los goles esperados (Poisson) son 1.08 – 1.82.\n- La diferencia máxima entre modelos es de 7.2 pp, con confianza alta.\n\n### FC Lugano vs St. Truiden\n\nHora: 15:00\n\n**1X2**\n- Local: 45.6%\n- Empate: 23.4%\n- Visitante: 31.0%\n\n**Goles**\n- Esperados: 3.38\n- Más de 0.5: 96.3%\n- Más de 1.5: 85.4%\n- Más de 2.5: 65.7%\n- Más de 3.5: 43.8%\n- Más de 4.5: 25.3%\n- Ambos marcan: Sí 66.3% · No 33.7%\n\n**Córners**\n- Esperados: 9.34\n- Más de 7.5: 71.4%\n- Más de 8.5: 58.8%\n- Más de 9.5: 45.7%\n- Más de 10.5: 33.5%\n- Más de 11.5: 23.1%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 45.6% local, 23.4% empate y 31.0% visitante, con una diferencia Elo de -7 sin contar localía.\n- Los goles esperados (Poisson) son 1.86 – 1.52, con 3.38 goles esperados en total.\n- La diferencia máxima entre modelos es de 4.7 pp, con confianza media.\n\n### FC Midtjylland vs HNK Hajduk Split\n\nHora: 15:00\n\n**1X2**\n- Local: 60.7%\n- Empate: 21.7%\n- Visitante: 17.6%\n\n**Goles**\n- Esperados: 3.15\n- Más de 0.5: 95.4%\n- Más de 1.5: 82.5%\n- Más de 2.5: 60.9%\n- Más de 3.5: 38.6%\n- Más de 4.5: 21.0%\n- Ambos marcan: Sí 59.9% · No 40.1%\n\n**Córners**\n- Esperados: 9.49\n- Más de 7.5: 73.0%\n- Más de 8.5: 60.7%\n- Más de 9.5: 47.7%\n- Más de 10.5: 35.4%\n- Más de 11.5: 24.7%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 60.7% local, 21.7% empate y 17.6% visitante, con una diferencia Elo de +90 sin contar localía.\n- Los goles esperados (Poisson) son 1.97 – 1.18.\n- La diferencia máxima entre modelos es de 5.8 pp, con confianza alta.\n\n### Monaco vs Lincoln Red Imps FC\n\nHora: 15:00\n\n**1X2**\n- Local: 82.3%\n- Empate: 13.3%\n- Visitante: 4.4%\n\n**Goles**\n- Esperados: 3.35\n- Más de 0.5: 96.3%\n- Más de 1.5: 85.0%\n- Más de 2.5: 65.1%\n- Más de 3.5: 43.2%\n- Más de 4.5: 24.7%\n- Ambos marcan: Sí 48.3% · No 51.7%\n\n**Córners**\n- Esperados: 10.52\n- Más de 7.5: 82.3%\n- Más de 8.5: 72.2%\n- Más de 9.5: 60.5%\n- Más de 10.5: 48.1%\n- Más de 11.5: 36.3%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 82.3% local, 13.3% empate y 4.4% visitante, con una diferencia Elo de +202 sin contar localía.\n- Los goles esperados (Poisson) son 2.62 – 0.73.\n- La diferencia máxima entre modelos es de 7.7 pp, con confianza alta.\n\n### FC Nordsjaelland vs KuPS\n\nHora: 15:00\n\n**1X2**\n- Local: 77.1%\n- Empate: 16.5%\n- Visitante: 6.4%\n\n**Goles**\n- Esperados: 2.86\n- Más de 0.5: 94.0%\n- Más de 1.5: 78.1%\n- Más de 2.5: 54.4%\n- Más de 3.5: 32.1%\n- Más de 4.5: 16.1%\n- Ambos marcan: Sí 43.1% · No 56.9%\n\n**Córners**\n- Esperados: 9.87\n- Más de 7.5: 76.8%\n- Más de 8.5: 65.3%\n- Más de 9.5: 52.6%\n- Más de 10.5: 40.1%\n- Más de 11.5: 28.9%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 77.1% local, 16.5% empate y 6.4% visitante, con una diferencia Elo de +139 sin contar localía.\n- El histórico de FC Nordsjaelland es limitado (11 partidos).\n- La diferencia máxima entre modelos es de 8.5 pp, y Elo da 64.9% local frente al 73.4% de la logística.\n- Notas de datos: histórico limitado (11 partidos)\n\n### Pafos vs Heart Of Midlothian\n\nHora: 15:00\n\n**1X2**\n- Local: 30.3%\n- Empate: 24.6%\n- Visitante: 45.2%\n\n**Goles**\n- Esperados: 3.12\n- Más de 0.5: 95.2%\n- Más de 1.5: 82.2%\n- Más de 2.5: 60.4%\n- Más de 3.5: 38.1%\n- Más de 4.5: 20.6%\n- Ambos marcan: Sí 62.8% · No 37.2%\n\n**Córners**\n- Esperados: 10.70\n- Más de 7.5: 83.7%\n- Más de 8.5: 74.1%\n- Más de 9.5: 62.6%\n- Más de 10.5: 50.4%\n- Más de 11.5: 38.5%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 30.3% local, 24.6% empate y 45.2% visitante, con una diferencia Elo de -99 sin contar localía.\n- Los goles esperados (Poisson) son 1.55 – 1.58.\n- La diferencia máxima entre modelos es de 7.9 pp, con confianza media.\n\n### Panathinaikos vs Brighton\n\nHora: 15:00\n\n**1X2**\n- Local: 40.9%\n- Empate: 26.3%\n- Visitante: 32.8%\n\n**Goles**\n- Esperados: 2.72\n- Más de 0.5: 93.0%\n- Más de 1.5: 75.9%\n- Más de 2.5: 51.1%\n- Más de 3.5: 29.0%\n- Más de 4.5: 14.0%\n- Ambos marcan: Sí 55.6% · No 44.4%\n\n**Córners**\n- Esperados: 9.40\n- Más de 7.5: 72.1%\n- Más de 8.5: 59.6%\n- Más de 9.5: 46.5%\n- Más de 10.5: 34.3%\n- Más de 11.5: 23.8%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 40.9% local, 26.3% empate y 32.8% visitante, con una diferencia Elo de +26 sin contar localía.\n- Elo da 50.3% local, mientras que Dixon-Coles da 37.8%.\n- La diferencia máxima entre modelos es de 12.4 pp, y la confianza es baja.\n\n### Twente vs Kairat Almaty\n\nHora: 15:00\n\n**1X2**\n- Local: 81.6%\n- Empate: 13.8%\n- Visitante: 4.6%\n\n**Goles**\n- Esperados: 3.22\n- Más de 0.5: 95.8%\n- Más de 1.5: 83.3%\n- Más de 2.5: 62.4%\n- Más de 3.5: 40.2%\n- Más de 4.5: 22.3%\n- Ambos marcan: Sí 46.1% · No 53.9%\n\n**Córners**\n- Esperados: 10.06\n- Más de 7.5: 78.5%\n- Más de 8.5: 67.4%\n- Más de 9.5: 54.9%\n- Más de 10.5: 42.4%\n- Más de 11.5: 31.0%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 81.6% local, 13.8% empate y 4.6% visitante, con una diferencia Elo de +182 sin contar localía.\n- Los goles esperados (Poisson) son 2.53 – 0.69.\n- La diferencia máxima entre modelos es de 7.8 pp, con confianza alta.\n\n### Universitatea Craiova vs FC Copenhagen\n\nHora: 15:00\n\n**1X2**\n- Local: 34.7%\n- Empate: 26.1%\n- Visitante: 39.3%\n\n**Goles**\n- Esperados: 2.78\n- Más de 0.5: 93.4%\n- Más de 1.5: 76.9%\n- Más de 2.5: 52.5%\n- Más de 3.5: 30.3%\n- Más de 4.5: 14.9%\n- Ambos marcan: Sí 56.6% · No 43.4%\n\n**Córners**\n- Esperados: 8.67\n- Más de 7.5: 63.7%\n- Más de 8.5: 50.1%\n- Más de 9.5: 37.0%\n- Más de 10.5: 25.6%\n- Más de 11.5: 16.7%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 34.7% local, 26.1% empate y 39.3% visitante, con una diferencia Elo de -12 sin contar localía.\n- Elo da 44.6% local, mientras que Dixon-Coles da 34.0%.\n- La diferencia máxima entre modelos es de 10.7 pp, y la confianza es baja.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 952 de 1802 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 307 de 439 (70%); el modelo esperaba 69%\n- Fútbol 1X2 · confianza Media: 407 de 759 (54%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 238 de 604 (39%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1045 de 1802 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 873 de 1596 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1802 partidos; lado más probable acertado 1419 de 1802 (79%)\n- Más de 2.5 goles: predicho 54% de media, ocurrió en 56% de 1802 partidos; lado más probable acertado 1045 de 1802 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 34% de 1802 partidos; lado más probable acertado 1187 de 1802 (66%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1596 partidos; lado más probable acertado 873 de 1596 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1760 partidos; lado más probable acertado 1133 de 1760 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1760 partidos; lado más probable acertado 983 de 1760 (56%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1760 partidos; lado más probable acertado 1009 de 1760 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5412, Brier 0.195, LogLoss 0.576, ECE 0.009\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8980\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 5\n- Partidos de fútbol del día (todas las ligas): 117\n- Partidos de fútbol en competiciones autorizadas: 20\n- Mercado de referencia (evaluación): partidos consultados: 24\n- Mercado de referencia (evaluación): partidos con datos: 24\n- Partidos de tenis guardados: 1\n- Llamadas a APIs: api_football 76, tennis_api 3\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
 }
