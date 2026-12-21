@@ -1,7 +1,7 @@
 {
  "version": 1,
- "fecha_informe": "2026-12-21",
- "generado_en": "2026-12-20T23:50:44.370659+00:00",
+ "fecha_informe": "2026-12-22",
+ "generado_en": "2026-12-21T23:50:31.054443+00:00",
  "zona_horaria": "America/Bogota",
  "modelo": "ensemble_v1",
  "umbrales": {
@@ -9,356 +9,127 @@
   "alta_lineas": 0.65,
   "favorito": 0.6
  },
- "resumen": "La jornada reúne partidos de Arabia Saudí, Turquía, Portugal, Inglaterra y España. Al-Hilal Saudi FC (86.0%) y Benfica (84.6%) son los visitantes con las probabilidades más altas según los modelos. Los partidos con más desacuerdo entre modelos son Athletic Club vs Real Betis (16.4 pp), Trabzonspor vs Kocaelispor (15.1 pp) y Chelsea vs Aston Villa (11.1 pp), y en ellos las estimaciones deben leerse con más cautela.",
+ "resumen": "La jornada de la Primeira Liga del 2026-12-22 incluye dos partidos, ambos con confianza alta y sin datos faltantes. El modelo asigna 67.1% de victoria local al SC Braga y 84.9% al Sporting CP. En ambos casos la cifra global de victoria local queda por encima de los valores de cada modelo individual, y en el Sporting CP el desacuerdo entre modelos es mayor.",
  "futbol": [
   {
-   "event_id": "1603051",
-   "competicion": "Saudi Pro League",
-   "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-21T14:45:00+00:00",
-   "local": "Al Riyadh",
-   "visitante": "Al-Hilal Saudi FC",
-   "local_id": 27997,
-   "visitante_id": 27994,
-   "confianza": "high",
-   "x12": {
-    "modelo": {
-     "home": 0.0289,
-     "draw": 0.1106,
-     "away": 0.8605
-    },
-    "mercado": {
-     "home": 0.0416,
-     "draw": 0.0739,
-     "away": 0.8844
-    },
-    "favorito_modelo": "away",
-    "favorito_mercado": "away"
-   },
-   "goles_esperados": {
-    "home": 0.85,
-    "away": 2.66,
-    "total": 3.51
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.6814,
-    "mercado_si": 0.734,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.6814,
-    "alta": true
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.5355,
-    "mercado_si": 0.4241,
-    "casa": "William Hill",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5355,
-    "alta": false
-   },
-   "corners_esperados": 10.86,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.7551,
-    "mercado_si": 0.74,
-    "casa": "1xBet",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.7551,
-    "alta": true
-   },
-   "marcas": {
-    "alta_1x2": true,
-    "favorito_60_modelo": true,
-    "favorito_60_mercado": true
-   },
-   "combinaciones": [
-    {
-     "mercados": [
-      "1x2",
-      "goles"
-     ],
-     "prob": 0.6569,
-     "prob_modelo": 0.6322,
-     "prob_mercado": 0.6817,
-     "producto": 0.6174,
-     "cuota_justa": 1.52,
-     "por_separado": [
-      0.8724,
-      0.7077
-     ],
-     "si_se_cumple_el_otro": [
-      0.9282,
-      0.753
-     ],
-     "aviso": null
-    },
-    {
-     "mercados": [
-      "1x2",
-      "corners"
-     ],
-     "prob": 0.6521,
-     "prob_modelo": 0.6498,
-     "prob_mercado": 0.6545,
-     "producto": 0.6522,
-     "cuota_justa": 1.53,
-     "por_separado": [
-      0.8724,
-      0.7475
-     ],
-     "si_se_cumple_el_otro": [
-      0.8724,
-      0.7475
-     ],
-     "aviso": null
-    },
-    {
-     "mercados": [
-      "goles",
-      "corners"
-     ],
-     "prob": 0.5288,
-     "prob_modelo": 0.5145,
-     "prob_mercado": 0.5432,
-     "producto": 0.529,
-     "cuota_justa": 1.89,
-     "por_separado": [
-      0.7077,
-      0.7475
-     ],
-     "si_se_cumple_el_otro": [
-      0.7074,
-      0.7473
-     ],
-     "aviso": null
-    },
-    {
-     "mercados": [
-      "1x2",
-      "goles",
-      "corners"
-     ],
-     "prob": 0.4909,
-     "prob_modelo": 0.4774,
-     "prob_mercado": 0.5044,
-     "producto": 0.4616,
-     "cuota_justa": 2.04,
-     "por_separado": [
-      0.8724,
-      0.7077,
-      0.7475
-     ],
-     "si_se_cumple_el_otro": null,
-     "aviso": null
-    }
-   ]
-  },
-  {
-   "event_id": "1603048",
-   "competicion": "Saudi Pro League",
-   "competicion_clave": "ksa_pro_league",
-   "inicio_utc": "2026-12-21T17:00:00+00:00",
-   "local": "Al-Ittihad FC",
-   "visitante": "Al Shabab",
-   "local_id": 28000,
-   "visitante_id": 27988,
-   "confianza": "medium",
-   "x12": {
-    "modelo": {
-     "home": 0.5894,
-     "draw": 0.2143,
-     "away": 0.1963
-    },
-    "mercado": {
-     "home": 0.446,
-     "draw": 0.2436,
-     "away": 0.3104
-    },
-    "favorito_modelo": "home",
-    "favorito_mercado": "home"
-   },
-   "goles_esperados": {
-    "home": 2.05,
-    "away": 1.36,
-    "total": 3.4
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.6611,
-    "mercado_si": 0.6339,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.6611,
-    "alta": true
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.65,
-    "mercado_si": 0.625,
-    "casa": "Bet365",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.65,
-    "alta": false
-   },
-   "corners_esperados": 11.69,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.8234,
-    "mercado_si": 0.6928,
-    "casa": "1xBet",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.8234,
-    "alta": true
-   },
-   "marcas": {
-    "alta_1x2": false,
-    "favorito_60_modelo": false,
-    "favorito_60_mercado": false
-   },
-   "combinaciones": [
-    {
-     "mercados": [
-      "goles",
-      "corners"
-     ],
-     "prob": 0.4918,
-     "prob_modelo": 0.5444,
-     "prob_mercado": 0.4392,
-     "producto": 0.4909,
-     "cuota_justa": 2.03,
-     "por_separado": [
-      0.6475,
-      0.7581
-     ],
-     "si_se_cumple_el_otro": [
-      0.6487,
-      0.7595
-     ],
-     "aviso": null
-    }
-   ]
-  },
-  {
-   "event_id": "1584510",
-   "competicion": "Süper Lig",
-   "competicion_clave": "tur_super_lig",
-   "inicio_utc": "2026-12-21T17:00:00+00:00",
-   "local": "Trabzonspor",
-   "visitante": "Kocaelispor",
-   "local_id": 1119,
-   "visitante_id": 27942,
-   "confianza": "low",
-   "x12": {
-    "modelo": {
-     "home": 0.5823,
-     "draw": 0.2467,
-     "away": 0.171
-    },
-    "mercado": {
-     "home": 0.6375,
-     "draw": 0.2075,
-     "away": 0.155
-    },
-    "favorito_modelo": "home",
-    "favorito_mercado": "home"
-   },
-   "goles_esperados": {
-    "home": 1.54,
-    "away": 1.0,
-    "total": 2.54
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.4659,
-    "mercado_si": 0.5725,
-    "casa": "Pinnacle",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.5341,
-    "alta": false
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.5,
-    "mercado_si": 0.557,
-    "casa": "William Hill",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5,
-    "alta": false
-   },
-   "corners_esperados": 9.42,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.5979,
-    "mercado_si": 0.6168,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5979,
-    "alta": false
-   },
-   "marcas": {
-    "alta_1x2": false,
-    "favorito_60_modelo": false,
-    "favorito_60_mercado": true
-   },
-   "combinaciones": []
-  },
-  {
-   "event_id": "1575578",
+   "event_id": "1575574",
    "competicion": "Primeira Liga",
    "competicion_clave": "por_primeira_liga",
-   "inicio_utc": "2026-12-21T18:45:00+00:00",
-   "local": "Rio Ave",
-   "visitante": "Benfica",
-   "local_id": 632,
-   "visitante_id": 627,
+   "inicio_utc": "2026-12-22T18:45:00+00:00",
+   "local": "SC Braga",
+   "visitante": "Academico Viseu",
+   "local_id": 630,
+   "visitante_id": 628,
    "confianza": "high",
    "x12": {
     "modelo": {
-     "home": 0.034,
-     "draw": 0.1203,
-     "away": 0.8458
+     "home": 0.6709,
+     "draw": 0.2066,
+     "away": 0.1225
     },
     "mercado": {
-     "home": 0.0534,
-     "draw": 0.0909,
-     "away": 0.8556
+     "home": 0.6794,
+     "draw": 0.1992,
+     "away": 0.1214
     },
-    "favorito_modelo": "away",
-    "favorito_mercado": "away"
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
    },
    "goles_esperados": {
-    "home": 0.84,
-    "away": 2.52,
-    "total": 3.36
+    "home": 2.03,
+    "away": 0.93,
+    "total": 2.96
    },
    "goles_2_5": {
     "linea": "2.5",
-    "modelo_si": 0.6529,
-    "mercado_si": 0.7525,
+    "modelo_si": 0.5672,
+    "mercado_si": 0.555,
     "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.6529,
-    "alta": true
+    "prob_lado_modelo": 0.5672,
+    "alta": false
    },
    "ambos_marcan": {
     "linea": null,
-    "modelo_si": 0.5245,
+    "modelo_si": 0.5297,
     "mercado_si": 0.5,
     "casa": "William Hill",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.5245,
+    "prob_lado_modelo": 0.5297,
     "alta": false
    },
-   "corners_esperados": 10.78,
+   "corners_esperados": 9.4,
    "corners_8_5": {
     "linea": "8.5",
-    "modelo_si": 0.7476,
-    "mercado_si": 0.6956,
-    "casa": "Marathonbet",
+    "modelo_si": 0.5961,
+    "mercado_si": 0.6222,
+    "casa": "Pinnacle",
     "lado_modelo": "si",
-    "prob_lado_modelo": 0.7476,
+    "prob_lado_modelo": 0.5961,
+    "alta": false
+   },
+   "marcas": {
+    "alta_1x2": true,
+    "favorito_60_modelo": true,
+    "favorito_60_mercado": true
+   },
+   "combinaciones": []
+  },
+  {
+   "event_id": "1575580",
+   "competicion": "Primeira Liga",
+   "competicion_clave": "por_primeira_liga",
+   "inicio_utc": "2026-12-22T20:45:00+00:00",
+   "local": "Sporting CP",
+   "visitante": "Estoril",
+   "local_id": 624,
+   "visitante_id": 617,
+   "confianza": "high",
+   "x12": {
+    "modelo": {
+     "home": 0.8491,
+     "draw": 0.1207,
+     "away": 0.0302
+    },
+    "mercado": {
+     "home": 0.8084,
+     "draw": 0.1173,
+     "away": 0.0743
+    },
+    "favorito_modelo": "home",
+    "favorito_mercado": "home"
+   },
+   "goles_esperados": {
+    "home": 2.63,
+    "away": 0.82,
+    "total": 3.45
+   },
+   "goles_2_5": {
+    "linea": "2.5",
+    "modelo_si": 0.6698,
+    "mercado_si": 0.7004,
+    "casa": "Pinnacle",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6698,
+    "alta": true
+   },
+   "ambos_marcan": {
+    "linea": null,
+    "modelo_si": 0.5212,
+    "mercado_si": 0.48,
+    "casa": "Bet365",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.5212,
+    "alta": false
+   },
+   "corners_esperados": 9.92,
+   "corners_8_5": {
+    "linea": "8.5",
+    "modelo_si": 0.6576,
+    "mercado_si": 0.677,
+    "casa": "1xBet",
+    "lado_modelo": "si",
+    "prob_lado_modelo": 0.6576,
     "alta": true
    },
    "marcas": {
@@ -372,18 +143,18 @@
       "1x2",
       "goles"
      ],
-     "prob": 0.6409,
-     "prob_modelo": 0.601,
-     "prob_mercado": 0.6808,
-     "producto": 0.5978,
-     "cuota_justa": 1.56,
+     "prob": 0.6166,
+     "prob_modelo": 0.6182,
+     "prob_mercado": 0.615,
+     "producto": 0.5678,
+     "cuota_justa": 1.62,
      "por_separado": [
-      0.8507,
-      0.7027
+      0.8287,
+      0.6851
      ],
      "si_se_cumple_el_otro": [
-      0.912,
-      0.7534
+      0.9,
+      0.744
      ],
      "aviso": null
     },
@@ -392,18 +163,18 @@
       "1x2",
       "corners"
      ],
-     "prob": 0.6137,
-     "prob_modelo": 0.6323,
-     "prob_mercado": 0.5952,
-     "producto": 0.6139,
-     "cuota_justa": 1.63,
+     "prob": 0.5528,
+     "prob_modelo": 0.5584,
+     "prob_mercado": 0.5473,
+     "producto": 0.553,
+     "cuota_justa": 1.81,
      "por_separado": [
-      0.8507,
-      0.7216
+      0.8287,
+      0.6673
      ],
      "si_se_cumple_el_otro": [
-      0.8505,
-      0.7214
+      0.8285,
+      0.6671
      ],
      "aviso": null
     },
@@ -412,18 +183,18 @@
       "goles",
       "corners"
      ],
-     "prob": 0.5058,
-     "prob_modelo": 0.4881,
-     "prob_mercado": 0.5234,
-     "producto": 0.5071,
-     "cuota_justa": 1.98,
+     "prob": 0.4573,
+     "prob_modelo": 0.4405,
+     "prob_mercado": 0.4742,
+     "producto": 0.4572,
+     "cuota_justa": 2.19,
      "por_separado": [
-      0.7027,
-      0.7216
+      0.6851,
+      0.6673
      ],
      "si_se_cumple_el_otro": [
-      0.7009,
-      0.7198
+      0.6853,
+      0.6675
      ],
      "aviso": null
     },
@@ -433,216 +204,24 @@
       "goles",
       "corners"
      ],
-     "prob": 0.4614,
-     "prob_modelo": 0.4493,
-     "prob_mercado": 0.4736,
-     "producto": 0.4314,
-     "cuota_justa": 2.17,
+     "prob": 0.4114,
+     "prob_modelo": 0.4065,
+     "prob_mercado": 0.4164,
+     "producto": 0.3789,
+     "cuota_justa": 2.43,
      "por_separado": [
-      0.8507,
-      0.7027,
-      0.7216
+      0.8287,
+      0.6851,
+      0.6673
      ],
      "si_se_cumple_el_otro": null,
      "aviso": null
     }
    ]
-  },
-  {
-   "event_id": "1570494",
-   "competicion": "LaLiga",
-   "competicion_clave": "esp_laliga",
-   "inicio_utc": "2026-12-21T20:00:00+00:00",
-   "local": "Athletic Club",
-   "visitante": "Real Betis",
-   "local_id": 223,
-   "visitante_id": 221,
-   "confianza": "low",
-   "x12": {
-    "modelo": {
-     "home": 0.4009,
-     "draw": 0.259,
-     "away": 0.3401
-    },
-    "mercado": {
-     "home": 0.5077,
-     "draw": 0.2418,
-     "away": 0.2505
-    },
-    "favorito_modelo": "home",
-    "favorito_mercado": "home"
-   },
-   "goles_esperados": {
-    "home": 1.65,
-    "away": 1.17,
-    "total": 2.82
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.5343,
-    "mercado_si": 0.5758,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5343,
-    "alta": false
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.5607,
-    "mercado_si": 0.5759,
-    "casa": "Bet365",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5607,
-    "alta": false
-   },
-   "corners_esperados": 10.24,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.693,
-    "mercado_si": 0.6903,
-    "casa": "Marathonbet",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.693,
-    "alta": true
-   },
-   "marcas": {
-    "alta_1x2": false,
-    "favorito_60_modelo": false,
-    "favorito_60_mercado": false
-   },
-   "combinaciones": []
-  },
-  {
-   "event_id": "1557521",
-   "competicion": "Premier League",
-   "competicion_clave": "eng_premier_league",
-   "inicio_utc": "2026-12-21T20:00:00+00:00",
-   "local": "Chelsea",
-   "visitante": "Aston Villa",
-   "local_id": 168,
-   "visitante_id": 164,
-   "confianza": "low",
-   "x12": {
-    "modelo": {
-     "home": 0.3635,
-     "draw": 0.2441,
-     "away": 0.3925
-    },
-    "mercado": {
-     "home": 0.4617,
-     "draw": 0.2505,
-     "away": 0.2877
-    },
-    "favorito_modelo": "away",
-    "favorito_mercado": "home"
-   },
-   "goles_esperados": {
-    "home": 1.73,
-    "away": 1.47,
-    "total": 3.2
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.6197,
-    "mercado_si": 0.622,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.6197,
-    "alta": false
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.6372,
-    "mercado_si": 0.625,
-    "casa": "Bet365",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.6372,
-    "alta": false
-   },
-   "corners_esperados": 10.27,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.697,
-    "mercado_si": 0.6956,
-    "casa": "Marathonbet",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.697,
-    "alta": true
-   },
-   "marcas": {
-    "alta_1x2": false,
-    "favorito_60_modelo": false,
-    "favorito_60_mercado": false
-   },
-   "combinaciones": []
-  },
-  {
-   "event_id": "1575576",
-   "competicion": "Primeira Liga",
-   "competicion_clave": "por_primeira_liga",
-   "inicio_utc": "2026-12-21T20:45:00+00:00",
-   "local": "Famalicao",
-   "visitante": "FC Porto",
-   "local_id": 618,
-   "visitante_id": 625,
-   "confianza": "medium",
-   "x12": {
-    "modelo": {
-     "home": 0.163,
-     "draw": 0.2407,
-     "away": 0.5963
-    },
-    "mercado": {
-     "home": 0.1263,
-     "draw": 0.2026,
-     "away": 0.6711
-    },
-    "favorito_modelo": "away",
-    "favorito_mercado": "away"
-   },
-   "goles_esperados": {
-    "home": 1.04,
-    "away": 1.52,
-    "total": 2.56
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.4716,
-    "mercado_si": 0.5155,
-    "casa": "Pinnacle",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.5284,
-    "alta": false
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.5098,
-    "mercado_si": 0.48,
-    "casa": "William Hill",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5098,
-    "alta": false
-   },
-   "corners_esperados": 9.61,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.6214,
-    "mercado_si": 0.6015,
-    "casa": "Pinnacle",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.6214,
-    "alta": false
-   },
-   "marcas": {
-    "alta_1x2": false,
-    "favorito_60_modelo": false,
-    "favorito_60_mercado": true
-   },
-   "combinaciones": []
   }
  ],
  "tenis": [],
  "omitidos": [],
  "avisos": [],
- "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-21\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 7\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada reúne partidos de Arabia Saudí, Turquía, Portugal, Inglaterra y España. Al-Hilal Saudi FC (86.0%) y Benfica (84.6%) son los visitantes con las probabilidades más altas según los modelos. Los partidos con más desacuerdo entre modelos son Athletic Club vs Real Betis (16.4 pp), Trabzonspor vs Kocaelispor (15.1 pp) y Chelsea vs Aston Villa (11.1 pp), y en ellos las estimaciones deben leerse con más cautela.\n\n---\n\n# FÚTBOL\n\n## Saudi Pro League\n\n### Al Riyadh vs Al-Hilal Saudi FC\n\nHora: 09:45\n\n**1X2**\n- Local: 2.9%\n- Empate: 11.1%\n- Visitante: 86.0%\n\n**Goles**\n- Esperados: 3.51\n- Más de 0.5: 96.8%\n- Más de 1.5: 86.8%\n- Más de 2.5: 68.1%\n- Más de 3.5: 46.6%\n- Más de 4.5: 27.7%\n- Ambos marcan: Sí 53.6% · No 46.4%\n\n**Córners**\n- Esperados: 10.86\n- Más de 7.5: 84.7%\n- Más de 8.5: 75.5%\n- Más de 9.5: 64.4%\n- Más de 10.5: 52.3%\n- Más de 11.5: 40.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- La probabilidad conjunta estimada es de 86.0% para Al-Hilal Saudi FC, 11.1% para el empate y 2.9% para Al Riyadh.\n- El Elo es 1392 para Al Riyadh frente a 1764 para Al-Hilal Saudi FC (diferencia de -372, sin contar localía).\n- Los goles esperados (Poisson) son 0.85 – 2.66, y la diferencia máxima entre modelos es de 6.7 pp.\n\n### Al-Ittihad FC vs Al Shabab\n\nHora: 12:00\n\n**1X2**\n- Local: 58.9%\n- Empate: 21.4%\n- Visitante: 19.6%\n\n**Goles**\n- Esperados: 3.40\n- Más de 0.5: 96.3%\n- Más de 1.5: 85.7%\n- Más de 2.5: 66.1%\n- Más de 3.5: 44.3%\n- Más de 4.5: 25.7%\n- Ambos marcan: Sí 65.0% · No 35.0%\n\n**Córners**\n- Esperados: 11.69\n- Más de 7.5: 89.6%\n- Más de 8.5: 82.3%\n- Más de 9.5: 72.9%\n- Más de 10.5: 61.9%\n- Más de 11.5: 50.2%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 58.9% para Al-Ittihad FC, 21.4% para el empate y 19.6% para Al Shabab.\n- El Elo es 1638 frente a 1536 (diferencia de +102, sin contar localía), con goles esperados (Poisson) de 2.05 – 1.36.\n- La diferencia máxima entre modelos es de 9.3 pp y la probabilidad de más de 2.5 goles es de 66.1%.\n\n## Süper Lig\n\n### Trabzonspor vs Kocaelispor\n\nHora: 12:00\n\n**1X2**\n- Local: 58.2%\n- Empate: 24.7%\n- Visitante: 17.1%\n\n**Goles**\n- Esperados: 2.54\n- Más de 0.5: 91.7%\n- Más de 1.5: 72.5%\n- Más de 2.5: 46.6%\n- Más de 3.5: 25.1%\n- Más de 4.5: 11.4%\n- Ambos marcan: Sí 50.0% · No 50.0%\n\n**Córners**\n- Esperados: 9.42\n- Más de 7.5: 72.3%\n- Más de 8.5: 59.8%\n- Más de 9.5: 46.7%\n- Más de 10.5: 34.4%\n- Más de 11.5: 23.9%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 58.2% para Trabzonspor, 24.7% para el empate y 17.1% para Kocaelispor, con confianza baja.\n- Los modelos discrepan (15.1 pp): Dixon-Coles da 49.6% al local y el modelo logístico 64.7%.\n- El histórico usado es desigual, con 99 partidos para Trabzonspor y 49 para Kocaelispor.\n- Notas de datos: modelos discrepan (15% de diferencia); confianza rebajada: los modelos discrepan\n\n## Primeira Liga\n\n### Rio Ave vs Benfica\n\nHora: 13:45\n\n**1X2**\n- Local: 3.4%\n- Empate: 12.0%\n- Visitante: 84.6%\n\n**Goles**\n- Esperados: 3.36\n- Más de 0.5: 96.3%\n- Más de 1.5: 85.2%\n- Más de 2.5: 65.3%\n- Más de 3.5: 43.3%\n- Más de 4.5: 24.9%\n- Ambos marcan: Sí 52.5% · No 47.5%\n\n**Córners**\n- Esperados: 10.78\n- Más de 7.5: 84.2%\n- Más de 8.5: 74.8%\n- Más de 9.5: 63.5%\n- Más de 10.5: 51.3%\n- Más de 11.5: 39.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Las probabilidades son 84.6% para Benfica, 12.0% para el empate y 3.4% para Rio Ave.\n- El Elo es 1418 para Rio Ave frente a 1774 para Benfica (diferencia de -356, sin contar localía).\n- Los goles esperados (Poisson) son 0.84 – 2.52, y la diferencia máxima entre modelos es de 5.9 pp.\n\n### Famalicao vs FC Porto\n\nHora: 15:45\n\n**1X2**\n- Local: 16.3%\n- Empate: 24.1%\n- Visitante: 59.6%\n\n**Goles**\n- Esperados: 2.56\n- Más de 0.5: 91.8%\n- Más de 1.5: 72.9%\n- Más de 2.5: 47.2%\n- Más de 3.5: 25.5%\n- Más de 4.5: 11.7%\n- Ambos marcan: Sí 51.0% · No 49.0%\n\n**Córners**\n- Esperados: 9.61\n- Más de 7.5: 74.2%\n- Más de 8.5: 62.1%\n- Más de 9.5: 49.2%\n- Más de 10.5: 36.8%\n- Más de 11.5: 26.0%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- Las probabilidades son 59.6% para FC Porto, 24.1% para el empate y 16.3% para Famalicao.\n- El Elo es 1549 frente a 1755 (diferencia de -206, sin contar localía), con goles esperados (Poisson) de 1.04 – 1.52.\n- La diferencia máxima entre modelos es de 9.3 pp, con confianza media.\n\n## Premier League\n\n### Chelsea vs Aston Villa\n\nHora: 15:00\n\n**1X2**\n- Local: 36.3%\n- Empate: 24.4%\n- Visitante: 39.2%\n\n**Goles**\n- Esperados: 3.20\n- Más de 0.5: 95.5%\n- Más de 1.5: 83.2%\n- Más de 2.5: 62.0%\n- Más de 3.5: 39.7%\n- Más de 4.5: 21.9%\n- Ambos marcan: Sí 63.7% · No 36.3%\n\n**Córners**\n- Esperados: 10.27\n- Más de 7.5: 80.3%\n- Más de 8.5: 69.7%\n- Más de 9.5: 57.6%\n- Más de 10.5: 45.1%\n- Más de 11.5: 33.5%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades están muy repartidas: 36.3% para Chelsea, 24.4% para el empate y 39.2% para Aston Villa, con confianza baja.\n- Dixon-Coles (43.4%) y Poisson (43.8%) dan más peso al local, mientras que Elo (40.9%) y el modelo logístico (41.2%) lo dan al visitante.\n- La diferencia máxima entre modelos es de 11.1 pp y el Elo marca -94 (sin contar localía).\n\n## LaLiga\n\n### Athletic Club vs Real Betis\n\nHora: 15:00\n\n**1X2**\n- Local: 40.1%\n- Empate: 25.9%\n- Visitante: 34.0%\n\n**Goles**\n- Esperados: 2.82\n- Más de 0.5: 93.6%\n- Más de 1.5: 77.6%\n- Más de 2.5: 53.4%\n- Más de 3.5: 31.2%\n- Más de 4.5: 15.5%\n- Ambos marcan: Sí 56.1% · No 43.9%\n\n**Córners**\n- Esperados: 10.24\n- Más de 7.5: 80.0%\n- Más de 8.5: 69.3%\n- Más de 9.5: 57.1%\n- Más de 10.5: 44.6%\n- Más de 11.5: 33.0%\n\n**Confianza:** Baja\n\n**Factores estadísticos**\n- Las probabilidades son 40.1% para Athletic Club, 25.9% para el empate y 34.0% para Real Betis, con confianza baja.\n- Es el partido con más desacuerdo entre modelos (16.4 pp): Dixon-Coles da 48.1% al local y Elo 32.1%.\n- El Elo es 1541 frente a 1639 (diferencia de -98, sin contar localía), con goles esperados (Poisson) de 1.65 – 1.17.\n- Notas de datos: modelos discrepan (16% de diferencia)\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 1023 de 1927 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 339 de 478 (71%); el modelo esperaba 70%\n- Fútbol 1X2 · confianza Media: 432 de 810 (53%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 252 de 639 (39%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1122 de 1927 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 948 de 1721 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1927 partidos; lado más probable acertado 1525 de 1927 (79%)\n- Más de 2.5 goles: predicho 55% de media, ocurrió en 56% de 1927 partidos; lado más probable acertado 1122 de 1927 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 35% de 1927 partidos; lado más probable acertado 1259 de 1927 (65%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1721 partidos; lado más probable acertado 948 de 1721 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1885 partidos; lado más probable acertado 1215 de 1885 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1885 partidos; lado más probable acertado 1050 de 1885 (56%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1885 partidos; lado más probable acertado 1078 de 1885 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5787, Brier 0.194, LogLoss 0.573, ECE 0.008\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 9013\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 41\n- Partidos de fútbol del día (todas las ligas): 100\n- Partidos de fútbol en competiciones autorizadas: 7\n- Mercado de referencia (evaluación): partidos consultados: 48\n- Mercado de referencia (evaluación): partidos con datos: 48\n- Llamadas a APIs: api_football 136, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
+ "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-22\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 2\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada de la Primeira Liga del 2026-12-22 incluye dos partidos, ambos con confianza alta y sin datos faltantes. El modelo asigna 67.1% de victoria local al SC Braga y 84.9% al Sporting CP. En ambos casos la cifra global de victoria local queda por encima de los valores de cada modelo individual, y en el Sporting CP el desacuerdo entre modelos es mayor.\n\n---\n\n# FÚTBOL\n\n## Primeira Liga\n\n### SC Braga vs Academico Viseu\n\nHora: 13:45\n\n**1X2**\n- Local: 67.1%\n- Empate: 20.7%\n- Visitante: 12.3%\n\n**Goles**\n- Esperados: 2.96\n- Más de 0.5: 94.4%\n- Más de 1.5: 79.8%\n- Más de 2.5: 56.7%\n- Más de 3.5: 34.3%\n- Más de 4.5: 17.8%\n- Ambos marcan: Sí 53.0% · No 47.0%\n\n**Córners**\n- Esperados: 9.40\n- Más de 7.5: 72.1%\n- Más de 8.5: 59.6%\n- Más de 9.5: 46.5%\n- Más de 10.5: 34.3%\n- Más de 11.5: 23.8%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Elo de 1614 para SC Braga frente a 1510 de Academico Viseu, con goles esperados (Poisson) de 2.03 – 0.93 y probabilidades de 67.1% local, 20.7% empate y 12.3% visitante.\n- Los modelos individuales sitúan la victoria local entre 60.8% y 62.8%, por debajo del 67.1% global, con una diferencia máxima entre modelos de 2.9 pp.\n- Se esperan 2.96 goles en total, con 56.7% para más de 2.5 goles, y 9.4 córners esperados.\n\n### Sporting CP vs Estoril\n\nHora: 15:45\n\n**1X2**\n- Local: 84.9%\n- Empate: 12.1%\n- Visitante: 3.0%\n\n**Goles**\n- Esperados: 3.45\n- Más de 0.5: 96.6%\n- Más de 1.5: 86.1%\n- Más de 2.5: 67.0%\n- Más de 3.5: 45.3%\n- Más de 4.5: 26.5%\n- Ambos marcan: Sí 52.1% · No 47.9%\n\n**Córners**\n- Esperados: 9.92\n- Más de 7.5: 77.2%\n- Más de 8.5: 65.8%\n- Más de 9.5: 53.1%\n- Más de 10.5: 40.6%\n- Más de 11.5: 29.4%\n\n**Confianza:** Alta\n\n**Factores estadísticos**\n- Elo de 1726 para Sporting CP frente a 1418 de Estoril, con goles esperados (Poisson) de 2.63 – 0.82 y probabilidades de 84.9% local, 12.1% empate y 3.0% visitante.\n- Hay desacuerdo notable entre modelos (diferencia máxima de 8.8 pp): la victoria local va de 75.8% (Dixon-Coles) a 83.1% (logístico), y el Elo asigna 0.5% al visitante frente al 9.3% de Poisson.\n- Se esperan 3.45 goles en total, con 67.0% para más de 2.5 goles, y 9.92 córners esperados.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 1028 de 1934 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 341 de 480 (71%); el modelo esperaba 70%\n- Fútbol 1X2 · confianza Media: 433 de 812 (53%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 254 de 642 (40%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1127 de 1934 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 952 de 1728 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1934 partidos; lado más probable acertado 1531 de 1934 (79%)\n- Más de 2.5 goles: predicho 55% de media, ocurrió en 56% de 1934 partidos; lado más probable acertado 1127 de 1934 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 35% de 1934 partidos; lado más probable acertado 1262 de 1934 (65%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1728 partidos; lado más probable acertado 952 de 1728 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1892 partidos; lado más probable acertado 1218 de 1892 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1892 partidos; lado más probable acertado 1050 de 1892 (55%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1892 partidos; lado más probable acertado 1080 de 1892 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5808, Brier 0.194, LogLoss 0.573, ECE 0.007\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8517\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 7\n- Partidos de fútbol del día (todas las ligas): 85\n- Partidos de fútbol en competiciones autorizadas: 2\n- Mercado de referencia (evaluación): partidos consultados: 9\n- Mercado de referencia (evaluación): partidos con datos: 9\n- Llamadas a APIs: api_football 62, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
 }
