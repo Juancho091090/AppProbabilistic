@@ -145344,10 +145344,10 @@
 "fair_prob_taken": 0.555,
 "model_prob": 0.5672,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.55,
+"fair_prob_close": 0.6238,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7651,
@@ -145363,10 +145363,10 @@
 "fair_prob_taken": 0.6222,
 "model_prob": 0.5961,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.5,
+"fair_prob_close": 0.6222,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7652,
@@ -145382,10 +145382,10 @@
 "fair_prob_taken": 0.5,
 "model_prob": 0.5297,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.73,
+"fair_prob_close": 0.5362,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7653,
@@ -145401,10 +145401,10 @@
 "fair_prob_taken": 0.6794,
 "model_prob": 0.6709,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.671,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7654,
@@ -145420,10 +145420,10 @@
 "fair_prob_taken": 0.6794,
 "model_prob": 0.6709,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.671,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7655,
@@ -145439,10 +145439,10 @@
 "fair_prob_taken": 0.6794,
 "model_prob": 0.6709,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.671,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7656,
@@ -145458,10 +145458,10 @@
 "fair_prob_taken": 0.696,
 "model_prob": 0.6709,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.44,
+"fair_prob_close": 0.6838,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7657,
@@ -145477,10 +145477,10 @@
 "fair_prob_taken": 0.7004,
 "model_prob": 0.6698,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.33,
+"fair_prob_close": 0.7158,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7658,
@@ -145496,10 +145496,10 @@
 "fair_prob_taken": 0.677,
 "model_prob": 0.6576,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.26,
+"fair_prob_close": 0.7237,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7659,
@@ -145515,10 +145515,10 @@
 "fair_prob_taken": 0.48,
 "model_prob": 0.5212,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.8,
+"fair_prob_close": 0.52,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7660,
@@ -145534,10 +145534,10 @@
 "fair_prob_taken": 0.8084,
 "model_prob": 0.8491,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.19,
+"fair_prob_close": 0.8093,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7661,
@@ -145553,10 +145553,10 @@
 "fair_prob_taken": 0.8084,
 "model_prob": 0.8491,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.19,
+"fair_prob_close": 0.8093,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7662,
@@ -145572,10 +145572,10 @@
 "fair_prob_taken": 0.8084,
 "model_prob": 0.8491,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.19,
+"fair_prob_close": 0.8093,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7663,
@@ -145591,10 +145591,10 @@
 "fair_prob_taken": 0.8084,
 "model_prob": 0.8491,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.19,
+"fair_prob_close": 0.8093,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7664,
@@ -145610,10 +145610,10 @@
 "fair_prob_taken": 0.8353,
 "model_prob": 0.8491,
 "confidence": "Alta",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"price_close": 1.19,
+"fair_prob_close": 0.8305,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 },
 {
 "n": 7665,
@@ -145629,9 +145629,123 @@
 "fair_prob_taken": 0.8353,
 "model_prob": 0.8491,
 "confidence": "Alta",
+"price_close": 1.19,
+"fair_prob_close": 0.8305,
+"result": "Acertó",
+"updated": "2026-12-22T23:50:28.964019+00:00"
+},
+{
+"n": 7666,
+"id": 7666,
+"report_date": "2026-12-23",
+"rule": "Goles 2.5: lado del modelo (más/menos)",
+"competition": "Super League Grecia",
+"match": "Olympiakos Piraeus vs AEK Athens FC",
+"kickoff_local": "2026-12-23 13:00",
+"selection": "Menos de 2.5 goles",
+"bookmaker": "Pinnacle",
+"price_taken": 1.93,
+"fair_prob_taken": 0.4961,
+"model_prob": 0.5438,
+"confidence": null,
 "price_close": null,
 "fair_prob_close": null,
 "result": "Pendiente",
-"updated": "2026-12-21T23:50:31.054443+00:00"
+"updated": "2026-12-22T23:50:28.964019+00:00"
+},
+{
+"n": 7667,
+"id": 7667,
+"report_date": "2026-12-23",
+"rule": "Córners 8.5: lado del modelo (más/menos)",
+"competition": "Super League Grecia",
+"match": "Olympiakos Piraeus vs AEK Athens FC",
+"kickoff_local": "2026-12-23 13:00",
+"selection": "Más de 8.5 córners",
+"bookmaker": "Betano",
+"price_taken": 1.47,
+"fair_prob_taken": 0.6343,
+"model_prob": 0.5839,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-22T23:50:28.964019+00:00"
+},
+{
+"n": 7668,
+"id": 7668,
+"report_date": "2026-12-23",
+"rule": "Ambos marcan: lado del modelo (sí/no)",
+"competition": "Super League Grecia",
+"match": "Olympiakos Piraeus vs AEK Athens FC",
+"kickoff_local": "2026-12-23 13:00",
+"selection": "Ambos marcan: Sí",
+"bookmaker": "Bet365",
+"price_taken": 1.75,
+"fair_prob_taken": 0.5333,
+"model_prob": 0.5009,
+"confidence": null,
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-22T23:50:28.964019+00:00"
+},
+{
+"n": 7669,
+"id": 7669,
+"report_date": "2026-12-23",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Super League Grecia",
+"match": "Olympiakos Piraeus vs AEK Athens FC",
+"kickoff_local": "2026-12-23 13:00",
+"selection": "Empate",
+"bookmaker": "Pinnacle",
+"price_taken": 3.72,
+"fair_prob_taken": 0.2549,
+"model_prob": 0.2724,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-22T23:50:28.964019+00:00"
+},
+{
+"n": 7670,
+"id": 7670,
+"report_date": "2026-12-23",
+"rule": "Valor esperado del modelo positivo (control)",
+"competition": "Super League Grecia",
+"match": "Olympiakos Piraeus vs AEK Athens FC",
+"kickoff_local": "2026-12-23 13:00",
+"selection": "Visitante",
+"bookmaker": "Pinnacle",
+"price_taken": 4.08,
+"fair_prob_taken": 0.2324,
+"model_prob": 0.2515,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-22T23:50:28.964019+00:00"
+},
+{
+"n": 7671,
+"id": 7671,
+"report_date": "2026-12-23",
+"rule": "Favorito del mercado, todos (referencia)",
+"competition": "Super League Grecia",
+"match": "Olympiakos Piraeus vs AEK Athens FC",
+"kickoff_local": "2026-12-23 13:00",
+"selection": "Local",
+"bookmaker": "Pinnacle",
+"price_taken": 1.85,
+"fair_prob_taken": 0.5126,
+"model_prob": 0.4761,
+"confidence": "Media",
+"price_close": null,
+"fair_prob_close": null,
+"result": "Pendiente",
+"updated": "2026-12-22T23:50:28.964019+00:00"
 }
 ]
