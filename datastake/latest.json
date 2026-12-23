@@ -1,7 +1,7 @@
 {
  "version": 1,
- "fecha_informe": "2026-12-23",
- "generado_en": "2026-12-22T23:50:28.964019+00:00",
+ "fecha_informe": "2026-12-24",
+ "generado_en": "2026-12-23T23:50:28.981099+00:00",
  "zona_horaria": "America/Bogota",
  "modelo": "ensemble_v1",
  "umbrales": {
@@ -9,75 +9,10 @@
   "alta_lineas": 0.65,
   "favorito": 0.6
  },
- "resumen": "La jornada del 23 de diciembre de 2026 incluye un partido de la Super League de Grecia entre Olympiakos Piraeus y AEK Athens FC. Los modelos asignan la mayor probabilidad a la victoria local (47.6%), seguida del empate (27.2%) y de la victoria visitante (25.2%). La confianza es media y los modelos muestran un grado de acuerdo razonable entre sí.",
- "futbol": [
-  {
-   "event_id": "1593376",
-   "competicion": "Super League Grecia",
-   "competicion_clave": "gre_super_league",
-   "inicio_utc": "2026-12-23T18:00:00+00:00",
-   "local": "Olympiakos Piraeus",
-   "visitante": "AEK Athens FC",
-   "local_id": 872,
-   "visitante_id": 879,
-   "confianza": "medium",
-   "x12": {
-    "modelo": {
-     "home": 0.4761,
-     "draw": 0.2724,
-     "away": 0.2515
-    },
-    "mercado": {
-     "home": 0.5126,
-     "draw": 0.2549,
-     "away": 0.2324
-    },
-    "favorito_modelo": "home",
-    "favorito_mercado": "home"
-   },
-   "goles_esperados": {
-    "home": 1.46,
-    "away": 1.04,
-    "total": 2.5
-   },
-   "goles_2_5": {
-    "linea": "2.5",
-    "modelo_si": 0.4562,
-    "mercado_si": 0.5039,
-    "casa": "Pinnacle",
-    "lado_modelo": "no",
-    "prob_lado_modelo": 0.5438,
-    "alta": false
-   },
-   "ambos_marcan": {
-    "linea": null,
-    "modelo_si": 0.5009,
-    "mercado_si": 0.5333,
-    "casa": "Bet365",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5009,
-    "alta": false
-   },
-   "corners_esperados": 9.31,
-   "corners_8_5": {
-    "linea": "8.5",
-    "modelo_si": 0.5839,
-    "mercado_si": 0.6343,
-    "casa": "Betano",
-    "lado_modelo": "si",
-    "prob_lado_modelo": 0.5839,
-    "alta": false
-   },
-   "marcas": {
-    "alta_1x2": false,
-    "favorito_60_modelo": false,
-    "favorito_60_mercado": false
-   },
-   "combinaciones": []
-  }
- ],
+ "resumen": null,
+ "futbol": [],
  "tenis": [],
  "omitidos": [],
  "avisos": [],
- "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-23\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 1\n- Partidos ATP: 0\n- Partidos WTA: 0\n\nLa jornada del 23 de diciembre de 2026 incluye un partido de la Super League de Grecia entre Olympiakos Piraeus y AEK Athens FC. Los modelos asignan la mayor probabilidad a la victoria local (47.6%), seguida del empate (27.2%) y de la victoria visitante (25.2%). La confianza es media y los modelos muestran un grado de acuerdo razonable entre sí.\n\n---\n\n# FÚTBOL\n\n## Super League Grecia\n\n### Olympiakos Piraeus vs AEK Athens FC\n\nHora: 13:00\n\n**1X2**\n- Local: 47.6%\n- Empate: 27.2%\n- Visitante: 25.2%\n\n**Goles**\n- Esperados: 2.50\n- Más de 0.5: 91.3%\n- Más de 1.5: 71.7%\n- Más de 2.5: 45.6%\n- Más de 3.5: 24.2%\n- Más de 4.5: 10.9%\n- Ambos marcan: Sí 50.1% · No 49.9%\n\n**Córners**\n- Esperados: 9.31\n- Más de 7.5: 71.1%\n- Más de 8.5: 58.4%\n- Más de 9.5: 45.3%\n- Más de 10.5: 33.1%\n- Más de 11.5: 22.8%\n\n**Confianza:** Media\n\n**Factores estadísticos**\n- El Elo sitúa a Olympiakos Piraeus en 1694 frente a 1669 de AEK Athens FC (diferencia de +25, sin contar localía), y el propio modelo Elo da 50.0% a la victoria local.\n- Los modelos difieren como máximo en 3.7 pp; la victoria local va de 46.3% (Dixon-Coles) a 50.0% (Elo), un rango acotado.\n- Los goles esperados (Poisson) son 1.46 – 1.04, con 2.5 goles esperados en total y un 45.6% de probabilidad de superar los 2.5 goles.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 1030 de 1936 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 343 de 482 (71%); el modelo esperaba 70%\n- Fútbol 1X2 · confianza Media: 433 de 812 (53%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 254 de 642 (40%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1129 de 1936 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 954 de 1730 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1936 partidos; lado más probable acertado 1533 de 1936 (79%)\n- Más de 2.5 goles: predicho 55% de media, ocurrió en 56% de 1936 partidos; lado más probable acertado 1129 de 1936 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 35% de 1936 partidos; lado más probable acertado 1262 de 1936 (65%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1730 partidos; lado más probable acertado 954 de 1730 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1894 partidos; lado más probable acertado 1220 de 1894 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1894 partidos; lado más probable acertado 1051 de 1894 (55%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1894 partidos; lado más probable acertado 1080 de 1894 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5814, Brier 0.194, LogLoss 0.573, ECE 0.007\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8453\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 2\n- Partidos de fútbol del día (todas las ligas): 123\n- Partidos de fútbol en competiciones autorizadas: 1\n- Mercado de referencia (evaluación): partidos consultados: 3\n- Mercado de referencia (evaluación): partidos con datos: 3\n- Llamadas a APIs: api_football 52, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
+ "informe_markdown": "# INFORME DEPORTIVO\n\nFecha: 2026-12-24\nHora: 18:50 (America/Bogota)\n\n## RESUMEN\n\n- Partidos de fútbol: 0\n- Partidos ATP: 0\n- Partidos WTA: 0\n\n---\n\n# FÚTBOL\n\nSin partidos en competiciones autorizadas hoy.\n\n---\n\n# TENIS\n\nSin partidos ATP/WTA del circuito principal hoy.\n\n---\n\n## ¿Cuánto se acertó? (partidos ya jugados)\n\n- Fútbol 1X2 · favorito (todos): 1030 de 1937 (53%); el modelo esperaba 53%\n- Fútbol 1X2 · confianza Alta: 343 de 482 (71%); el modelo esperaba 70%\n- Fútbol 1X2 · confianza Media: 433 de 813 (53%); el modelo esperaba 52%\n- Fútbol 1X2 · confianza Baja: 254 de 642 (40%); el modelo esperaba 41%\n- Fútbol · más/menos de 2.5 goles: 1130 de 1937 (58%); el modelo esperaba 59%\n- Fútbol · ambos marcan (sí/no): 955 de 1731 (55%); el modelo esperaba 58%\n- Tenis · ganador: 1 de 4 (25%); el modelo esperaba 62%\n\n_Acierto = ocurrió el resultado al que el modelo dio más probabilidad. 'Esperaba' es la probabilidad media que le dio: si ambas cifras se parecen, las probabilidades están bien medidas. Con pocos partidos varían mucho por azar._\n\n## Goles y córners: lo que se predijo vs lo que pasó\n\n- Más de 1.5 goles: predicho 78% de media, ocurrió en 79% de 1937 partidos; lado más probable acertado 1534 de 1937 (79%)\n- Más de 2.5 goles: predicho 55% de media, ocurrió en 56% de 1937 partidos; lado más probable acertado 1130 de 1937 (58%)\n- Más de 3.5 goles: predicho 33% de media, ocurrió en 35% de 1937 partidos; lado más probable acertado 1263 de 1937 (65%)\n- Ambos marcan: predicho 56% de media, ocurrió en 55% de 1731 partidos; lado más probable acertado 955 de 1731 (55%)\n- Más de 8.5 córners: predicho 64% de media, ocurrió en 66% de 1895 partidos; lado más probable acertado 1221 de 1895 (64%)\n- Más de 9.5 córners: predicho 52% de media, ocurrió en 53% de 1895 partidos; lado más probable acertado 1052 de 1895 (56%)\n- Más de 10.5 córners: predicho 40% de media, ocurrió en 42% de 1895 partidos; lado más probable acertado 1081 de 1895 (57%)\n\n_'Predicho' es la probabilidad media que dio el modelo; 'real', el % de partidos en que ocurrió. Si se parecen, el modelo mide bien ese mercado. 'Lado más probable' = más o menos de la línea según qué opción tuviera más del 50 %._\n\n---\n\n## Métricas técnicas (Brier, LogLoss, ECE)\n\n- football · ensemble_v1 · 1x2: n=5817, Brier 0.194, LogLoss 0.573, ECE 0.007\n\n---\n\n## Carga de datos\n\n- Partidos de fútbol actualizados: 8423\n- Estadísticas de equipos que juegan hoy: 0\n- Estadísticas (carga general): 1\n- Partidos de fútbol del día (todas las ligas): 66\n- Partidos de fútbol en competiciones autorizadas: 0\n- Mercado de referencia (evaluación): partidos consultados: 1\n- Mercado de referencia (evaluación): partidos con datos: 1\n- Llamadas a APIs: api_football 49, tennis_api 2\n\n---\n\n_Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos matemáticos, no recomendaciones._\n"
 }

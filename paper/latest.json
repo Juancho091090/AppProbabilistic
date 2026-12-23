@@ -145648,10 +145648,10 @@
 "fair_prob_taken": 0.4961,
 "model_prob": 0.5438,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-22T23:50:28.964019+00:00"
+"price_close": 2.04,
+"fair_prob_close": 0.4742,
+"result": "Acertó",
+"updated": "2026-12-23T23:50:28.981099+00:00"
 },
 {
 "n": 7667,
@@ -145667,10 +145667,10 @@
 "fair_prob_taken": 0.6343,
 "model_prob": 0.5839,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-22T23:50:28.964019+00:00"
+"price_close": 1.62,
+"fair_prob_close": 0.5781,
+"result": "Acertó",
+"updated": "2026-12-23T23:50:28.981099+00:00"
 },
 {
 "n": 7668,
@@ -145686,10 +145686,10 @@
 "fair_prob_taken": 0.5333,
 "model_prob": 0.5009,
 "confidence": null,
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-22T23:50:28.964019+00:00"
+"price_close": 1.8,
+"fair_prob_close": 0.52,
+"result": "Acertó",
+"updated": "2026-12-23T23:50:28.981099+00:00"
 },
 {
 "n": 7669,
@@ -145705,10 +145705,10 @@
 "fair_prob_taken": 0.2549,
 "model_prob": 0.2724,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-22T23:50:28.964019+00:00"
+"price_close": 3.74,
+"fair_prob_close": 0.2573,
+"result": "Acertó",
+"updated": "2026-12-23T23:50:28.981099+00:00"
 },
 {
 "n": 7670,
@@ -145724,10 +145724,10 @@
 "fair_prob_taken": 0.2324,
 "model_prob": 0.2515,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-22T23:50:28.964019+00:00"
+"price_close": 4.56,
+"fair_prob_close": 0.211,
+"result": "Falló",
+"updated": "2026-12-23T23:50:28.981099+00:00"
 },
 {
 "n": 7671,
@@ -145743,9 +145743,9 @@
 "fair_prob_taken": 0.5126,
 "model_prob": 0.4761,
 "confidence": "Media",
-"price_close": null,
-"fair_prob_close": null,
-"result": "Pendiente",
-"updated": "2026-12-22T23:50:28.964019+00:00"
+"price_close": 1.81,
+"fair_prob_close": 0.5317,
+"result": "Falló",
+"updated": "2026-12-23T23:50:28.981099+00:00"
 }
 ]
