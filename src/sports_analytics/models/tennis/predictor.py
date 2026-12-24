@@ -175,6 +175,8 @@ class TennisPredictor:
                     "B": self.elo.effective_surface_rating(m.player_b, m.surface),
                 },
                 "ranking": {"A": m.rank_a, "B": m.rank_b},
+                # Ids del proveedor de datos: los mismos de datastake.partidos_tenis
+                "player_ids": {"A": m.player_a, "B": m.player_b},
                 "ensemble_weights": ens.weights_used,
                 "models_missing": ens.models_missing,
                 "model_spread": ens.spread,

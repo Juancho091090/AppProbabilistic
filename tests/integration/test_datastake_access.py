@@ -23,6 +23,7 @@ def ro_engine(engine):
         "informe_tenis",
         "partidos",
         "partidos_equipo",
+        "partidos_tenis",
     ]
     url = make_url(normalize_url(URL)).set(username=ROLE, password=PASSWORD)
     eng = create_engine(url)

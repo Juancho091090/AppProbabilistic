@@ -145,8 +145,15 @@ def football_entry(
     return entry
 
 
+def _player_id(value: Any) -> int | None:
+    """Id del proveedor de tenis como entero (el mismo de ``datastake.partidos_tenis``)."""
+    text_value = str(value) if value is not None else ""
+    return int(text_value) if text_value.isdigit() else None
+
+
 def tennis_entry(f: MatchForecast) -> dict[str, Any]:
     w = f.markets["winner"]
+    ids = f.context.get("player_ids") or {}
     return {
         "event_id": f.event_id,
         "circuito": f.context.get("tour"),
@@ -155,6 +162,8 @@ def tennis_entry(f: MatchForecast) -> dict[str, Any]:
         "inicio_utc": f.kickoff_utc.isoformat(),
         "jugador_a": f.home_or_a,
         "jugador_b": f.away_or_b,
+        "jugador_a_id": _player_id(ids.get("A")),
+        "jugador_b_id": _player_id(ids.get("B")),
         "modelo": {"a": _r(w["A"]), "b": _r(w["B"])},
         "confianza": f.confidence,
     }
