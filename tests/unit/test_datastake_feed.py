@@ -96,3 +96,29 @@ def test_combinations_travel_in_the_daily_file():
     assert c["mercados"] == ["1x2", "goles"] and c["prob_mercado"] is None
     # Sin las λ del pronóstico no se inventa nada
     assert football_entry(_forecast(), {}, {}, {}, [4], th)["combinaciones"] == []
+
+
+def test_tennis_entry_carries_provider_player_ids():
+    from sports_analytics.datastake.feed import tennis_entry
+
+    f = MatchForecast(
+        sport="tennis",
+        competition="ATP · Doha",
+        competition_key="atp",
+        event_id="atp-123",
+        kickoff_utc=datetime(2026, 11, 29, 9, 0, tzinfo=UTC),
+        home_or_a="Jugador A",
+        away_or_b="Jugador B",
+        model_version="ensemble_v1",
+        generated_at=NOW,
+        as_of=NOW,
+        markets={"winner": {"A": 0.61, "B": 0.39}},
+        per_model={},
+        confidence="medium",
+        confidence_score=0.5,
+        context={"tour": "ATP", "surface": "hard", "player_ids": {"A": "5992", "B": "x-1"}},
+    )
+    e = tennis_entry(f)
+    assert e["jugador_a_id"] == 5992
+    assert e["jugador_b_id"] is None  # id no numérico: no se inventa
+    assert (e["jugador_a"], e["modelo"]["a"]) == ("Jugador A", 0.61)

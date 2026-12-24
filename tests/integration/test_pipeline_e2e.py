@@ -530,6 +530,46 @@ def test_day1_full_pipeline(env, app_config):
         assert (head["n_futbol"], head["n_tenis"]) == (2, 1)
         assert float(head["umbral_alta_lineas"]) == 0.65
         assert s.execute(text("SELECT count(*) FROM datastake.informe_tenis")).scalar() == 1
+        # Tenis: ids de jugador en el informe e historial por jugador (dos filas por partido)
+        t_doc = doc["tenis"][0]
+        assert t_doc["jugador_a_id"] and t_doc["jugador_b_id"]
+        t_row = s.execute(text("SELECT * FROM datastake.informe_tenis")).mappings().one()
+        assert (t_row["jugador_a_id"], t_row["jugador_b_id"]) == (
+            t_doc["jugador_a_id"],
+            t_doc["jugador_b_id"],
+        )
+        n_fin = s.scalar(
+            select(func.count())
+            .select_from(TennisMatchRow)
+            .where(TennisMatchRow.status == "finished", TennisMatchRow.winner.in_(["A", "B"]))
+        )
+        assert n_fin and (
+            s.execute(text("SELECT count(*) FROM datastake.partidos_tenis")).scalar() == 2 * n_fin
+        )
+        hist = s.execute(
+            text(
+                "SELECT event_id, resultado, sets_favor, sets_contra, juegos_favor, juegos_contra, "
+                "juegos_total, jugador_id, rival_id, incompleto FROM datastake.partidos_tenis "
+                "WHERE jugador_id = :j ORDER BY inicio_utc DESC"
+            ),
+            {"j": t_doc["jugador_a_id"]},
+        ).all()
+        assert hist and all(r.jugador_id != r.rival_id for r in hist)
+        assert all(r.juegos_total == r.juegos_favor + r.juegos_contra for r in hist)
+        assert all(
+            r.resultado == ("G" if r.sets_favor > r.sets_contra else "P")
+            for r in hist
+            if not r.incompleto and r.sets_favor is not None and r.sets_favor != r.sets_contra
+        )
+        # Cada partido aparece una vez como G y una vez como P
+        pairs = s.execute(
+            text(
+                "SELECT count(*) FROM (SELECT event_id FROM datastake.partidos_tenis "
+                "GROUP BY event_id HAVING count(*) = 2 AND min(resultado) = 'G' "
+                "AND max(resultado) = 'P') x"
+            )
+        ).scalar()
+        assert pairs == n_fin
         # Mercados de línea: solo up1 (Pinnacle) los trae; un lado por regla
         lines = s.scalars(select(MarketLine)).all()
         assert {(x.market, x.line) for x in lines} == {
