@@ -156,6 +156,10 @@ def test_hypothesis_rules_h1_h2():
     assert h1(c) == [0] and h2(c) == [0]
     # Copa internacional: H1 no cuenta aunque el favorito sea muy claro
     assert h1(_hcand((1.2, 7.0, 13.0), "uefa_champions_league", league=False)) == []
+    # Ligas añadidas después de fijar H1 (Australia y Egipto): fuera de H1, sí en las demás
+    for key in ("aus_a_league", "egy_premier_league"):
+        assert h1(_hcand((1.2, 7.0, 13.0), key)) == []
+        assert RULES["mercado_favorito_60"][1](_hcand((1.2, 7.0, 13.0), key)) == [0]
     # H2 solo Turquía y Portugal, umbral 60 %
     assert h2(_hcand((1.55, 4.2, 6.0), "esp_laliga")) == []
     assert h2(_hcand((1.55, 4.2, 6.0), "por_primeira_liga")) == [0]

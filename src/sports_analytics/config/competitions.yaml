@@ -119,6 +119,22 @@ football:
     api_football_id: 40
     kind: league
     season_mode: split
+  # 28-dic-2026: verificadas con league_lookup (estadísticas por partido, alineaciones y
+  # cuotas). Sin historial en football-data.co.uk: quedan fuera de H1 (paper/registry.py).
+  # La A-League va de octubre a mayo y Egipto de agosto a febrero; API-Football usa el año
+  # de inicio, como las ligas europeas.
+  - key: aus_a_league
+    name: A-League
+    country: Australia
+    api_football_id: 188
+    kind: league
+    season_mode: split
+  - key: egy_premier_league
+    name: Premier League Egipto
+    country: Egypt
+    api_football_id: 233
+    kind: league
+    season_mode: split
   - key: ecu_ligapro
     name: LigaPro Serie A
     country: Ecuador
