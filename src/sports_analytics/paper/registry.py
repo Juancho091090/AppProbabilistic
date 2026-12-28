@@ -82,7 +82,13 @@ RULES: dict[str, tuple[str, RuleFn]] = {
     # un cambio debe crear una regla nueva con otra clave.
     "h1_favorito_70": (
         "H1 · Favorito con 70 % o más (ligas)",
-        lambda c: [_argmax(c.fair_power)] if c.is_league and max(c.fair_power) >= 0.70 else [],
+        lambda c: (
+            [_argmax(c.fair_power)]
+            if c.is_league
+            and c.forecast.competition_key not in H1_EXCLUDED
+            and max(c.fair_power) >= 0.70
+            else []
+        ),
     ),
     "h2_favorito_60_tur_por": (
         "H2 · Favorito con 60 % o más (Turquía y Portugal)",
@@ -95,6 +101,9 @@ RULES: dict[str, tuple[str, RuleFn]] = {
 }
 
 H2_COMPETITIONS = frozenset({"tur_super_lig", "por_primeira_liga"})
+# Ligas añadidas después de fijar H1 y sin historial de cierres para validarla (28-dic-2026):
+# entran al informe y a las demás reglas, pero no cambian la población de H1.
+H1_EXCLUDED = frozenset({"aus_a_league", "egy_premier_league"})
 # Reglas cuya probabilidad sin margen (al tomar y al cierre) se calcula por potencia.
 POWER_RULES = frozenset({"h1_favorito_70", "h2_favorito_60_tur_por"})
 
