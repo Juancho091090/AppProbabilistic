@@ -1,9 +1,11 @@
+import io
 import json
 from datetime import UTC, date, datetime, timedelta
 from types import SimpleNamespace
 
 import httpx
 import pytest
+from pypdf import PdfReader
 
 from sports_analytics.config.settings import Settings
 from sports_analytics.data.schemas import FootballMatch, TennisMatch
@@ -22,7 +24,7 @@ from sports_analytics.reporting.claude_narrator import (
     validate_narrative,
 )
 from sports_analytics.reporting.email import EmailService
-from sports_analytics.reporting.payload import CompetitionSection, DailyReportPayload
+from sports_analytics.reporting.payload import CompetitionSection, DailyReportPayload, rest_line
 from sports_analytics.reporting.pdf import render_pdf
 from sports_analytics.reporting.telegram import TelegramService, split_message
 from tests.synthetic import football_league, tennis_tour
@@ -101,6 +103,26 @@ def test_markdown_contains_exact_python_probabilities(payload):
         assert header in md
     assert UNAVAILABLE in md  # competición caída marcada, el informe sigue
     assert "Partidos de fútbol: 1" in md and "Partidos ATP: 1" in md
+
+
+def test_rest_line_shows_effect(payload):
+    f = payload.football[0].forecasts[0]
+    line = rest_line(f)
+    before, after = f.context["without_rest_1x2"], f.markets["1x2"]
+    assert sum(before.values()) == pytest.approx(1)
+    assert "Arsenal" in line and "Chelsea" in line and "en 14 días" in line
+    assert f"local {pct(before['home'])} → {pct(after['home'])}" in line
+    # Se muestra también cuando Claude escribe los factores, en Markdown y en el PDF
+    assert f"**Descanso:** {line}" in render_markdown(payload, {f.event_id: ["texto"]})
+    text = "".join(p.extract_text() for p in PdfReader(io.BytesIO(render_pdf(payload))).pages)
+    assert "Descanso:" in text and pct(before["home"]) in text
+    # Con el ajuste apagado solo queda el descanso; sin datos no hay línea
+    off = f.model_copy(update={"context": {**f.context, "without_rest_1x2": None}})
+    assert "Efecto" not in rest_line(off) and "Arsenal" in rest_line(off)
+    rest = {"home": {"days": None, "matches": 0}, "away": {"days": 0.9, "matches": 1}}
+    new = rest_line(off.model_copy(update={"context": {**off.context, "rest": rest}}))
+    assert "sin partido previo" in new and "Chelsea 1 día (1 partido en 14 días)" in new
+    assert rest_line(f.model_copy(update={"context": {}})) is None
 
 
 def test_markdown_has_no_betting_language(payload):

@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 from sports_analytics.models.confidence import ConfidenceLevel
 from sports_analytics.models.outputs import MatchForecast
-from sports_analytics.reporting.payload import DailyReportPayload, statistical_factors
+from sports_analytics.reporting.payload import DailyReportPayload, rest_line, statistical_factors
 
 DISCLAIMER = (
     "Informe de analítica estadística. Las cifras son probabilidades estimadas por modelos "
@@ -69,6 +69,9 @@ def football_block(
             lines.append(f"- Más de {line}: {pct(p['over'])}")
     else:
         lines.append("- Sin datos suficientes de córners")
+    rest = rest_line(f)
+    if rest:
+        lines += ["", f"**Descanso:** {rest}"]
     lines += ["", f"**Confianza:** {_conf(f)}", "", "**Factores estadísticos**"]
     lines += [f"- {x}" for x in _factors(f, narrative)]
     if f.data_notes:
