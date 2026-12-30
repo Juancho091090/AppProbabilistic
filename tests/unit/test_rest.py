@@ -94,6 +94,10 @@ def test_disabled_by_default_and_enabled_changes_prediction(app_config):
     assert on.markets["1x2"] != off.markets["1x2"]
     assert sum(on.markets["1x2"].values()) == pytest.approx(1)
     assert on.per_model["elo"] == off.per_model["elo"]
+    # "Sin ajuste" coincide con apagar de verdad el ajuste de goles
+    assert off.context["without_rest_1x2"] is None
+    goals_only = predict({**BOTH, "football.rest.logistic": False})
+    assert goals_only.context["without_rest_1x2"] == pytest.approx(off.markets["1x2"], abs=1e-12)
     # Sin leakage: ni resultados ni fechas posteriores al partido cambian la predicción
     future = [_m(f"f{i}", "Team00", "Team01", 0, 9, 0) for i in range(20)]
     future = [

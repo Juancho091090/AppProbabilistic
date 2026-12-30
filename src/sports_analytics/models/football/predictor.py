@@ -123,6 +123,15 @@ class FootballPredictor:
         by_class = dict(zip(self.logistic.classes_.tolist(), proba, strict=True))
         return [float(by_class.get(ff.OUTCOME_INDEX[o], 0.0)) for o in OUTCOMES]
 
+    def _adjusted(self, probabilities: np.ndarray) -> np.ndarray:
+        """Recalibración y calibrador vivo (si existen) sobre el 1X2 del ensemble."""
+        final = probabilities
+        if self.recalibrator is not None and not self.recalibrator.is_identity:
+            final = self.recalibrator.transform(final)
+        if self.calibrator is not None:
+            final = self.calibrator.transform(final.reshape(1, -1))[0]
+        return final
+
     def predict(self, match: FootballMatch, competition_name: str) -> MatchForecast:
         if self.as_of is None:
             raise RuntimeError("Llama a fit() antes de predict()")
@@ -155,11 +164,16 @@ class FootballPredictor:
         }
         weights = self.weights or self.cfg["ensemble_weights_1x2"]
         ens = combine(per_model, weights)
-        final = ens.probabilities
-        if self.recalibrator is not None and not self.recalibrator.is_identity:
-            final = self.recalibrator.transform(final)
-        if self.calibrator is not None:
-            final = self.calibrator.transform(final.reshape(1, -1))[0]
+        final = self._adjusted(ens.probabilities)
+        # 1X2 que saldría sin el ajuste por descanso: solo informativo (línea del informe)
+        without_rest = None
+        if self.rest_goals is not None:
+            plain = dict(per_model)
+            if poisson_ok:
+                for name, model in (("dixon_coles", self.dixon_coles), ("poisson", self.poisson)):
+                    matrix = model.predict_matrix(home, away, neutral, comp)
+                    plain[name] = list(one_x_two(matrix).values())
+            without_rest = self._adjusted(combine(plain, weights).probabilities)
 
         goals = summarize_matrix(dc_matrix, self.cfg["lines"]["goals"])
         goals["1x2"] = dict(zip(OUTCOMES, map(float, final), strict=True))
@@ -209,6 +223,12 @@ class FootballPredictor:
                 "elo": {"home": self.elo.rating(home), "away": self.elo.rating(away)},
                 "lambda": {"home": lam * factors[0], "away": mu * factors[1]},
                 "rest": {side: {"days": r.days, "matches": r.matches} for side, r in rest.items()},
+                "rest_window_days": self.calendar.window_days,
+                "without_rest_1x2": (
+                    dict(zip(OUTCOMES, map(float, without_rest), strict=True))
+                    if without_rest is not None
+                    else None
+                ),
                 "rest_coefficients": (
                     self.rest_goals.coefficients() if self.rest_goals is not None else None
                 ),

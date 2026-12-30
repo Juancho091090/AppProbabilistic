@@ -144,6 +144,7 @@ A/B walk-forward del 30-dic-2026 (ensemble sin recalibrar; IC 95 % pareado; nega
   (432 partidos); con menos de 4 días de descanso, 48.3 % frente a 50.8 % (120). La
   diferencia está dentro del azar y es igual con o sin descanso corto.
 * Limitación: faltan las copas nacionales, así que la carga de algunos equipos es mayor.
+* El informe muestra por partido el descanso, la carga y el 1X2 sin y con el ajuste.
 
 ## Benchmark de mercado
 

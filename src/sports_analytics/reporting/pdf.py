@@ -37,7 +37,7 @@ from sports_analytics.reporting.builder import (
     UNAVAILABLE,
     pct,
 )
-from sports_analytics.reporting.payload import DailyReportPayload, statistical_factors
+from sports_analytics.reporting.payload import DailyReportPayload, rest_line, statistical_factors
 
 # Fuente Unicode (nombres con tildes, ñ, ş, ł…). Si no existe, Helvetica.
 _FONT_DIRS = [Path("/usr/share/fonts/truetype/dejavu"), Path("/usr/share/fonts/dejavu")]
@@ -172,6 +172,9 @@ def _football(f: MatchForecast, tz: ZoneInfo, narrative, st, show_btts=False) ->
         flow += [Spacer(1, 2), _table(rows_c, [20 * mm] + [24.4 * mm] * (len(rows_c[0]) - 1))]
     else:
         flow.append(Paragraph("Córners: sin datos suficientes", st["small"]))
+    rest = rest_line(f)
+    if rest:
+        flow += [Spacer(1, 2), Paragraph(f"<b>Descanso:</b> {_esc(rest)}", st["small"])]
     flow += [Spacer(1, 3), _confidence(f, st), *_factors(f, narrative, st), Spacer(1, 8)]
     return KeepTogether(flow)
 

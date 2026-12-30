@@ -45,6 +45,34 @@ class DailyReportPayload(BaseModel):
         return out
 
 
+def rest_line(f: MatchForecast) -> str | None:
+    """Descanso y carga de cada equipo y cuánto movió el 1X2 (antes → después del ajuste)."""
+    rest = f.context.get("rest")
+    if not rest:
+        return None
+    window = f.context.get("rest_window_days")
+
+    def team(name: str, r: dict) -> str:
+        if r["days"] is None:
+            return f"{name} sin partido previo registrado"
+        days = round(r["days"])
+        played = r["matches"]
+        return (
+            f"{name} {days} {'día' if days == 1 else 'días'} "
+            f"({played} {'partido' if played == 1 else 'partidos'} en {window} días)"
+        )
+
+    text = f"{team(f.home_or_a, rest['home'])} · {team(f.away_or_b, rest['away'])}"
+    before, after = f.context.get("without_rest_1x2"), f.markets["1x2"]
+    if before:
+        moves = [
+            f"{label} {before[k] * 100:.1f}% → {after[k] * 100:.1f}%"
+            for k, label in (("home", "local"), ("away", "visitante"))
+        ]
+        text += f". Efecto en el modelo: {', '.join(moves)}"
+    return text
+
+
 def statistical_factors(f: MatchForecast) -> list[str]:
     """Factores deterministas (sin LLM) que explican la predicción con datos del modelo."""
     ctx, out = f.context, []
