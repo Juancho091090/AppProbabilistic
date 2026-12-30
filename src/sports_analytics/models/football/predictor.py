@@ -17,6 +17,7 @@ import numpy as np
 from sports_analytics.core.timeutils import ensure_utc, now_utc
 from sports_analytics.data.schemas import FootballMatch
 from sports_analytics.features import football as ff
+from sports_analytics.features.rest import RestCalendar
 from sports_analytics.models.calibration import MultinomialRecalibrator, ProbabilityCalibrator
 from sports_analytics.models.confidence import assess
 from sports_analytics.models.ensemble import combine
@@ -26,6 +27,7 @@ from sports_analytics.models.football.elo import FootballElo
 from sports_analytics.models.football.league import LeagueEffects, fit_league_effects
 from sports_analytics.models.football.markets import one_x_two, summarize_matrix
 from sports_analytics.models.football.poisson import PoissonGoalsModel
+from sports_analytics.models.football.rest import RestGoalsEffect
 from sports_analytics.models.logistic import ProbabilisticLogit
 from sports_analytics.models.outputs import MatchForecast, PredictionRecord
 
@@ -49,6 +51,8 @@ class FootballPredictor:
     logistic: ProbabilisticLogit = field(init=False)
     feature_state: ff.FootballFeatureState | None = field(init=False, default=None)
     league: LeagueEffects | None = field(init=False, default=None)
+    calendar: RestCalendar = field(init=False, default_factory=RestCalendar)
+    rest_goals: RestGoalsEffect | None = field(init=False, default=None)
 
     def fit(self, history: Sequence[FootballMatch], as_of: datetime) -> FootballPredictor:
         self.as_of = ensure_utc(as_of)
@@ -65,6 +69,10 @@ class FootballPredictor:
             else None
         )
         self.league = league
+        # El descanso se calcula siempre (contexto y evaluación); solo entra en los modelos
+        # si football.rest.logistic / football.rest.goals están activos.
+        rest_cfg = self.cfg.get("rest") or {}
+        self.calendar = RestCalendar.build(history, self.as_of, rest_cfg)
         self.elo = FootballElo.from_config(self.cfg["elo"])
         self.elo.league = league
         x, y, self.feature_state = ff.build_training_set(
@@ -73,18 +81,26 @@ class FootballPredictor:
             self.elo,
             self.recency_cfg["half_life_days"]["football"],
             self.cfg["logistic"]["min_history"],
+            rest=self.calendar if rest_cfg.get("logistic", False) else None,
         )
         self.poisson = PoissonGoalsModel.from_config(self.cfg["poisson"])
         self.poisson.league = league
         self.poisson.fit(history, self.as_of, self.recency_cfg)
         self.dixon_coles = DixonColesModel.from_config(self.poisson, self.cfg["dixon_coles"])
         self.dixon_coles.fit_rho(history, self.as_of, self.recency_cfg)
+        self.rest_goals = (
+            RestGoalsEffect(l2=float(rest_cfg.get("l2", 10.0))).fit(
+                history, self.as_of, self.poisson, self.calendar, self.recency_cfg
+            )
+            if rest_cfg.get("goals", False)
+            else None
+        )
         self.corners = CornersModel.from_config(
             self.cfg["corners"], self.cfg["poisson"]["prior_strength"]
         ).fit(history, self.as_of, self.recency_cfg)
         lcfg = self.cfg["logistic"]
         self.logistic = ProbabilisticLogit(
-            ff.FEATURE_NAMES, min_samples=lcfg["min_samples"], c=lcfg["C"]
+            self.feature_state.names, min_samples=lcfg["min_samples"], c=lcfg["C"]
         ).fit(x, y)
         return self
 
@@ -94,7 +110,12 @@ class FootballPredictor:
         if not self.logistic.is_fitted or self.feature_state is None:
             return None
         feats = self.feature_state.features(
-            match.home_team, match.away_team, self.as_of, match.neutral_venue, match.competition_key
+            match.home_team,
+            match.away_team,
+            self.as_of,
+            match.neutral_venue,
+            match.competition_key,
+            kickoff=match.kickoff_utc,
         )
         if np.isnan(feats).any():
             return None
@@ -116,8 +137,16 @@ class FootballPredictor:
         if not poisson_ok:
             notes.append("Poisson/Dixon-Coles con pocos partidos de algún equipo")
 
-        dc_matrix = self.dixon_coles.predict_matrix(home, away, neutral, comp)
-        poisson_matrix = self.poisson.predict_matrix(home, away, neutral, comp)
+        factors = (1.0, 1.0)
+        if self.rest_goals is not None:
+            factors = self.rest_goals.factors(self.calendar.features(home, away, match.kickoff_utc))
+        dc_matrix = self.dixon_coles.predict_matrix(home, away, neutral, comp, factors)
+        poisson_matrix = self.poisson.predict_matrix(home, away, neutral, comp, factors)
+        lam, mu = self.poisson.expected_goals(home, away, neutral, comp)
+        rest = {
+            side: self.calendar.team(t, match.kickoff_utc)
+            for side, t in (("home", home), ("away", away))
+        }
         per_model = {
             "dixon_coles": list(one_x_two(dc_matrix).values()) if poisson_ok else None,
             "poisson": list(one_x_two(poisson_matrix).values()) if poisson_ok else None,
@@ -178,12 +207,10 @@ class FootballPredictor:
             data_notes=notes,
             context={
                 "elo": {"home": self.elo.rating(home), "away": self.elo.rating(away)},
-                "lambda": dict(
-                    zip(
-                        ("home", "away"),
-                        self.poisson.expected_goals(home, away, neutral, comp),
-                        strict=True,
-                    )
+                "lambda": {"home": lam * factors[0], "away": mu * factors[1]},
+                "rest": {side: {"days": r.days, "matches": r.matches} for side, r in rest.items()},
+                "rest_coefficients": (
+                    self.rest_goals.coefficients() if self.rest_goals is not None else None
                 ),
                 "dixon_coles_rho": self.dixon_coles.rho,
                 "rho_estimated": self.dixon_coles.rho_estimated,

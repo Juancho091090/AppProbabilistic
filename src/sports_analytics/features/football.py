@@ -16,6 +16,7 @@ import numpy as np
 
 from sports_analytics.core.timeutils import ensure_utc
 from sports_analytics.data.schemas import FootballMatch, strictly_before
+from sports_analytics.features.rest import REST_FEATURE_NAMES, RestCalendar
 from sports_analytics.models.football.elo import FootballElo
 
 FEATURE_NAMES = [
@@ -52,6 +53,11 @@ class FootballFeatureState:
     elo: FootballElo
     half_life_days: float = 180.0
     history: dict[str, _TeamHistory] = field(default_factory=lambda: defaultdict(_TeamHistory))
+    rest: RestCalendar | None = None  # si existe, añade REST_FEATURE_NAMES
+
+    @property
+    def names(self) -> list[str]:
+        return FEATURE_NAMES + (REST_FEATURE_NAMES if self.rest is not None else [])
 
     def _weighted(self, team: str, as_of: datetime) -> tuple[float, float, float]:
         h = self.history.get(team)
@@ -72,13 +78,18 @@ class FootballFeatureState:
         as_of: datetime,
         neutral: bool = False,
         competition: str | None = None,
+        kickoff: datetime | None = None,
     ) -> list[float]:
+        """``kickoff``: inicio del partido, para el descanso (por defecto, ``as_of``)."""
         as_of = ensure_utc(as_of)
         hfa = self.elo.hfa(neutral, competition)
         elo_diff = self.elo.rating(home) + hfa - self.elo.rating(away)
         hgf, hga, hform = self._weighted(home, as_of)
         agf, aga, aform = self._weighted(away, as_of)
-        return [elo_diff, hgf, hga, agf, aga, hform, aform]
+        base = [elo_diff, hgf, hga, agf, aga, hform, aform]
+        if self.rest is None:
+            return base
+        return base + self.rest.features(home, away, kickoff or as_of)
 
     def update(self, m: FootballMatch) -> None:
         self.elo.update(m)
@@ -101,9 +112,10 @@ def build_training_set(
     elo: FootballElo,
     half_life_days: float,
     min_history: int = 3,
+    rest: RestCalendar | None = None,
 ) -> tuple[np.ndarray, np.ndarray, FootballFeatureState]:
     """Devuelve (X, y, estado final). El estado final sirve para predecir partidos >= as_of."""
-    state = FootballFeatureState(elo=elo, half_life_days=half_life_days)
+    state = FootballFeatureState(elo=elo, half_life_days=half_life_days, rest=rest)
     elo.ratings.clear()
     elo.games_played.clear()
     elo.last_played.clear()
@@ -122,5 +134,5 @@ def build_training_set(
             labels.append(outcome_label(m))
         state.update(m)
     elo.fitted_as_of = as_of
-    x = np.array(rows, dtype=float).reshape(-1, len(FEATURE_NAMES))
+    x = np.array(rows, dtype=float).reshape(-1, len(state.names))
     return x, np.array(labels, dtype=int), state

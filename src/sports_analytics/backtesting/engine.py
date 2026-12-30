@@ -234,6 +234,8 @@ def _match_row(f: MatchForecast, m, sport: str) -> dict:
             },
             y=0 if m.home_goals > m.away_goals else 1 if m.home_goals == m.away_goals else 2,
             goals=m.home_goals + m.away_goals,
+            rest=f.context.get("rest"),
+            rest_coefficients=f.context.get("rest_coefficients"),
             xg=float(mk["goals"]["expected_goals"]["total"]),
             goal_lines={float(k): float(v["over"]) for k, v in mk["goals"]["goal_lines"].items()},
             corners=(m.home_corners + m.away_corners) if m.has_corners else None,

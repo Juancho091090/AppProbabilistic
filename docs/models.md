@@ -110,6 +110,41 @@ En el A/B del 7-oct-2026 no mejoró el RPS global (0.2083 → 0.2085); sí mejor
 ligas (Serie A 0.2111 → 0.2060, Eredivisie 0.2010 → 0.1973) y empeoró otras (Mundial,
 Liga BetPlay). Se retomará en la fase B junto con las sedes neutrales.
 
+### Descanso y carga de partidos (`features/rest.py`, `models/football/rest.py`, activo en goles)
+
+Por equipo: días desde el partido anterior (tope 10) y partidos en los 14 días previos, con
+cualquier competición de la base de datos. Solo usa fechas de partidos anteriores al
+evaluado, nunca sus resultados. Hay dos vías, cada una con su interruptor en `football.rest`:
+
+* `goals` (activa): `λ' = λ · exp(β·(x − x̄))` en Poisson y Dixon-Coles. β sale de una
+  regresión de Poisson penalizada sobre el histórico anterior a `as_of`.
+* `logistic` (inactiva): las cuatro variables entran en la logística.
+
+A/B walk-forward del 30-dic-2026 (ensemble sin recalibrar; IC 95 % pareado; negativo = mejor):
+
+| Periodo | Variante | Δ RPS | IC 95 % | Δ log-loss | IC 95 % |
+|---|---|---|---|---|---|
+| 1-ago a 29-dic (4.044) | logistic | −0.00007 | [−0.00014, 0.00000] | −0.00023 | [−0.00044, 0.00000] |
+| 1-ago a 29-dic (4.044) | goals | −0.00030 | [−0.00051, −0.00010] | −0.00092 | [−0.00155, −0.00030] |
+| 1-ago a 29-dic (4.044) | ambas | −0.00034 | [−0.00060, −0.00008] | −0.00105 | [−0.00183, −0.00027] |
+| 365 días (8.823) | logistic | −0.00001 | [−0.00007, 0.00004] | −0.00002 | [−0.00019, 0.00015] |
+| 365 días (8.823) | goals | −0.00011 | [−0.00025, 0.00003] | −0.00032 | [−0.00074, 0.00012] |
+| 365 días (8.823) | ambas | −0.00008 | [−0.00027, 0.00011] | −0.00022 | [−0.00078, 0.00035] |
+
+* Se activa solo `goals`: mejora en los dos periodos y es la mejor a 365 días. La mejora es
+  pequeña y viene de agosto a diciembre; de enero a julio el efecto fue casi nulo, algo
+  peor (unos +0.0002 de log-loss, deducido de las dos filas). Los periodos se solapan, así que
+  no son dos confirmaciones independientes. Conviene repetir el A/B hacia mayo de 2027.
+* **No se ve cansancio en los favoritos.** Cuando solo el favorito descansó menos de 4 días
+  ganó el 56.4 % (1.093 partidos), más que el 53.2 % que daba el modelo sin descanso. Los
+  coeficientes van en el mismo sentido: más carga, algo más de goles (+1.9 % por partido).
+  La explicación probable es que la carga identifica a equipos fuertes que juegan copas
+  internacionales; **no** significa que jugar seguido ayude.
+* **Fin de año (15-dic a 10-ene):** el favorito ganó el 48.6 % frente al 51.0 % predicho
+  (432 partidos); con menos de 4 días de descanso, 48.3 % frente a 50.8 % (120). La
+  diferencia está dentro del azar y es igual con o sin descanso corto.
+* Limitación: faltan las copas nacionales, así que la carga de algunos equipos es mayor.
+
 ## Benchmark de mercado
 
 Módulos `market/odds.py` y `market/benchmark.py`. **Solo evaluación**: mide si el modelo

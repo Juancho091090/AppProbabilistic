@@ -160,6 +160,13 @@ class PoissonGoalsModel:
         return matrix / matrix.sum()
 
     def predict_matrix(
-        self, home: str, away: str, neutral: bool = False, competition: str | None = None
+        self,
+        home: str,
+        away: str,
+        neutral: bool = False,
+        competition: str | None = None,
+        factors: tuple[float, float] = (1.0, 1.0),
     ) -> np.ndarray:
-        return self.score_matrix(*self.expected_goals(home, away, neutral, competition))
+        """``factors``: multiplicadores de (λ local, λ visitante), p. ej. por descanso."""
+        lam, mu = self.expected_goals(home, away, neutral, competition)
+        return self.score_matrix(lam * factors[0], mu * factors[1])
