@@ -56,11 +56,12 @@ football:
     enabled: false
     prior_matches: 60           # partidos "virtuales" de la media global por liga
     hfa_ratio_bounds: [0.0, 2.0]  # escala de la ventaja de local del Elo por liga
-  # Días de descanso y carga de partidos por equipo (features/rest.py). Desactivado hasta
-  # que un A/B fuera de muestra demuestre que mejora el RPS o la log-loss.
+  # Días de descanso y carga de partidos por equipo (features/rest.py).
+  # A/B del 30-dic-2026 (goals): 150 días, 4.044 partidos, RPS 0.2043→0.2040 y log-loss
+  # 0.9965→0.9956; 365 días, 8.823 partidos, log-loss 1.0055→1.0052 (IC 95 % incluye 0).
   rest:
-    logistic: false             # añade descanso y carga a la logística
-    goals: false                # ajusta las λ de Poisson / Dixon-Coles
+    logistic: false             # en la logística: sin mejora a 365 días
+    goals: true                 # ajusta las λ de Poisson / Dixon-Coles
     window_days: 14             # carga = partidos en los últimos N días
     max_rest_days: 10           # más descanso que esto no cuenta (parones, vacaciones)
     l2: 10.0                    # penalización hacia "sin efecto" (solo goals)

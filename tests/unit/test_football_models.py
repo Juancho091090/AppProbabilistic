@@ -247,7 +247,13 @@ def test_football_predictor_no_leakage(app_config, league):
         away_team="Team07",
         kickoff_utc=as_of + timedelta(hours=2),
     )
-    f1 = _predictor(app_config).fit(matches[:cut], as_of).predict(up, "T")
+    # Los partidos posteriores a as_of se conocen como programados (fecha, sin resultado):
+    # con o sin su resultado la predicción debe ser idéntica.
+    hidden = {k: None for k in ("home_goals", "away_goals", "home_corners", "away_corners")}
+    fixtures = [
+        m.model_copy(update={"status": MatchStatus.SCHEDULED, **hidden}) for m in matches[cut:]
+    ]
+    f1 = _predictor(app_config).fit(matches[:cut] + fixtures, as_of).predict(up, "T")
     f2 = _predictor(app_config).fit(matches, as_of).predict(up, "T")
     assert f1.markets["1x2"] == pytest.approx(f2.markets["1x2"], abs=1e-12)
     assert f1.markets["goals"]["expected_goals"] == pytest.approx(
