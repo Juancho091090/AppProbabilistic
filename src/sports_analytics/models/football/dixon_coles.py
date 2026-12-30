@@ -110,7 +110,12 @@ class DixonColesModel:
         return self
 
     def predict_matrix(
-        self, home: str, away: str, neutral: bool = False, competition: str | None = None
+        self,
+        home: str,
+        away: str,
+        neutral: bool = False,
+        competition: str | None = None,
+        factors: tuple[float, float] = (1.0, 1.0),
     ) -> np.ndarray:
         lam, mu = self.base.expected_goals(home, away, neutral, competition)
-        return dixon_coles_matrix(lam, mu, self.rho, self.base.max_goals)
+        return dixon_coles_matrix(lam * factors[0], mu * factors[1], self.rho, self.base.max_goals)
